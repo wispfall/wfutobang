@@ -2,7 +2,7 @@ package com.mc.wfutobang;
 
 import com.mc.wfutobang.portal.NegativeFrameBlock;
 import com.mc.wfutobang.portal.NegativePortalBlock;
-import net.minecraft.core.Registries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
