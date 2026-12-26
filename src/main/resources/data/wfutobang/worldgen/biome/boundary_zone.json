@@ -19,9 +19,7 @@
   },
   "spawners": {},
   "spawn_costs": {},
-  "carvers": {
-    "air": []
-  },
+  "carvers": [],
   "features": [
     [],
     [
