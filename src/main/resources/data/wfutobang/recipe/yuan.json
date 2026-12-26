@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NNN",
+    "NDN",
+    "NNN"
+  ],
+  "key": {
+    "N": "wfutobang:negative_block",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "wfutobang:yuan_item",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "wfutobang:boundary_zone",
+  "features": "wfutobang:inverted_gate",
+  "step": "surface_structures"
+}

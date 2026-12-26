@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "YNN",
+    "NNN",
+    "NYN"
+  ],
+  "key": {
+    "Y": "wfutobang:yuan_item",
+    "N": "wfutobang:negative_block"
+  },
+  "result": {
+    "id": "wfutobang:negative_core_item",
+    "count": 1
+  }
+}
