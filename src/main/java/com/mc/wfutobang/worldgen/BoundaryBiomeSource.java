@@ -58,9 +58,25 @@ public class BoundaryBiomeSource extends BiomeSource {
         return CODEC;
     }
 
+    /**
+     * 父类构造函数会在我们的字段赋值之前调用 collectPossibleBiomes()，
+     * 那时 base 还是 null，直接用字段会空指针，所以这里返回空，由 possibleBiomes() 延迟计算。
+     */
     @Override
     protected Stream<Holder<Biome>> collectPossibleBiomes() {
-        return Stream.concat(this.base.possibleBiomes().stream(), Stream.of(this.boundary));
+        return Stream.empty();
+    }
+
+    private java.util.Set<Holder<Biome>> cachedBiomes;
+
+    /** 真正的候选群系集合：原版主世界全部群系 + 交界之处，首次调用时计算并缓存。 */
+    @Override
+    public java.util.Set<Holder<Biome>> possibleBiomes() {
+        if (cachedBiomes == null) {
+            cachedBiomes = Stream.concat(this.base.possibleBiomes().stream(), Stream.of(this.boundary))
+                    .collect(java.util.stream.Collectors.toSet());
+        }
+        return cachedBiomes;
     }
 
     @Override

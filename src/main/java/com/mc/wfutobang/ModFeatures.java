@@ -1,7 +1,6 @@
 package com.mc.wfutobang;
 
 import com.mc.wfutobang.worldgen.BoundaryBiomeSource;
-import com.mc.wfutobang.worldgen.InvertedGateFeature;
 import com.mc.wfutobang.worldgen.NegativeSurfaceFeature;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
@@ -16,12 +15,7 @@ public class ModFeatures {
     public static final DeferredRegister<Feature<?>> FEATURES =
             DeferredRegister.create(Registries.FEATURE, Wfutobang.MODID);
 
-    /** 倒转之门：在世界地表低概率生成，框架为 4×5 的负元块，内部 2×3 空洞。 */
-    public static final DeferredHolder<Feature<?>, InvertedGateFeature> INVERTED_GATE = FEATURES.register(
-            "inverted_gate",
-            () -> new InvertedGateFeature((Codec<NoneFeatureConfiguration>) NoneFeatureConfiguration.CODEC));
-
-    /** 交界之处的地表负块。 */
+    /** 交界之处的地表负块补丁。倒转之门已改为原版结构（jigsaw + NBT 模板），不再走地物。 */
     public static final DeferredHolder<Feature<?>, NegativeSurfaceFeature> NEGATIVE_SURFACE = FEATURES.register(
             "negative_surface",
             () -> new NegativeSurfaceFeature((Codec<NoneFeatureConfiguration>) NoneFeatureConfiguration.CODEC));
