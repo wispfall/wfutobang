@@ -2,8 +2,6 @@ package com.mc.wfutobang.worldgen;
 
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
-import it.unimi.dsi.fastutil.longs.Long2BooleanMap;
-import it.unimi.dsi.fastutil.longs.Long2BooleanOpenHashMap;
 import java.util.stream.Stream;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
@@ -28,8 +26,13 @@ public class BoundaryBiomeSource extends BiomeSource {
     /** 每片成为交界之处的概率。 */
     private static final double CHANCE = 0.12D;
 
-    /** 判定缓存，避免每个采样点都重算噪声。 */
-    private static final Long2BooleanMap CACHE = new Long2BooleanOpenHashMap();
+    /**
+     * 判定缓存，避免每个采样点都重算哈希。
+     * 区块生成由多个工作线程并发调用 getNoiseBiome，fastutil 的哈希表不是线程安全的，
+     * 并发扩容会数组越界并连带整个区块生成失败，这里必须用并发容器。
+     */
+    private static final java.util.concurrent.ConcurrentHashMap<Long, Boolean> CACHE =
+            new java.util.concurrent.ConcurrentHashMap<>();
 
     /**
      * 21.9 起群系注册表不再是 BuiltInRegistries.BIOME；
@@ -91,13 +94,9 @@ public class BoundaryBiomeSource extends BiomeSource {
     public static boolean isBoundaryRegion(int x, int z) {
         long region = ((long) (x >> REGION_SHIFT) << 32)
                 ^ ((long) (z >> REGION_SHIFT) & 0xFFFFFFFFL);
-        if (CACHE.containsKey(region)) {
-            return CACHE.get(region);
-        }
-        double value = hash(x >> REGION_SHIFT, z >> REGION_SHIFT);
-        boolean result = value < CHANCE;
-        CACHE.put(region, result);
-        return result;
+        int rx = x >> REGION_SHIFT;
+        int rz = z >> REGION_SHIFT;
+        return CACHE.computeIfAbsent(region, key -> hash(rx, rz) < CHANCE);
     }
 
     private static double hash(int x, int z) {
