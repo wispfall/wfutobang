@@ -25,6 +25,9 @@ public class NegativeFrameBlock extends Block {
         if (level.isClientSide() || !(level instanceof ServerLevel serverLevel)) {
             return;
         }
+        LOG.info("负元块放置于 {}，开始检测门框", pos);
         PortalPrompt.onFrameFormed(serverLevel, pos);
     }
+
+    private static final org.slf4j.Logger LOG = org.slf4j.LoggerFactory.getLogger("wfutobang");
 }

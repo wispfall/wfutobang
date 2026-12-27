@@ -49,7 +49,7 @@ import net.neoforged.neoforge.event.tick.ServerTickEvent;
 public class PortalPrompt {
 
     public static final String PROMPT =
-            "Are you human?[y/n]<Input \"n\" to continue.>";
+            "Are you human?[y/n]<Input \"/wfutobang n\" to continue.>";
 
     private static final String PENDING_FILE = "wfutobang_pending.txt";
 
@@ -139,7 +139,72 @@ public class PortalPrompt {
                         .then(Commands.literal("prompt").executes(ctx -> {
                             ctx.getSource().sendSystemMessage(Component.literal(PROMPT));
                             return 1;
-                        })));
+                        }))
+                        .then(Commands.literal("check").executes(ctx -> check(ctx.getSource()))));
+    }
+
+    /**
+     * 诊断命令：扫描玩家周围 8 格内的负元块，按门框平面画出 4×5 格子图，
+     * 报告检测是否通过；通过但没发问时直接补发。
+     */
+    private static int check(CommandSourceStack source) {
+        if (!(source.getEntity() instanceof ServerPlayer player)) {
+            source.sendFailure(Component.literal("只有玩家可以用诊断。"));
+            return 0;
+        }
+        ServerLevel level = (ServerLevel) player.level();
+        BlockPos center = player.blockPosition();
+        int radius = 8;
+        List<BlockPos> frames = new ArrayList<>();
+        for (BlockPos pos : BlockPos.betweenClosed(
+                center.offset(-radius, -radius, -radius), center.offset(radius, radius, radius))) {
+            if (level.getBlockState(pos).is(ModBlocks.NEGATIVE_FRAME_BLOCK.get())) {
+                frames.add(pos.immutable());
+            }
+        }
+        boolean pending = Pending.isPending(level.getServer(), player.getUUID());
+        player.sendSystemMessage(Component.literal("[诊断] 待答状态: " + pending + "，周围负元块: " + frames.size() + " 块"));
+        BlockPos found = findPortalFrameNear(level, center, radius);
+        if (found != null) {
+            player.sendSystemMessage(Component.literal("[诊断] 门框检测通过，左下角 " + found.toShortString()));
+            if (!pending) {
+                prompt(level, player, found);
+                player.sendSystemMessage(Component.literal("[诊断] 已补发提问。"));
+            }
+            return 1;
+        }
+        if (frames.isEmpty()) {
+            player.sendSystemMessage(Component.literal("[诊断] 8 格内没有负元块。"));
+            return 1;
+        }
+        int minX = Integer.MAX_VALUE, minY = Integer.MAX_VALUE, minZ = Integer.MAX_VALUE;
+        int maxX = Integer.MIN_VALUE, maxY = Integer.MIN_VALUE, maxZ = Integer.MIN_VALUE;
+        for (BlockPos pos : frames) {
+            minX = Math.min(minX, pos.getX());
+            minY = Math.min(minY, pos.getY());
+            minZ = Math.min(minZ, pos.getZ());
+            maxX = Math.max(maxX, pos.getX());
+            maxY = Math.max(maxY, pos.getY());
+            maxZ = Math.max(maxZ, pos.getZ());
+        }
+        Direction right = (maxX - minX) >= (maxZ - minZ) ? Direction.EAST : Direction.SOUTH;
+        BlockPos base = new BlockPos(minX, minY, minZ);
+        player.sendSystemMessage(Component.literal("[诊断] 检测未通过。门框平面沿 " + right.getName()
+                + "，分布范围 " + (maxX - minX + 1) + "×" + (maxY - minY + 1) + "(高)×" + (maxZ - minZ + 1)
+                + "，左下角 " + base.toShortString()));
+        player.sendSystemMessage(Component.literal("[诊断] 以左下角为基准的 4 宽 × 5 高 格子图（#=负元块 ·=空气 X=其它方块）:"));
+        for (int v = 4; v >= 0; v--) {
+            StringBuilder row = new StringBuilder();
+            for (int u = 0; u < 4; u++) {
+                BlockPos pos = base.relative(right, u).offset(0, v, 0);
+                BlockState state = level.getBlockState(pos);
+                row.append(state.is(ModBlocks.NEGATIVE_FRAME_BLOCK.get()) ? '#'
+                        : state.isAir() ? '·' : 'X');
+            }
+            player.sendSystemMessage(Component.literal("  y+" + v + "  " + row));
+        }
+        player.sendSystemMessage(Component.literal("[诊断] 标准门框应为四边 #、中间 2×3 为 ·，宽 4 高 5，必须含四角。"));
+        return 1;
     }
 
     // ---------- 回答 ----------

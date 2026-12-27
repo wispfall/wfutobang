@@ -2,86 +2,105 @@ package com.mc.wfutobang.client;
 
 import com.mc.wfutobang.portal.NegativeDimensions;
 import java.lang.reflect.Method;
+import java.util.Locale;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * 负世界的"整屏反色"效果。
  * <p>
- * 使用原版自带的后处理链 {@code minecraft:shaders/post/invert.json}
- * （与蜘蛛/末影人视角同款），进入负世界时开启，离开时关闭。
+ * 使用原版自带的后处理 {@code minecraft:invert}
+ * （与蜘蛛视角同款），进入负世界时开启，离开时关闭。
  * <p>
- * 说明：1.21.6 之后后处理 API 在版本间变动频繁（PostChain → PostEffect/ResourceKey）。
- * 这里用反射适配，找不到方法时静默降级为"不生效"，不影响游戏运行。
- * 若编译后确认了具体 API，可把这段替换为直接调用。
+ * 1.21.6 之后后处理 API 在版本间变动频繁，这里用反射适配；
+ * 每一步的成败都写进日志（搜 "[负世界]"），游戏里反色没生效时看日志就知道卡在哪一步。
  */
 public final class ClientNegativeEffects {
 
+    private static final Logger LOG = LoggerFactory.getLogger("wfutobang");
+    /** 原版可能在切换视角实体时清掉后处理，所以定期重新套用。 */
+    private static final int REAPPLY_INTERVAL = 40;
+
     private static boolean active;
     private static boolean resolved;
+    private static int tickCounter;
     private static Method applyMethod;
+    private static Method clearMethod;
     private static Object invertEffect;
 
     private ClientNegativeEffects() {
     }
 
-    /** 每帧/每 tick 调用：根据当前维度开启或关闭反色。 */
+    /** 每个客户端 tick：根据当前维度开启或关闭反色。 */
     public static void tick() {
         Minecraft minecraft = Minecraft.getInstance();
-        if (minecraft.level == null) {
+        if (minecraft.level == null || minecraft.gameRenderer == null) {
             return;
         }
         boolean inNegative = minecraft.level.dimension().equals(NegativeDimensions.NEGATIVE_LEVEL);
-        if (inNegative == active) {
-            return;
-        }
-        if (!resolved) {
-            resolved = true;
-            resolve(minecraft);
-        }
-        if (applyMethod == null) {
-            return;
-        }
-        try {
-            applyMethod.invoke(minecraft.gameRenderer, inNegative ? invertEffect : null);
+        if (inNegative != active) {
+            if (!resolved) {
+                resolved = true;
+                resolve(minecraft);
+            }
             active = inNegative;
-        } catch (Throwable ignored) {
-            // 适配失败就不开启，避免影响正常游玩
-            applyMethod = null;
+            apply(minecraft, inNegative);
+            return;
+        }
+        if (inNegative && ++tickCounter % REAPPLY_INTERVAL == 0) {
+            apply(minecraft, true);
         }
     }
 
-    /** 反射查找 1.21.6+ 的 PostEffect 应用方法。 */
-    private static void resolve(Minecraft minecraft) {
+    private static void apply(Minecraft minecraft, boolean enable) {
         try {
-            invertEffect = buildInvertEffectKey();
-        } catch (Throwable ignored) {
-            invertEffect = null;
+            if (enable) {
+                if (applyMethod != null) {
+                    applyMethod.invoke(minecraft.gameRenderer, invertEffect);
+                }
+            } else if (clearMethod != null) {
+                clearMethod.invoke(minecraft.gameRenderer);
+            }
+        } catch (Throwable t) {
+            LOG.warn("[负世界] 切换反色后处理失败: {}", t.toString());
         }
+    }
+
+    /** 反射查找 GameRenderer 上接收 PostEffect 资源键的方法和清除方法。 */
+    private static void resolve(Minecraft minecraft) {
+        invertEffect = findInvertEffectKey();
         if (invertEffect == null) {
+            LOG.info("[负世界] 构造 minecraft:invert 效果键失败，反色效果关闭");
             return;
         }
         for (Method method : minecraft.gameRenderer.getClass().getMethods()) {
-            if (!method.getName().equals("setPostEffect")) {
+            String name = method.getName().toLowerCase(Locale.ROOT);
+            if (!name.contains("posteffect") || method.getParameterCount() != 1) {
                 continue;
             }
-            Class<?>[] params = method.getParameterTypes();
-            if (params.length == 1 && params[0].isInstance(invertEffect)) {
+            if (name.startsWith("clear")) {
+                clearMethod = method;
+            } else if (method.getParameterTypes()[0].isInstance(invertEffect)) {
                 applyMethod = method;
-                return;
             }
         }
+        LOG.info("[负世界] 反色后处理: 应用方法={} 清除方法={}", applyMethod, clearMethod);
     }
 
-    /** 构造 minecraft:invert 的 PostEffect 资源键。 */
-    private static Object buildInvertEffectKey() throws Throwable {
-        Class<?> registries = Class.forName("net.minecraft.core.registries.Registries");
-        Object registryKey = registries.getField("POST_EFFECT").get(null);
-        ResourceLocation id = ResourceLocation.withDefaultNamespace("invert");
-        // ResourceKey.create(RegistryKey, ResourceLocation)
-        return ResourceKey.class
-                .getMethod("create", ResourceKey.class, ResourceLocation.class)
-                .invoke(null, registryKey, id);
+    /** 构造 minecraft:invert 的 PostEffect 资源键（1.21.6+ 为 Registries.POST_EFFECT）。 */
+    private static Object findInvertEffectKey() {
+        try {
+            Class<?> registries = Class.forName("net.minecraft.core.registries.Registries");
+            Object registryKey = registries.getField("POST_EFFECT").get(null);
+            return ResourceKey.class
+                    .getMethod("create", ResourceKey.class, ResourceLocation.class)
+                    .invoke(null, registryKey, ResourceLocation.withDefaultNamespace("invert"));
+        } catch (Throwable t) {
+            LOG.info("[负世界] 查找 PostEffect 注册表失败: {}", t.toString());
+            return null;
+        }
     }
 }
