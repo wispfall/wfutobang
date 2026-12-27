@@ -91,17 +91,27 @@ public final class ClientNegativeEffects {
         LOG.info("[负世界] 反色后处理: 应用方法={} 清除方法={}", applyMethod, clearMethod);
     }
 
-    /** 构造 minecraft:invert 的 PostEffect 资源键（1.21.6+ 为 Registries.POST_EFFECT）。 */
+    /** 构造 minecraft:invert 的 PostEffect 资源键。 */
     private static Object findInvertEffectKey() {
+        // 21.9 渲染重构后注册表字段改了名，逐个候选试，并把命中的名字打出来
+        String[] candidates = {"POST_EFFECT", "POST_CHAIN", "POST_EFFECTS", "POST_CHAINS"};
         try {
             Class<?> registries = Class.forName("net.minecraft.core.registries.Registries");
-            Object registryKey = registries.getField("POST_EFFECT").get(null);
-            return ResourceKey.class
-                    .getMethod("create", ResourceKey.class, ResourceLocation.class)
-                    .invoke(null, registryKey, ResourceLocation.withDefaultNamespace("invert"));
+            for (String name : candidates) {
+                try {
+                    Object registryKey = registries.getField(name).get(null);
+                    LOG.info("[负世界] PostEffect 注册表字段: Registries.{}", name);
+                    return ResourceKey.class
+                            .getMethod("create", ResourceKey.class, ResourceLocation.class)
+                            .invoke(null, registryKey, ResourceLocation.withDefaultNamespace("invert"));
+                } catch (NoSuchFieldException ignored) {
+                    // 这个名字不存在，试下一个
+                }
+            }
+            LOG.info("[负世界] Registries 里没有 PostEffect 注册表字段，候选已全部试过");
         } catch (Throwable t) {
             LOG.info("[负世界] 查找 PostEffect 注册表失败: {}", t.toString());
-            return null;
         }
+        return null;
     }
 }

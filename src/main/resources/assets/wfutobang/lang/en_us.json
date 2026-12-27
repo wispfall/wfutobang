@@ -1,10 +1,12 @@
 {
   "block.wfutobang.negative_block": "Negative Block",
+  "item.wfutobang.negative_block": "Negative Block",
   "block.wfutobang.negative_frame_block": "Negative Frame Block",
+  "item.wfutobang.negative_frame_block": "Negative Frame Block",
   "block.wfutobang.negative_portal": "Negative Portal",
   "item.wfutobang.yuan_item": "Yuan",
   "item.wfutobang.negative_core_item": "Negative Core",
   "biome.wfutobang.boundary_zone": "Boundary Zone",
-  "death.attack.wfutobang.human": "%1$s answered y",
-  "itemGroup.wfutobang": "wfutobang"
+  "itemGroup.wfutobang": "wfutobang",
+  "death.attack.wfutobang.human": "%1$s answered y"
 }

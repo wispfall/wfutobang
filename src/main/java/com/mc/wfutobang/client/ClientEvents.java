@@ -26,5 +26,6 @@ public class ClientEvents {
     /** 每个客户端 tick 检查维度，切换整屏反色后处理。 */
     public static void onClientTick(ClientTickEvent.Post event) {
         ClientNegativeEffects.tick();
+        NameDebug.tick();
     }
 }
