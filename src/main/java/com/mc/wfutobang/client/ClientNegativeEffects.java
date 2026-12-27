@@ -40,6 +40,7 @@ public final class ClientNegativeEffects {
         if (minecraft.level == null || minecraft.gameRenderer == null) {
             return;
         }
+        NegativeSpecialEffects.resolveOverworldSkyType(minecraft.level.registryAccess());
         boolean inNegative = minecraft.level.dimension().equals(NegativeDimensions.NEGATIVE_LEVEL);
         if (inNegative != active) {
             if (!resolved) {
