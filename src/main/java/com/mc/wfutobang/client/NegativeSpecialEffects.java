@@ -1,32 +1,31 @@
 package com.mc.wfutobang.client;
 
 import net.minecraft.client.renderer.DimensionSpecialEffects;
-import net.minecraft.world.phys.Vec3;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.Level;
 
 /**
- * 负世界的维度渲染效果：主世界式天空（有太阳、月亮、星星和昼夜），颜色整体取反。
+ * 负世界的维度效果：直接复用原版"主世界"那套。
  * <p>
- * 天空盒类型用 NORMAL，天空颜色经 {@link #getBrightnessDependentFogColor} 取反：
- * 白天的蓝天变成暗橙色、夜晚的黑暗变成亮色，形成"负片"观感。
- * 方块贴图反色由 ClientNegativeEffects 的后处理负责。
+ * 主世界效果本身就是完整的"有天空、日月星辰、日出日落、云层、昼夜"实现，
+ * 负世界的"反色"由整屏后处理（ClientNegativeEffects）统一处理，天空和方块一起反。
+ * <p>
+ * 21.9 起 {@code SkyType} 的常量名有变动（{@code NORMAL} 已不存在），
+ * 不再自己 new，直接取原版实例；万一取不到再退回无天空盒的空效果。
  */
-public class NegativeSpecialEffects extends DimensionSpecialEffects {
+public final class NegativeSpecialEffects {
 
-    public NegativeSpecialEffects() {
-        // 有天空盒、不加亮光照贴图、不用恒定环境光
-        // 21.9 起云层高度参数已移除，构造器只剩三个参数
-        super(SkyType.NORMAL, false, false);
+    private NegativeSpecialEffects() {
     }
 
-    /** 天空/雾色取反：主世界亮色 → 负世界暗色，反之亦然。 */
-    @Override
-    public Vec3 getBrightnessDependentFogColor(Vec3 color, float brightness) {
-        return new Vec3(1.0D - color.x, 1.0D - color.y, 1.0D - color.z);
+    /** 返回主世界同款的维度效果；取不到时退回一个什么都不做的空效果。 */
+    public static DimensionSpecialEffects overworldLike() {
+        DimensionSpecialEffects overworld = DimensionSpecialEffects.forType(Level.OVERWORLD);
+        return overworld != null ? overworld : new DimensionSpecialEffects(SkyType.NONE, false, false);
     }
 
-    /** 不额外加雾，保持"负片"而不是灰蒙蒙。 */
-    @Override
-    public boolean isFoggyAt(int x, int z) {
-        return false;
+    /** 负世界的维度键，与 data/wfutobang/dimension/negative_world.json 对应。 */
+    public static ResourceKey<Level> negativeKey() {
+        return com.mc.wfutobang.portal.NegativeDimensions.NEGATIVE_LEVEL;
     }
 }
