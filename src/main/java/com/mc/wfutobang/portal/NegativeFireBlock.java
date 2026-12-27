@@ -69,7 +69,7 @@ public class NegativeFireBlock extends Block {
         BlockState state = this.defaultBlockState();
         for (Direction direction : Direction.values()) {
             BlockPos neighbor = pos.relative(direction);
-            boolean solid = level.getBlockState(neighbor).isSolidRender(level, neighbor);
+            boolean solid = level.getBlockState(neighbor).isSolidRender();
             if (direction == Direction.DOWN) {
                 continue; // 原版 up 属性表示"头顶有实心方块"（倒挂火焰），脚下不参与
             }
@@ -83,6 +83,11 @@ public class NegativeFireBlock extends Block {
         return stateWithNeighbors(context.getLevel(), context.getClickedPos());
     }
 
+    /** 不经 BlockPlaceContext 的放置入口（负之元心右键点燃用）：按位置周围实心方块决定朝向。 */
+    public BlockState getStateForPlacement(BlockPos pos, BlockGetter level) {
+        return stateWithNeighbors(level, pos);
+    }
+
     @Override
     protected BlockState updateShape(BlockState state, LevelReader level, ScheduledTickAccess tickAccess,
                                      BlockPos pos, Direction direction, BlockPos neighborPos,
@@ -90,7 +95,7 @@ public class NegativeFireBlock extends Block {
         if (direction == Direction.DOWN) {
             return state;
         }
-        boolean solid = neighborState.isSolidRender(level, neighborPos);
+        boolean solid = neighborState.isSolidRender();
         return state.setValue(PROPERTY_BY_DIRECTION.get(direction), solid);
     }
 
@@ -100,7 +105,7 @@ public class NegativeFireBlock extends Block {
         if (level.isClientSide()) {
             return;
         }
-        level.getBlockTicks().scheduleTick(pos, this, TICK_INTERVAL + level.random.nextInt(TICK_INTERVAL));
+        level.scheduleTick(pos, this, TICK_INTERVAL + level.random.nextInt(TICK_INTERVAL));
         if (level instanceof net.minecraft.server.level.ServerLevel serverLevel) {
             PortalPrompt.onNegativeFirePlaced(serverLevel, pos);
         }
@@ -109,7 +114,7 @@ public class NegativeFireBlock extends Block {
     /** 扩散与自熄。主世界直接返回（不扩散也不熄灭），只续排 tick。 */
     @Override
     protected void tick(BlockState state, net.minecraft.server.level.ServerLevel level, BlockPos pos, RandomSource random) {
-        level.getBlockTicks().scheduleTick(pos, this, TICK_INTERVAL + random.nextInt(TICK_INTERVAL));
+        level.scheduleTick(pos, this, TICK_INTERVAL + random.nextInt(TICK_INTERVAL));
         if (!NegativeDimensions.NEGATIVE_LEVEL.equals(level.dimension())) {
             return;
         }
@@ -144,7 +149,7 @@ public class NegativeFireBlock extends Block {
 
     /** 和原版火一样：光能穿过它向下传。 */
     @Override
-    public boolean propagatesSkylightDown(BlockState state, BlockGetter level, BlockPos pos) {
+    public boolean propagatesSkylightDown(BlockState state) {
         return true;
     }
 
