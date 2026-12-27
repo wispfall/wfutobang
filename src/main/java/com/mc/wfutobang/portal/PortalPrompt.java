@@ -157,19 +157,19 @@ public class PortalPrompt {
                 }
             }
         }
-        player.sendSystemMessage(Component.literal(
-                "[门框] 检测未通过：以左下角 " + bestBase.toShortString() + " 为基准有 " + bestMiss + " 格不符合。"));
-        player.sendSystemMessage(Component.literal("[门框] 格子图（上=高 4 宽，#=负元块 ·=空气 o=传送门 X=不符的方块）:"));
+        player.displayClientMessage(Component.literal(
+                "[门框] 检测未通过：以左下角 " + bestBase.toShortString() + " 为基准有 " + bestMiss + " 格不符合。"), false);
+        player.displayClientMessage(Component.literal("[门框] 格子图（上=高 4 宽，#=负元块 ·=空气 o=传送门 X=不符的方块）:"), false);
         for (int v = 4; v >= 0; v--) {
             StringBuilder row = new StringBuilder();
             for (int u = 0; u < 4; u++) {
                 BlockPos p = bestBase.relative(bestRight, u).offset(0, v, 0);
                 row.append(cell(level, p, u == 0 || u == 3 || v == 0 || v == 4)).append(' ');
             }
-            player.sendSystemMessage(Component.literal("  y+" + v + "  " + row));
+            player.displayClientMessage(Component.literal("  y+" + v + "  " + row), false);
             LOG.info("门框检测失败 左下角={} 沿={} y+{} {}", bestBase.toShortString(), bestRight.getName(), v, row);
         }
-        player.sendSystemMessage(Component.literal("[门框] 标准门框：4 宽 × 5 高，四边 14 块全是负元块（含四角），中间 2×3 空气或传送门。"));
+        player.displayClientMessage(Component.literal("[门框] 标准门框：4 宽 × 5 高，四边 14 块全是负元块（含四角），中间 2×3 空气或传送门。"), false);
     }
 
     /** 统计以 base 为左下角的 4×5 范围里有多少格不符合门框规则。 */
