@@ -16,11 +16,11 @@ public class ClientEvents {
     private ClientEvents() {
     }
 
-    /** 注册负世界的维度渲染效果（天空/雾反色）。 */
+    /** 注册负世界的维度渲染效果：复用主世界那套（有天空、日月、云层、昼夜）。 */
     public static void registerDimensionEffects(RegisterDimensionSpecialEffectsEvent event) {
         event.register(
                 ResourceLocation.fromNamespaceAndPath(com.mc.wfutobang.Wfutobang.MODID, "negative_world"),
-                new NegativeSpecialEffects());
+                NegativeSpecialEffects.overworldLike());
     }
 
     /** 每个客户端 tick 检查维度，切换整屏反色后处理。 */
