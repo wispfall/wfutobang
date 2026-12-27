@@ -17,6 +17,8 @@ public class Wfutobang {
         ModFeatures.FEATURES.register(modEventBus);
         // 群系源必须单独注册到 mod 总线，否则主世界维度 JSON 找不到 wfutobang:boundary_zone
         ModFeatures.BIOME_SOURCES.register(modEventBus);
+        // 创造模式物品栏里单独的 wfutobang 分类
+        ModCreativeTabs.TABS.register(modEventBus);
 
         NeoForge.EVENT_BUS.addListener(PortalPrompt::onRightClickBlock);
         NeoForge.EVENT_BUS.addListener(PortalPrompt::onPlayerJoin);

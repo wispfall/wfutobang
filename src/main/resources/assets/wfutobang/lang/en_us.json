@@ -5,5 +5,6 @@
   "item.wfutobang.yuan_item": "Yuan",
   "item.wfutobang.negative_core_item": "Negative Core",
   "biome.wfutobang.boundary_zone": "Boundary Zone",
-  "death.attack.wfutobang.human": "%1$s answered y"
+  "death.attack.wfutobang.human": "%1$s answered y",
+  "itemGroup.wfutobang": "wfutobang"
 }
