@@ -117,14 +117,92 @@ public class PortalPrompt {
         }
         BlockPos origin = findPortalFrame(serverLevel, pos);
         if (origin == null) {
-            // 不再静默：右键了负元块但门框不达标，把原因留进日志
-            LOG.info("右键负元块 {}，门框检测未通过（需 4x5 含四角，门洞 2x3 为空气或传送门）", pos.toShortString());
+            // 不再静默：把最接近的那扇门画成格子图发给玩家，哪格不对一眼可见
+            Player player = event.getEntity();
+            describeFailure(serverLevel, pos, player);
             return;
         }
         Player player = event.getEntity();
+        if (!(player instanceof ServerPlayer serverPlayer)) {
+            return;
+        }
         LOG.info("右键触发问答，玩家 {} 门框左下角 {}", player.getName().getString(), origin.toShortString());
-        prompt(serverLevel, player, origin);
+        // 记下这扇门与待答状态（/wfutobang n 激活时按它找门），然后以玩家身份执行 prompt 命令发问
+        PENDING_FRAMES.put(player.getUUID(), origin);
+        Pending.mark(serverLevel.getServer(), player.getUUID());
+        serverLevel.getServer().getCommands()
+                .performPrefixedCommand(serverPlayer.createCommandSourceStack(), "wfutobang prompt");
         event.setCanceled(true);
+    }
+
+    /**
+     * 门框检测失败时：以被右键的方块为基准，枚举它可能所在的 4×5 门框位置，
+     * 取"不匹配格子最少"的那扇门画格子图发给玩家并写日志。
+     * 格子含义：# 负元块  · 空气  o 传送门  X 不该出现的方块（括号里是方块 ID）
+     */
+    private static void describeFailure(ServerLevel level, BlockPos clicked, Player player) {
+        Direction bestRight = Direction.EAST;
+        BlockPos bestBase = null;
+        int bestMiss = Integer.MAX_VALUE;
+        for (Direction right : new Direction[]{Direction.EAST, Direction.SOUTH}) {
+            for (int u = -3; u <= 0; u++) {
+                for (int v = -4; v <= 0; v++) {
+                    BlockPos base = clicked.relative(right, -u).offset(0, -v, 0);
+                    int miss = countMismatch(level, base, right);
+                    if (miss < bestMiss) {
+                        bestMiss = miss;
+                        bestBase = base;
+                        bestRight = right;
+                    }
+                }
+            }
+        }
+        player.sendSystemMessage(Component.literal(
+                "[门框] 检测未通过：以左下角 " + bestBase.toShortString() + " 为基准有 " + bestMiss + " 格不符合。"));
+        player.sendSystemMessage(Component.literal("[门框] 格子图（上=高 4 宽，#=负元块 ·=空气 o=传送门 X=不符的方块）:"));
+        for (int v = 4; v >= 0; v--) {
+            StringBuilder row = new StringBuilder();
+            for (int u = 0; u < 4; u++) {
+                BlockPos p = bestBase.relative(bestRight, u).offset(0, v, 0);
+                row.append(cell(level, p, u == 0 || u == 3 || v == 0 || v == 4)).append(' ');
+            }
+            player.sendSystemMessage(Component.literal("  y+" + v + "  " + row));
+            LOG.info("门框检测失败 左下角={} 沿={} y+{} {}", bestBase.toShortString(), bestRight.getName(), v, row);
+        }
+        player.sendSystemMessage(Component.literal("[门框] 标准门框：4 宽 × 5 高，四边 14 块全是负元块（含四角），中间 2×3 空气或传送门。"));
+    }
+
+    /** 统计以 base 为左下角的 4×5 范围里有多少格不符合门框规则。 */
+    private static int countMismatch(BlockGetter level, BlockPos base, Direction right) {
+        int miss = 0;
+        for (int u = 0; u < 4; u++) {
+            for (int v = 0; v < 5; v++) {
+                BlockPos pos = base.relative(right, u).offset(0, v, 0);
+                BlockState state = level.getBlockState(pos);
+                boolean edge = u == 0 || u == 3 || v == 0 || v == 4;
+                boolean ok = edge ? state.is(ModBlocks.NEGATIVE_FRAME_BLOCK.get())
+                        : state.isAir() || state.is(ModBlocks.NEGATIVE_PORTAL.get());
+                if (!ok) {
+                    miss++;
+                }
+            }
+        }
+        return miss;
+    }
+
+    /** 单格字符：符合规则给符号，不符合给 X(方块ID)。 */
+    private static String cell(BlockGetter level, BlockPos pos, boolean edge) {
+        BlockState state = level.getBlockState(pos);
+        if (state.is(ModBlocks.NEGATIVE_FRAME_BLOCK.get())) {
+            return "#";
+        }
+        if (state.isAir()) {
+            return edge ? "X(空气)" : "·";
+        }
+        if (state.is(ModBlocks.NEGATIVE_PORTAL.get())) {
+            return edge ? "X(传送门)" : "o";
+        }
+        return "X(" + net.minecraft.core.registries.BuiltInRegistries.BLOCK.getKey(state.getBlock()) + ")";
     }
 
     public static void onPlayerJoin(PlayerEvent.PlayerLoggedInEvent event) {
