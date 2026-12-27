@@ -8,5 +8,6 @@
   "item.wfutobang.negative_core_item": "负之元心",
   "biome.wfutobang.boundary_zone": "交界之处",
   "itemGroup.wfutobang": "wfutobang",
-  "death.attack.wfutobang.human": "%1$s 回答了 y"
+  "death.attack.wfutobang.human": "%1$s 回答了 y",
+  "block.wfutobang.negative_fire": "负火"
 }

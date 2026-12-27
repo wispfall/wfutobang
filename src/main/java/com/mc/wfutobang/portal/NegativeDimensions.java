@@ -16,6 +16,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.chunk.LevelChunk;
 import net.minecraft.world.level.levelgen.Heightmap;
 
 /**
@@ -63,10 +64,28 @@ public final class NegativeDimensions {
         double forwardZ = Mth.cos(yaw * Mth.DEG_TO_RAD);
         int bx = Mth.floor(player.getX() - forwardX * 2.0D);
         int bz = Mth.floor(player.getZ() - forwardZ * 2.0D);
-        int by = destination.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, bx, bz);
+        int by = surfaceY(destination, bx, bz);
         LAST_TELEPORT.put(player.getUUID(), from.getGameTime());
         player.teleportTo(destination, bx + 0.5D, by, bz + 0.5D, Set.of(), yaw, player.getXRot(), true);
         buildReturnPortal(destination, bx, by, bz);
+    }
+
+    /**
+     * 地表高度。必须先把目标区块同步加载（或生成）好再查：
+     * 1.21.9 起 {@code Level.getHeight} 对未加载的区块不去生成，直接返回世界最底层（min_y），
+     * 这就是之前传送过去总落在 -64 的原因。
+     */
+    private static int surfaceY(ServerLevel level, int x, int z) {
+        Heightmap.Types type = Heightmap.Types.MOTION_BLOCKING_NO_LEAVES;
+        try {
+            LevelChunk chunk = level.getChunk(x >> 4, z >> 4);
+            if (chunk != null) {
+                return chunk.getHeight(type, x & 15, z & 15) + 1;
+            }
+        } catch (IllegalStateException ignored) {
+            // 区块生成失败时退回原方法，至少不中断传送
+        }
+        return level.getHeight(type, x, z);
     }
 
     /** 在落点以南 2 格建一扇标准回程门，门洞朝向落点；附近已有传送门则不建。 */
@@ -78,9 +97,7 @@ public final class NegativeDimensions {
         }
         int frameZ = z + 2;
         int frameX = x - 2;
-        int baseY = Math.max(
-                level.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, frameX, frameZ),
-                level.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, frameX + 3, frameZ));
+        int baseY = Math.max(surfaceY(level, frameX, frameZ), surfaceY(level, frameX + 3, frameZ));
         BlockPos base = new BlockPos(frameX, baseY, frameZ);
         for (int u = 0; u < 4; u++) {
             for (int v = 0; v < 5; v++) {

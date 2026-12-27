@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_fire_floor",
+  "textures": {
+    "fire": "wfutobang:block/negative_fire_1"
+  },
+  "render_type": "minecraft:cutout"
+}

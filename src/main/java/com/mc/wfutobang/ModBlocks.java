@@ -1,5 +1,6 @@
 package com.mc.wfutobang;
 
+import com.mc.wfutobang.portal.NegativeFireBlock;
 import com.mc.wfutobang.portal.NegativeFrameBlock;
 import com.mc.wfutobang.portal.NegativePortalBlock;
 import net.minecraft.core.registries.Registries;
@@ -30,7 +31,7 @@ public class ModBlocks {
                     .strength(3.0F, 6.0F)
                     .sound(SoundType.DEEPSLATE)));
 
-    /** 负元块：传送门框架专用，比负块更深更硬；摆成标准门框时自动触发提问。 */
+    /** 负元块：传送门框架专用，比负块更深更硬；拼出门框（原版规则）时自动触发提问。 */
     public static final DeferredBlock<Block> NEGATIVE_FRAME_BLOCK = BLOCKS.register(
             "negative_frame_block",
             id -> new NegativeFrameBlock(props(id)
@@ -47,6 +48,18 @@ public class ModBlocks {
                     .strength(-1.0F, 3600000.0F)
                     .sound(SoundType.GLASS)
                     .lightLevel(state -> 6)));
+
+    /** 负火：手持负之元心右键点燃；主世界不扩散，负世界向周围任意方块扩散。 */
+    public static final DeferredBlock<NegativeFireBlock> NEGATIVE_FIRE = BLOCKS.register(
+            "negative_fire",
+            id -> new NegativeFireBlock(props(id)
+                    .replaceable()
+                    .mapColor(MapColor.COLOR_PURPLE)
+                    .noCollision()
+                    .noOcclusion()
+                    .strength(0.0F)
+                    .sound(SoundType.WOOL)
+                    .lightLevel(state -> 11)));
 
     /** 带注册键的方块属性。 */
     private static BlockBehaviour.Properties props(net.minecraft.resources.ResourceLocation id) {

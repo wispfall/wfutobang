@@ -22,9 +22,9 @@ public class ModItems {
     public static final DeferredItem<Item> YUAN = ITEMS.register(
             "yuan_item", id -> new Item(props(id)));
 
-    /** 负之元心：普通合成材料。 */
-    public static final DeferredItem<Item> NEGATIVE_CORE = ITEMS.register(
-            "negative_core_item", id -> new Item(props(id)));
+    /** 负之元心：手持右键方块点燃负火，同时也是合成材料。 */
+    public static final DeferredItem<NegativeCoreItem> NEGATIVE_CORE = ITEMS.register(
+            "negative_core_item", id -> new NegativeCoreItem(props(id)));
 
     /** 负块的方块物品。 */
     public static final DeferredItem<BlockItem> NEGATIVE_BLOCK_ITEM = ITEMS.register(
