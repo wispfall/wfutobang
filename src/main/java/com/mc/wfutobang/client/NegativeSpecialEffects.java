@@ -1,6 +1,7 @@
 package com.mc.wfutobang.client;
 
 import net.minecraft.client.renderer.DimensionSpecialEffects;
+import net.minecraft.core.Holder;
 import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.dimension.BuiltinDimensionTypes;
@@ -57,8 +58,11 @@ public class NegativeSpecialEffects extends DimensionSpecialEffects {
         }
         resolved = true;
         try {
+            // 1.21.10 的 Registry#get 返回 Optional<Reference<T>>，要从 Reference 里取值
             DimensionType type = access.lookupOrThrow(Registries.DIMENSION_TYPE)
-                    .get(BuiltinDimensionTypes.OVERWORLD);
+                    .get(BuiltinDimensionTypes.OVERWORLD)
+                    .map(Holder.Reference::value)
+                    .orElse(null);
             DimensionSpecialEffects effects = type == null ? null : DimensionSpecialEffects.forType(type);
             if (effects != null && effects.skyType() != null) {
                 overworldSkyType = effects.skyType();
