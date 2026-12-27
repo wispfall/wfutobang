@@ -48,6 +48,8 @@ import net.neoforged.neoforge.event.tick.ServerTickEvent;
  */
 public class PortalPrompt {
 
+    private static final org.slf4j.Logger LOG = org.slf4j.LoggerFactory.getLogger("wfutobang");
+
     public static final String PROMPT =
             "Are you human?[y/n]<Input \"/wfutobang n\" to continue.>";
 
@@ -81,6 +83,7 @@ public class PortalPrompt {
         if (origin == null) {
             return;
         }
+        LOG.info("检测到完整门框，左下角 {}", origin.toShortString());
         for (Player player : level.players()) {
             if (player.distanceToSqr(pos.getX(), pos.getY(), pos.getZ()) > 16.0D * 16.0D) {
                 continue;
@@ -114,9 +117,12 @@ public class PortalPrompt {
         }
         BlockPos origin = findPortalFrame(serverLevel, pos);
         if (origin == null) {
+            // 不再静默：右键了负元块但门框不达标，把原因留进日志
+            LOG.info("右键负元块 {}，门框检测未通过（需 4x5 含四角，门洞 2x3 为空气或传送门）", pos.toShortString());
             return;
         }
         Player player = event.getEntity();
+        LOG.info("右键触发问答，玩家 {} 门框左下角 {}", player.getName().getString(), origin.toShortString());
         prompt(serverLevel, player, origin);
         event.setCanceled(true);
     }
@@ -199,11 +205,12 @@ public class PortalPrompt {
                 BlockPos pos = base.relative(right, u).offset(0, v, 0);
                 BlockState state = level.getBlockState(pos);
                 row.append(state.is(ModBlocks.NEGATIVE_FRAME_BLOCK.get()) ? '#'
-                        : state.isAir() ? '·' : 'X');
+                        : state.isAir() ? '·'
+                        : state.is(ModBlocks.NEGATIVE_PORTAL.get()) ? 'o' : 'X');
             }
             player.sendSystemMessage(Component.literal("  y+" + v + "  " + row));
         }
-        player.sendSystemMessage(Component.literal("[诊断] 标准门框应为四边 #、中间 2×3 为 ·，宽 4 高 5，必须含四角。"));
+        player.sendSystemMessage(Component.literal("[诊断] 标准门框应为四边 #、中间 2×3 为 · 或已激活传送门 o，宽 4 高 5，必须含四角。"));
         return 1;
     }
 
@@ -283,7 +290,7 @@ public class PortalPrompt {
         return null;
     }
 
-    /** 4×5 框架：14 块负元块（含四角）+ 内部 2×3 必须为空。 */
+    /** 4×5 框架：14 块负元块（含四角）+ 内部 2×3 为空气或已激活的传送门方块。 */
     private static boolean isPortalFrame(BlockGetter level, BlockPos base, Direction right) {
         for (int u = 0; u < 4; u++) {
             for (int v = 0; v < 5; v++) {
@@ -294,7 +301,7 @@ public class PortalPrompt {
                     if (!state.is(ModBlocks.NEGATIVE_FRAME_BLOCK.get())) {
                         return false;
                     }
-                } else if (!state.isAir()) {
+                } else if (!state.isAir() && !state.is(ModBlocks.NEGATIVE_PORTAL.get())) {
                     return false;
                 }
             }
