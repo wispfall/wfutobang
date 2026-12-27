@@ -19,6 +19,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -28,20 +29,25 @@ import net.minecraft.world.phys.shapes.CollisionContext;
  * <p>
  * 贴图是原版火焰反色改出来的蓝紫色火焰，模型沿用原版火焰的模板，朝向也和原版一样按周围实心方块决定。
  * <ul>
- *   <li>主世界：不扩散、不熄灭，一直烧着；</li>
- *   <li>负世界：每个 tick 有概率向周围 1 格内的空气扩散，不挑方块（原版只烧可燃方块），
- *       也有小概率自熄，不会无限铺满已加载区域。</li>
+ *   <li>主世界：不扩散，烧 10 秒后熄灭；</li>
+ *   <li>负世界：每秒有概率向周围 1 格内的空气扩散，不挑方块（原版只烧可燃方块），
+ *       但只往"旁边有实体方块可依附"的空气格蔓延，不会往纯空气里飘火；每团烧 211 秒后熄灭。</li>
  *   <li>放在负元块门框旁时，按原版"点火激活传送门"的逻辑去检测门框（见 PortalPrompt）。</li>
  * </ul>
  */
 public class NegativeFireBlock extends Block {
 
-    /** 两次扩散判定之间的 tick 数（1.5 秒）。 */
-    private static final int TICK_INTERVAL = 30;
-    /** 负世界里每次判定的扩散概率。 */
-    private static final float SPREAD_CHANCE = 0.4F;
-    /** 负世界里每次判定的自熄概率。 */
-    private static final float BURNOUT_CHANCE = 0.05F;
+    /** 负世界里每秒判定一次扩散/寿命。 */
+    private static final int TICK_INTERVAL = 20;
+    /** 主世界寿命：10 秒。 */
+    private static final int OVERWORLD_LIFETIME_TICKS = 10 * 20;
+    /** 负世界寿命：211 秒 = 211 次每秒判定。 */
+    public static final int NEGATIVE_LIFETIME_SECONDS = 211;
+    /** 负世界里每秒的扩散概率。 */
+    private static final float SPREAD_CHANCE = 0.3F;
+
+    /** 负世界里已燃烧的秒数，存进方块状态，区块存档后也在。 */
+    public static final IntegerProperty AGE = IntegerProperty.create("age", 0, NEGATIVE_LIFETIME_SECONDS);
 
     public static final BooleanProperty NORTH = BlockStateProperties.NORTH;
     public static final BooleanProperty EAST = BlockStateProperties.EAST;
@@ -99,36 +105,59 @@ public class NegativeFireBlock extends Block {
         return state.setValue(PROPERTY_BY_DIRECTION.get(direction), solid);
     }
 
-    /** 放下后：排一个扩散 tick，并走原版"点火 → 检查门框"的逻辑。 */
+    /** 放下后：主世界排一个 10 秒后的熄灭 tick；负世界按秒计数，并走原版"点火 → 检查门框"的逻辑。 */
     @Override
     protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean isMoving) {
         if (level.isClientSide()) {
             return;
         }
-        level.scheduleTick(pos, this, TICK_INTERVAL + level.random.nextInt(TICK_INTERVAL));
+        if (NegativeDimensions.NEGATIVE_LEVEL.equals(level.dimension())) {
+            level.scheduleTick(pos, this, TICK_INTERVAL);
+        } else {
+            level.scheduleTick(pos, this, OVERWORLD_LIFETIME_TICKS);
+        }
         if (level instanceof net.minecraft.server.level.ServerLevel serverLevel) {
             PortalPrompt.onNegativeFirePlaced(serverLevel, pos);
         }
     }
 
-    /** 扩散与自熄。主世界直接返回（不扩散也不熄灭），只续排 tick。 */
+    /**
+     * 主世界：到点熄灭。
+     * 负世界：每秒 age+1 并续排，满 211 秒熄灭；活着时有概率向有依附的空气格扩散。
+     */
     @Override
     protected void tick(BlockState state, net.minecraft.server.level.ServerLevel level, BlockPos pos, RandomSource random) {
-        level.scheduleTick(pos, this, TICK_INTERVAL + random.nextInt(TICK_INTERVAL));
         if (!NegativeDimensions.NEGATIVE_LEVEL.equals(level.dimension())) {
-            return;
-        }
-        if (random.nextFloat() < BURNOUT_CHANCE) {
             level.setBlock(pos, Blocks.AIR.defaultBlockState(), 3);
             return;
         }
+        int age = state.getValue(AGE);
+        if (age >= NEGATIVE_LIFETIME_SECONDS) {
+            level.setBlock(pos, Blocks.AIR.defaultBlockState(), 3);
+            return;
+        }
+        // 同方块换状态不会触发 onPlace，所以这里自己续排下一秒
+        level.setBlock(pos, state.setValue(AGE, age + 1), 2);
+        level.scheduleTick(pos, this, TICK_INTERVAL);
         if (random.nextFloat() < SPREAD_CHANCE) {
             BlockPos target = pos.offset(random.nextInt(3) - 1, random.nextInt(3) - 1, random.nextInt(3) - 1);
-            // 只在已加载区块里扩散，目标必须是空气（任何方块旁边的空气都行，不挑可燃性）
-            if (!target.equals(pos) && level.hasChunkAt(target) && level.getBlockState(target).isAir()) {
+            // 只在已加载区块里扩散；目标必须是空气且旁边有实体方块可依附，不会往纯空气里飘
+            if (!target.equals(pos) && level.hasChunkAt(target) && level.getBlockState(target).isAir()
+                    && hasSupport(level, target)) {
                 level.setBlock(target, stateWithNeighbors(level, target), 3);
             }
         }
+    }
+
+    /** 这一格周围 6 格里是否有非空气、非火的方块（任何方块都算，不挑可燃性）。 */
+    private static boolean hasSupport(BlockGetter level, BlockPos pos) {
+        for (Direction direction : Direction.values()) {
+            BlockState neighbor = level.getBlockState(pos.relative(direction));
+            if (!neighbor.isAir() && !neighbor.is(com.mc.wfutobang.ModBlocks.NEGATIVE_FIRE.get())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** 和原版火一样：碰到就把实体点着 8 秒。 */
@@ -155,6 +184,6 @@ public class NegativeFireBlock extends Block {
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(NORTH, EAST, SOUTH, WEST, UP);
+        builder.add(NORTH, EAST, SOUTH, WEST, UP, AGE);
     }
 }
