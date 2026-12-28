@@ -5,6 +5,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -1019,19 +1020,20 @@ public final class ReversedContent {
 
     /** 右键「负界核心」：在主世界与负世界之间往返（附带缓降）。 */
     private void onRightClick(net.neoforged.neoforge.event.entity.player.PlayerInteractEvent.RightClickItem event) {
-        if (!(event.getItemStack().getItem() instanceof CoreItem) || event.getEntity().level().isClientSide()) {
+        if (!(event.getItemStack().getItem() instanceof CoreItem) || !(event.getEntity() instanceof ServerPlayer player)
+                || player.level().isClientSide()) {
             return;
         }
-        Player player = event.getEntity();
-        if (player.getServer() == null) {
+        var server = player.level().getServer();
+        if (server == null) {
             return;
         }
         String here = player.level().dimension().location().toString();
         String target = here.equals("wfutobang:evitagen") ? "minecraft:overworld" : "wfutobang:evitagen";
         var src = player.createCommandSourceStack().withPermission(2);
-        player.getServer().getCommands().performPrefixedCommand(src,
+        server.getCommands().performPrefixedCommand(src,
                 "effect give @s minecraft:slow_falling 12 0 true");
-        player.getServer().getCommands().performPrefixedCommand(src,
+        server.getCommands().performPrefixedCommand(src,
                 "execute in " + target + " run tp @s ~ 130 ~");
         event.setCanceled(true);
         event.setCancellationResult(InteractionResult.SUCCESS);
