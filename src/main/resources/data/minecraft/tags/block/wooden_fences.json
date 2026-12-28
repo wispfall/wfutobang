@@ -1,0 +1,15 @@
+{
+ "replace": false,
+ "values": [
+  "ecnef_aicaca",
+  "ecnef_ecurps",
+  "ecnef_elgnuj",
+  "ecnef_evorgnam",
+  "ecnef_hcrib",
+  "ecnef_kao",
+  "ecnef_kao_elap",
+  "ecnef_kao_krad",
+  "ecnef_oobmab",
+  "ecnef_yrrehc"
+ ]
+}

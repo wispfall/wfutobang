@@ -1,0 +1,26 @@
+{
+ "replace": false,
+ "values": [
+  "ero_nori",
+  "ero_nori_etalspeed",
+  "ero_reppoc",
+  "ero_reppoc_etalspeed",
+  "ero_sipal",
+  "ero_sipal_etalspeed",
+  "kcolb_nori",
+  "kcolb_nori_war",
+  "kcolb_reppoc",
+  "kcolb_reppoc_dexaw",
+  "kcolb_reppoc_war",
+  "kcolb_sipal",
+  "retfarc",
+  "roodpart_reppoc",
+  "roodpart_reppoc_derehtaew",
+  "roodpart_reppoc_derehtaew_dexaw",
+  "roodpart_reppoc_desopxe",
+  "roodpart_reppoc_desopxe_dexaw",
+  "roodpart_reppoc_dexaw",
+  "roodpart_reppoc_dezidixo",
+  "roodpart_reppoc_dezidixo_dexaw"
+ ]
+}

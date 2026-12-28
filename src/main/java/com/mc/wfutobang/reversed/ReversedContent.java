@@ -1,18 +1,44 @@
 package com.mc.wfutobang.reversed;
 
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.component.DataComponentType;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.core.component.TypedDataComponent;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.InteractionResult;
-import net.minecraft.world.entity.player.Player;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemUseAnimation;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.level.EmptyBlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.TrappedChestBlock;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.material.Fluid;
+import net.minecraft.world.phys.shapes.CollisionContext;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
@@ -20,13 +46,21 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+import java.lang.reflect.Constructor;
+import java.lang.reflect.Field;
+import java.lang.reflect.Modifier;
 import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.function.Supplier;
+import java.util.function.ToIntFunction;
 
 /**
  * 「倒转」内容：ID 后缀、中英文名全部倒转，贴图反色。
+ * 功能照搬原版：复制原版同名物品的数据组件、用原版方块/物品类，并在交互时委托给原版同名物品。
  * 由 build_reversed_pack.py 生成，请勿手改。
  */
 @Mod("wfutobang")
@@ -37,7 +71,7 @@ public final class ReversedContent {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
     public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
 
-    /** {ID, 中文名, 英文名, B=方块物品 / I=纯物品} */
+    /** {{ID, 中文名, 英文名, B=方块物品 / I=纯物品 / b=无物品的方块}} */
     private static final String[][] DATA = {
         {"taob_aicaca", "船木欢合金", "taoB aicacA", "I"},
         {"nottub_aicaca", "钮按木欢合金", "nottuB aicacA", "B"},
@@ -990,22 +1024,30 @@ public final class ReversedContent {
     public static final Map<String, DeferredBlock<Block>> BLOCK_MAP = new HashMap<>();
 
     public ReversedContent(IEventBus modEventBus) {
+        // 第一批：不依赖其他方块的类；第二批：构造器需要别的方块（楼梯、混凝土粉末、刷怪沙等），保证被引用者已注册
+        List<String[]> lateBlocks = new ArrayList<>();
+        for (String[] row : DATA) {
+            if ("b".equals(row[3]) || "B".equals(row[3])) {
+                if (needsOtherBlock(row[0])) {
+                    lateBlocks.add(row);
+                } else {
+                    registerBlock(row[0]);
+                }
+            }
+        }
+        for (String[] row : lateBlocks) {
+            registerBlock(row[0]);
+        }
         for (String[] row : DATA) {
             String id = row[0];
-            if ("b".equals(row[3])) {
-                BLOCKS.register(id, loc -> new Block(BlockBehaviour.Properties.of().strength(1.5F, 3.5F)
-                        .setId(ResourceKey.create(Registries.BLOCK, loc))));
-            } else if ("B".equals(row[3])) {
-                BlockBehaviour.Properties props = "kcordeb".equals(id)
-                        ? BlockBehaviour.Properties.of().strength(-1.0F, 3600000.0F)
-                        : BlockBehaviour.Properties.of().strength(1.5F, 3.5F);
-                DeferredBlock<Block> db = BLOCKS.register(id, loc -> new Block(props.setId(ResourceKey.create(Registries.BLOCK, loc))));
-                BLOCK_MAP.put(id, db);
-                ALL_ITEMS.add(ITEMS.register(id, loc -> new BlockItem(db.get(),
-                        new Item.Properties().setId(ResourceKey.create(Registries.ITEM, loc)))));
-            } else {
-                ALL_ITEMS.add(ITEMS.register(id, loc -> new Item(
-                        new Item.Properties().setId(ResourceKey.create(Registries.ITEM, loc)))));
+            if ("B".equals(row[3])) {
+                DeferredBlock<Block> db = BLOCK_MAP.get(id);
+                ALL_ITEMS.add(ITEMS.register(id, loc -> {
+                    Item.Properties props = new Item.Properties().setId(ResourceKey.create(Registries.ITEM, loc));
+                    return makeBlockItem(BuiltInRegistries.ITEM.getValue(vanillaId(id)), db.get(), props);
+                }));
+            } else if ("I".equals(row[3])) {
+                ALL_ITEMS.add(ITEMS.register(id, loc -> makeItem(id, loc)));
             }
         }
         ALL_ITEMS.add(ITEMS.register("eroc", loc -> new CoreItem(
@@ -1020,6 +1062,311 @@ public final class ReversedContent {
         TABS.register(modEventBus);
         NeoForge.EVENT_BUS.addListener(this::onRightClick);
     }
+
+    /** 倒转 ID -> 原版 ID（再倒转一次）。 */
+    private static ResourceLocation vanillaId(String id) {
+        return ResourceLocation.withDefaultNamespace(new StringBuilder(id).reverse().toString());
+    }
+
+    // ======================= 方块：照搬原版类与属性 =======================
+
+    private static String rev(String s) {
+        return new StringBuilder(s).reverse().toString();
+    }
+
+    private static void registerBlock(String id) {
+        DeferredBlock<Block> db = BLOCKS.register(id, loc -> makeBlock(id, loc));
+        BLOCK_MAP.put(id, db);
+    }
+
+    private static boolean needsOtherBlock(String id) {
+        Block twin = BuiltInRegistries.BLOCK.getValue(vanillaId(id));
+        if (twin == Blocks.AIR) {
+            return false;
+        }
+        for (Constructor<?> c : twin.getClass().getConstructors()) {
+            if (Arrays.asList(c.getParameterTypes()).contains(Block.class)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static Block makeBlock(String id, ResourceLocation loc) {
+        Block twin = BuiltInRegistries.BLOCK.getValue(vanillaId(id));
+        if (twin == Blocks.AIR) {
+            return new Block(BlockBehaviour.Properties.of().strength(1.5F, 3.5F).setId(ResourceKey.create(Registries.BLOCK, loc)));
+        }
+        BlockBehaviour.Properties props = copyBlockProps(twin);
+        props.setId(ResourceKey.create(Registries.BLOCK, loc));
+        for (Constructor<?> c : sortedCtors(twin.getClass(), BlockBehaviour.Properties.class)) {
+            Class<?>[] pts = c.getParameterTypes();
+            Object[] args = new Object[pts.length];
+            boolean ok = true;
+            for (int i = 0; i < pts.length - 1 && ok; i++) {
+                Object v = resolveParam(pts[i], twin, vanillaId(id).getPath());
+                if (v == MISSING) {
+                    ok = false;
+                } else {
+                    args[i] = v;
+                }
+            }
+            if (!ok) {
+                continue;
+            }
+            args[pts.length - 1] = props;
+            try {
+                return (Block) c.newInstance(args);
+            } catch (ReflectiveOperationException | RuntimeException e) {
+                // 继续尝试下一个构造器
+            }
+        }
+        return new Block(props);   // 原版类需要无法推导的参数时退回普通方块
+    }
+
+    /** 硬度、声音、亮度、透光、碰撞、可替换、随机刻、需要正确工具 —— 全部取自原版方块。 */
+    private static BlockBehaviour.Properties copyBlockProps(Block twin) {
+        BlockState st = twin.defaultBlockState();
+        float speed = st.getDestroySpeed(EmptyBlockGetter.INSTANCE, BlockPos.ZERO);
+        BlockBehaviour.Properties p = speed < 0
+                ? BlockBehaviour.Properties.of().strength(speed, 3600000.0F)
+                : BlockBehaviour.Properties.of().strength(speed, Math.max(speed, 0.5F) * 4.0F);
+        ToIntFunction<BlockState> light = s -> st.getLightEmission();
+        p.sound(twin.getSoundType(st)).lightLevel(light);
+        if (!st.canOcclude()) {
+            p.noOcclusion();
+        }
+        if (twin.getCollisionShape(st, EmptyBlockGetter.INSTANCE, BlockPos.ZERO, CollisionContext.empty()).isEmpty()) {
+            p.noCollision();
+        }
+        if (twin.isRandomlyTicking(st)) {
+            p.randomTicks();
+        }
+        if (st.canBeReplaced()) {
+            p.replaceable();
+        }
+        if (st.requiresCorrectToolForDrops()) {
+            p.requiresCorrectToolForDrops();   // 挖掘等级：配合并入的 needs_*_tool / mineable 标签
+        }
+        return p;
+    }
+
+    // ======================= 物品：照搬原版组件与行为 =======================
+
+    private static Item makeItem(String id, ResourceLocation loc) {
+        Item twin = BuiltInRegistries.ITEM.getValue(vanillaId(id));
+        Item.Properties full = new Item.Properties().setId(ResourceKey.create(Registries.ITEM, loc));
+        if (twin == Items.AIR) {
+            return new Item(full);
+        }
+        for (TypedDataComponent<?> tv : twin.components()) {
+            if (tv.type() == DataComponents.ITEM_MODEL) {
+                continue;   // 模型用我们自己的反色版本
+            }
+            setComponent(full, tv.type(), tv.value());
+        }
+        trySetStacksTo(full, twin);
+        Item.Properties bare = new Item.Properties().setId(ResourceKey.create(Registries.ITEM, loc));
+        trySetStacksTo(bare, twin);
+        String path = vanillaId(id).getPath();
+        if (path.endsWith("_spawn_egg")) {
+            // 1.21.10 刷怪蛋的实体类型挂在 Properties 上，不复制的话刷不出东西
+            try {
+                @SuppressWarnings({"unchecked", "rawtypes"})
+                EntityType type = (EntityType) BuiltInRegistries.ENTITY_TYPE.getValue(ResourceLocation.withDefaultNamespace(path.substring(0, path.length() - 10)));
+                full.spawnEgg(type);
+                bare.spawnEgg(type);
+            } catch (RuntimeException e) {
+                // 忽略：交给委托
+            }
+        }
+        for (Constructor<?> c : sortedCtors(twin.getClass(), Item.Properties.class)) {
+            Class<?>[] pts = c.getParameterTypes();
+            Object[] args = new Object[pts.length];
+            boolean ok = true;
+            for (int i = 0; i < pts.length - 1 && ok; i++) {
+                Object v = resolveParam(pts[i], twin, path);
+                if (v == MISSING) {
+                    ok = false;
+                } else {
+                    args[i] = v;
+                }
+            }
+            if (!ok) {
+                continue;
+            }
+            Item item = tryConstruct(c, args, full);
+            if (item == null) {
+                item = tryConstruct(c, args, bare);   // 构造器自己会设置组件，重复时改用空属性再试
+            }
+            if (item != null) {
+                return item;
+            }
+        }
+        return new MimicItem(twin, full);
+    }
+
+    private static void trySetStacksTo(Item.Properties props, Item twin) {
+        try {
+            props.stacksTo(Math.max(1, twin.getDefaultInstance().getMaxStackSize()));   // 耐久物品必须 stacksTo(1)
+        } catch (RuntimeException e) {
+            // 已经由组件 max_stack_size 覆盖
+        }
+    }
+
+    private static Item tryConstruct(Constructor<?> c, Object[] args, Item.Properties props) {
+        try {
+            args[args.length - 1] = props;
+            return (Item) c.newInstance(args);
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            return null;
+        }
+    }
+
+    /** 方块物品：原版类若是「Block + Properties」构造（双层植物、脚手架、床、水生植物）就照搬，否则普通 BlockItem。 */
+    private static Item makeBlockItem(Item twin, Block block, Item.Properties props) {
+        if (twin != Items.AIR) {
+            for (Constructor<?> c : sortedCtors(twin.getClass(), Item.Properties.class)) {
+                Class<?>[] pts = c.getParameterTypes();
+                if (pts.length == 2 && pts[0] == Block.class) {
+                    try {
+                        return (Item) c.newInstance(block, props);
+                    } catch (ReflectiveOperationException | RuntimeException e) {
+                        // 退回普通 BlockItem
+                    }
+                }
+            }
+        }
+        return new BlockItem(block, props);
+    }
+
+    // ======================= 参数推导：从原版实例的同类型字段读取 =======================
+
+    private static final Object MISSING = new Object();
+
+    private static List<Constructor<?>> sortedCtors(Class<?> cls, Class<?> props) {
+        List<Constructor<?>> list = new ArrayList<>();
+        for (Constructor<?> c : cls.getConstructors()) {
+            Class<?>[] pts = c.getParameterTypes();
+            if (pts.length > 0 && pts[pts.length - 1] == props) {
+                list.add(c);
+            }
+        }
+        list.sort(Comparator.comparingInt(Constructor::getParameterCount));
+        return list;
+    }
+
+    /** 在原版实例（含父类）里找唯一一个该类型的实例字段并读出来；有多个则放弃。 */
+    private static Object readField(Class<?> type, Object bean) {
+        Object found = null;
+        for (Class<?> c = bean.getClass(); c != null && c != Object.class; c = c.getSuperclass()) {
+            for (Field f : c.getDeclaredFields()) {
+                if (Modifier.isStatic(f.getModifiers()) || f.getType() != type) {
+                    continue;
+                }
+                if (found != null) {
+                    return null;
+                }
+                try {
+                    f.setAccessible(true);
+                    found = f.get(bean);
+                } catch (ReflectiveOperationException | RuntimeException e) {
+                    return null;
+                }
+            }
+        }
+        return found;
+    }
+
+    /** 原版方块 -> 对应的倒转方块（没注册就原样）。 */
+    private static Block reversedOr(Block b) {
+        ResourceLocation key = BuiltInRegistries.BLOCK.getKey(b);
+        if (key == null || !"minecraft".equals(key.getNamespace())) {
+            return b;
+        }
+        Block r = BuiltInRegistries.BLOCK.getValue(ResourceLocation.fromNamespaceAndPath(MODID, rev(key.getPath())));
+        return r == Blocks.AIR ? b : r;
+    }
+
+    private static Object resolveParam(Class<?> t, Object twin, String path) {
+        if (t == BlockState.class) {
+            Object f = readField(BlockState.class, twin);
+            return f != null ? reversedOr(((BlockState) f).getBlock()).defaultBlockState() : ((Block) twin).defaultBlockState();
+        }
+        Object v = readField(t, twin);
+        if (v != null) {
+            return t == Block.class ? reversedOr((Block) v) : v;
+        }
+        if (t == Fluid.class) {
+            return BuiltInRegistries.FLUID.getValue(ResourceLocation.withDefaultNamespace(path.contains("lava") ? "lava" : "water"));
+        }
+        if (t == EntityType.class) {
+            String e = path;
+            for (String suffix : new String[]{"_spawn_egg", "_bucket", "_on_a_stick"}) {
+                if (e.endsWith(suffix)) {
+                    e = e.substring(0, e.length() - suffix.length());
+                }
+            }
+            if (path.contains("strider")) {
+                e = "strider";
+            } else if (path.contains("pig")) {
+                e = "pig";
+            } else if (e.endsWith("_boat")) {
+                e = e.contains("chest") ? "chest_boat" : "boat";
+            }
+            return BuiltInRegistries.ENTITY_TYPE.getValue(ResourceLocation.withDefaultNamespace(e));
+        }
+        if (t == Supplier.class) {
+            return (Supplier<BlockEntityType<?>>) () -> twin instanceof TrappedChestBlock ? BlockEntityType.TRAPPED_CHEST : BlockEntityType.CHEST;
+        }
+        if (t == SoundEvent.class) {
+            return twin.getClass().getSimpleName().contains("Chest") ? SoundEvents.CHEST_OPEN : SoundEvents.BRUSH_GENERIC;
+        }
+        if (t == int.class) {
+            return twin instanceof Item item ? Math.max(1, item.getDefaultInstance().getMaxDamage()) : 20;
+        }
+        if (t == boolean.class) {
+            return false;
+        }
+        if (t == float.class) {
+            return 0.0F;
+        }
+        if (t == Direction.class) {
+            return Direction.UP;
+        }
+        return MISSING;
+    }
+
+    @SuppressWarnings({"unchecked", "rawtypes"})
+    private static void setComponent(Item.Properties props, DataComponentType<?> type, Object value) {
+        props.component((DataComponentType) type, value);
+    }
+
+    /** 委托物品：所有交互都交给原版同名物品处理，数据组件已复制所以数值一致。 */
+    public static final class MimicItem extends Item {
+        private final Item vanilla;
+
+        public MimicItem(Item vanilla, Properties props) {
+            super(props);
+            this.vanilla = vanilla;
+        }
+
+        @Override public InteractionResult useOn(UseOnContext ctx) { return vanilla.useOn(ctx); }
+        @Override public InteractionResult use(Level level, Player player, InteractionHand hand) { return vanilla.use(level, player, hand); }
+        @Override public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity entity) { return vanilla.finishUsingItem(stack, level, entity); }
+        @Override public void releaseUsing(ItemStack stack, Level level, LivingEntity entity, int time) { vanilla.releaseUsing(stack, level, entity, time); }
+        @Override public int getUseDuration(ItemStack stack, LivingEntity entity) { return vanilla.getUseDuration(stack, entity); }
+        @Override public ItemUseAnimation getUseAnimation(ItemStack stack) { return vanilla.getUseAnimation(stack); }
+        @Override public boolean useOnRelease(ItemStack stack) { return vanilla.useOnRelease(stack); }
+        @Override public InteractionResult interactLivingEntity(ItemStack stack, Player player, LivingEntity target, InteractionHand hand) { return vanilla.interactLivingEntity(stack, player, target, hand); }
+        @Override public void hurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) { vanilla.hurtEnemy(stack, target, attacker); }
+        @Override public void postHurtEnemy(ItemStack stack, LivingEntity target, LivingEntity attacker) { vanilla.postHurtEnemy(stack, target, attacker); }
+        @Override public void inventoryTick(ItemStack stack, ServerLevel level, Entity entity, EquipmentSlot slot) { vanilla.inventoryTick(stack, level, entity, slot); }
+        @Override public boolean isCorrectToolForDrops(ItemStack stack, BlockState state) { return vanilla.isCorrectToolForDrops(stack, state); }
+        @Override public float getAttackDamageBonus(Entity target, float damage, DamageSource source) { return vanilla.getAttackDamageBonus(target, damage, source); }
+    }
+
+    // ======================= 负界核心 =======================
 
     /** 右键「负界核心」：在主世界与负世界之间往返（附带缓降）。 */
     private void onRightClick(net.neoforged.neoforge.event.entity.player.PlayerInteractEvent.RightClickItem event) {

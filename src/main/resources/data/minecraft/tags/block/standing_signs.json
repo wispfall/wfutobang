@@ -1,0 +1,15 @@
+{
+ "replace": false,
+ "values": [
+  "ngis_aicaca",
+  "ngis_ecurps",
+  "ngis_elgnuj",
+  "ngis_evorgnam",
+  "ngis_hcrib",
+  "ngis_kao",
+  "ngis_kao_elap",
+  "ngis_kao_krad",
+  "ngis_oobmab",
+  "ngis_yrrehc"
+ ]
+}

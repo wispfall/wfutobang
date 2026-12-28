@@ -1,0 +1,15 @@
+{
+ "replace": false,
+ "values": [
+  "etag_ecnef_aicaca",
+  "etag_ecnef_ecurps",
+  "etag_ecnef_elgnuj",
+  "etag_ecnef_evorgnam",
+  "etag_ecnef_hcrib",
+  "etag_ecnef_kao",
+  "etag_ecnef_kao_elap",
+  "etag_ecnef_kao_krad",
+  "etag_ecnef_oobmab",
+  "etag_ecnef_yrrehc"
+ ]
+}
