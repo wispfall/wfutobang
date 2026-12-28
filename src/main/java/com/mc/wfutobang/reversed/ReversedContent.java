@@ -2,6 +2,7 @@ package com.mc.wfutobang.reversed;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.component.TypedDataComponent;
@@ -31,9 +32,11 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.EmptyBlockGetter;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.TrappedChestBlock;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
@@ -48,13 +51,16 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
+import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.function.Supplier;
 import java.util.function.ToIntFunction;
 
@@ -1116,12 +1122,54 @@ public final class ReversedContent {
             }
             args[pts.length - 1] = props;
             try {
-                return (Block) c.newInstance(args);
+                Block block = (Block) c.newInstance(args);
+                admitToBlockEntity(block);
+                return block;
             } catch (ReflectiveOperationException | RuntimeException e) {
                 // 继续尝试下一个构造器
             }
         }
         return new Block(props);   // 原版类需要无法推导的参数时退回普通方块
+    }
+
+    /**
+     * 带方块实体的原版类（箱子/告示牌/旗帜/音符盒/熔炉/信标/炼药锅……）：原版的方块实体类型只认原版方块，
+     * 遇到倒转方块会抛 "Invalid block entity"。这里让方块自己生成一个实体，把倒转方块补进该类型的有效名单。
+     */
+    @SuppressWarnings({"unchecked", "rawtypes"})
+    private static void admitToBlockEntity(Block block) {
+        if (!(block instanceof BaseEntityBlock)) {
+            return;
+        }
+        try {
+            Method m = null;
+            for (Class<?> c = block.getClass(); c != null && c != BaseEntityBlock.class.getSuperclass(); c = c.getSuperclass()) {
+                for (Method d : c.getDeclaredMethods()) {
+                    if (d.getName().equals("newBlockEntity") && d.getParameterCount() == 2) {
+                        m = d;
+                        break;
+                    }
+                }
+            }
+            if (m == null) {
+                return;
+            }
+            m.setAccessible(true);
+            BlockEntity be = (BlockEntity) m.invoke(block, BlockPos.ZERO, block.defaultBlockState());
+            if (be == null) {
+                return;
+            }
+            Object type = be.getType();
+            Field f = type.getClass().getDeclaredField("validBlocks");
+            f.setAccessible(true);
+            Set old = (Set) f.get(type);
+            Set now = new HashSet<>(old);
+            boolean holders = !old.isEmpty() && old.iterator().next() instanceof Holder;
+            now.add(holders ? BuiltInRegistries.BLOCK.wrapAsHolder(block) : block);
+            f.set(type, now);
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            // 名单改不了：该方块打不开界面/不显示实体，但不会崩
+        }
     }
 
     /** 硬度、声音、亮度、透光、碰撞、可替换、随机刻、需要正确工具 —— 全部取自原版方块。 */
