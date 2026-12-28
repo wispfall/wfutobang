@@ -1,0 +1,17 @@
+{
+ "feature": "wfutobang:eert_elgnuj",
+ "placement": [
+  {
+   "type": "minecraft:block_predicate_filter",
+   "predicate": {
+    "type": "minecraft:would_survive",
+    "state": {
+     "Name": "wfutobang:gnilpas_elgnuj",
+     "Properties": {
+      "stage": "0"
+     }
+    }
+   }
+  }
+ ]
+}

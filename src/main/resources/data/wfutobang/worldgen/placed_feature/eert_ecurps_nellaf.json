@@ -1,0 +1,17 @@
+{
+ "feature": "wfutobang:eert_ecurps_nellaf",
+ "placement": [
+  {
+   "type": "minecraft:block_predicate_filter",
+   "predicate": {
+    "type": "minecraft:would_survive",
+    "state": {
+     "Name": "wfutobang:gnilpas_ecurps",
+     "Properties": {
+      "stage": "0"
+     }
+    }
+   }
+  }
+ ]
+}

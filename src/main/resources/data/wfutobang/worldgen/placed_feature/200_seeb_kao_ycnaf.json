@@ -1,0 +1,17 @@
+{
+ "feature": "wfutobang:200_seeb_kao_ycnaf",
+ "placement": [
+  {
+   "type": "minecraft:block_predicate_filter",
+   "predicate": {
+    "type": "minecraft:would_survive",
+    "state": {
+     "Name": "wfutobang:gnilpas_kao",
+     "Properties": {
+      "stage": "0"
+     }
+    }
+   }
+  }
+ ]
+}
