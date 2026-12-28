@@ -992,10 +992,9 @@ public final class ReversedContent {
         for (String[] row : DATA) {
             String id = row[0];
             if ("B".equals(row[3])) {
-                BlockBehaviour.Properties props = BlockBehaviour.Properties.of().strength(1.5F, 3.5F);
-                if ("kcordeb".equals(id)) {
-                    props = BlockBehaviour.Properties.of().strength(-1.0F, 3600000.0F);
-                }
+                BlockBehaviour.Properties props = "kcordeb".equals(id)
+                        ? BlockBehaviour.Properties.of().strength(-1.0F, 3600000.0F)
+                        : BlockBehaviour.Properties.of().strength(1.5F, 3.5F);
                 DeferredBlock<Block> db = BLOCKS.register(id, loc -> new Block(props));
                 BLOCK_MAP.put(id, db);
                 ALL_ITEMS.add(ITEMS.register(id, loc -> new BlockItem(db.get(),
