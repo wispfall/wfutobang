@@ -1,42 +1,24 @@
 wfutobang「倒转之物 / 负世界」更新包
 ====================================================
 
-内容（针对 Minecraft Java 1.21.10 / NeoForge 21.10.64）：
- 1. 倒转物品 945 种：ID 后缀倒转（蛋糕 minecraft:cake -> wfutobang:ekac），
-    中文名倒转（蛋糕->糕蛋），英文名倒转（Cake->ekaC），贴图全部官方贴图反色。
+内容（Minecraft Java 1.21.10 / NeoForge 21.10.64）：
+ 1. 倒转物品 945 种：ID 后缀倒转（minecraft:cake -> wfutobang:ekac），
+    中文名倒转（蛋糕->糕蛋），英文名倒转（Cake->ekaC），贴图为官方贴图反色。
  2. 倒转配方 764 条：所有可合成物品的配方材料也换成倒转版
-    （例如倒转木棍 = 倒转木板；倒转木剑 = 倒转木板工具材料 + 倒转木棍）。
-    倒转标签 33 个（如 #wfutobang:sknalp = 倒转的木板）。
+    （倒转木棍 = 倒转木板；倒转木剑 = 倒转木板 + 倒转木棍……），倒转标签 33 个。
  3. 倒转方块 589 个（含能自然生成的方块），破坏后掉落自身。
  4. 负世界 wfutobang:evitagen：地形、表层、矿石、植被全部由倒转方块生成
-    （石头=wfutabang:enots、草方块=kcolb_ssarg……），12 个倒转生物群系棋盘分布，
-    天空/雾/水颜色也做了反色。
- 5. 负界核心 wfutabang:eroc：右键在主世界和负世界之间往返（自带缓降防摔）。
+    （石头=enots、草方块=kcolb_ssarg……），12 个倒转生物群系棋盘分布，天空/雾/水颜色反色。
+ 5. 负界核心 wfutobang:eroc：拿在手上右键（对着空气或方块都行）在主世界和负世界之间往返，自带缓降。
 
-安装（Termux 里执行）：
-  cd ~
-  unzip -o wfutobang_reversed_content.zip -d ~/wfutobang
+安装（Termux）：
   cd ~/wfutobang
-  git add -A
-  git commit -m "倒转之物 + 负世界"
-  git push
-
-然后等 GitHub Actions 跑完（这次会自动把 lang_patch 里的翻译合并进
-assets/wfutobang/lang/，不会覆盖你原来模组的翻译文件），下载 wfutobang-jar
-构建产物，替换 mods 里的旧 wfutobang jar（先删旧的！），和 wfutobang_single
-附加模组一起加载即可。
-
-游戏里怎么玩：
- - 创造模式物品栏最底下会出现「倒转之物」（desreveR）分类，945 个物品都在里面；
- - 生存可用配方合成（合成表内用倒转材料即可，无需原版材料）；
- - 拿一个「负界核心」右键 -> 进入负世界；再右键 -> 回主世界。
+  unzip -o /sdcard/Download/wfutobang_reversed_content.zip -d ~/wfutobang
+  git add -A && git commit -m "倒转之物+负世界" && git push
+  等 GitHub Actions 跑完 -> 下载 wfutobang-jar -> 删掉 mods 里旧的 wfutobang jar -> 放入新 jar。
 
 说明 / 已知取舍：
- - 水、岩浆、空气保持原版（避免流体系统问题）；下雪、结冰仍是原版方块；
- - 倒转的工作台/熔炉等只是装饰方块，没有 GUI；
- - 倒转刷怪笼、倒转箱子在地牢结构里是纯装饰（地牢宝箱的战利品表保持原版）；
- - 主模组原有内容和本更新互不影响（语言文件在 CI 里合并）。
- - 若 Actions 构建失败：把报错日志（Actions 页面里的红色部分）发我，我来修。
-
-文件来源：全部由 1.21.10 官方客户端数据 + 反色/倒转脚本生成
-（scripts/build_reversed_pack.py），非人工编写。
+ - 新 build.yml 会在 CI 里把 lang_patch 的翻译「合并」进 assets/wfutobang/lang/，不覆盖原有翻译。
+ - 水、岩浆、空气保持原版；下雪结冰仍是原版方块。
+ - 倒转工作台/熔炉/箱子/刷怪笼等是装饰方块，没有 GUI；地牢宝箱战利品表保持原版。
+ - 构建若失败，把 Actions 日志的报错段发我。

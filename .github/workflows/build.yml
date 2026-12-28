@@ -25,7 +25,7 @@ jobs:
 
       - name: Merge reversed lang files
         run: |
-          python3 - <<'EOF'
+          python3 - <<'PY'
           import json, os
           for locale in ('en_us', 'zh_cn'):
               src = f'lang_patch/{locale}.json'
@@ -39,7 +39,7 @@ jobs:
               os.makedirs(os.path.dirname(dst), exist_ok=True)
               with open(dst, 'w', encoding='utf-8') as f:
                   json.dump(base, f, ensure_ascii=False, indent=2)
-          EOF
+          PY
 
       - name: Setup Gradle cache
         uses: gradle/actions/setup-gradle@v3
