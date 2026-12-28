@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "doow_kao",
-  "doow_kao_deppirts",
-  "gol_kao",
-  "gol_kao_deppirts"
+  "wfutobang:doow_kao",
+  "wfutobang:doow_kao_deppirts",
+  "wfutobang:gol_kao",
+  "wfutobang:gol_kao_deppirts"
  ]
 }

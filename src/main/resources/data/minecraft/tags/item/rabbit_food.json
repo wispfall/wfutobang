@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "noilednad",
-  "torrac",
-  "torrac_nedlog"
+  "wfutobang:noilednad",
+  "wfutobang:torrac",
+  "wfutobang:torrac_nedlog"
  ]
 }

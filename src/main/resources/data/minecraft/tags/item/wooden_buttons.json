@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "nottub_aicaca",
-  "nottub_ecurps",
-  "nottub_elgnuj",
-  "nottub_evorgnam",
-  "nottub_hcrib",
-  "nottub_kao",
-  "nottub_kao_elap",
-  "nottub_kao_krad",
-  "nottub_oobmab",
-  "nottub_yrrehc"
+  "wfutobang:nottub_aicaca",
+  "wfutobang:nottub_ecurps",
+  "wfutobang:nottub_elgnuj",
+  "wfutobang:nottub_evorgnam",
+  "wfutobang:nottub_hcrib",
+  "wfutobang:nottub_kao",
+  "wfutobang:nottub_kao_elap",
+  "wfutobang:nottub_kao_krad",
+  "wfutobang:nottub_oobmab",
+  "wfutobang:nottub_yrrehc"
  ]
 }

@@ -1,11 +1,11 @@
 {
  "replace": false,
  "values": [
-  "doc",
-  "doc_dekooc",
-  "hsif_laciport",
-  "hsifreffup",
-  "nomlas",
-  "nomlas_dekooc"
+  "wfutobang:doc",
+  "wfutobang:doc_dekooc",
+  "wfutobang:hsif_laciport",
+  "wfutobang:hsifreffup",
+  "wfutobang:nomlas",
+  "wfutobang:nomlas_dekooc"
  ]
 }

@@ -1,10 +1,10 @@
 {
  "replace": false,
  "values": [
-  "hcrot",
-  "hcrot_enotsder",
-  "hcrot_luos",
-  "hcrot_reppoc",
-  "rewolf_sutcac"
+  "wfutobang:hcrot",
+  "wfutobang:hcrot_enotsder",
+  "wfutobang:hcrot_luos",
+  "wfutobang:hcrot_reppoc",
+  "wfutobang:rewolf_sutcac"
  ]
 }

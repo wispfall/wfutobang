@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "dnalmraf",
-  "dum",
-  "kcolb_ssarg",
-  "kcolb_ssom",
-  "lozdop",
-  "muilecym",
-  "stoor_evorgnam_yddum",
-  "trid",
-  "trid_detoor",
-  "trid_esraoc"
+  "wfutobang:dnalmraf",
+  "wfutobang:dum",
+  "wfutobang:kcolb_ssarg",
+  "wfutobang:kcolb_ssom",
+  "wfutobang:lozdop",
+  "wfutobang:muilecym",
+  "wfutobang:stoor_evorgnam_yddum",
+  "wfutobang:trid",
+  "wfutobang:trid_detoor",
+  "wfutobang:trid_esraoc"
  ]
 }

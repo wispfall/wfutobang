@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "ecam",
-  "tnedirt"
+  "wfutobang:ecam",
+  "wfutobang:tnedirt"
  ]
 }

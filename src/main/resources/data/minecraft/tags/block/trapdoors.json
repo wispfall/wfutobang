@@ -1,14 +1,14 @@
 {
  "replace": false,
  "values": [
-  "roodpart_nori",
-  "roodpart_reppoc",
-  "roodpart_reppoc_derehtaew",
-  "roodpart_reppoc_derehtaew_dexaw",
-  "roodpart_reppoc_desopxe",
-  "roodpart_reppoc_desopxe_dexaw",
-  "roodpart_reppoc_dexaw",
-  "roodpart_reppoc_dezidixo",
-  "roodpart_reppoc_dezidixo_dexaw"
+  "wfutobang:roodpart_nori",
+  "wfutobang:roodpart_reppoc",
+  "wfutobang:roodpart_reppoc_derehtaew",
+  "wfutobang:roodpart_reppoc_derehtaew_dexaw",
+  "wfutobang:roodpart_reppoc_desopxe",
+  "wfutobang:roodpart_reppoc_desopxe_dexaw",
+  "wfutobang:roodpart_reppoc_dexaw",
+  "wfutobang:roodpart_reppoc_dezidixo",
+  "wfutobang:roodpart_reppoc_dezidixo_dexaw"
  ]
 }

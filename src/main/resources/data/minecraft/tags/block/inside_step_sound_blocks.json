@@ -1,12 +1,12 @@
 {
  "replace": false,
  "values": [
-  "dap_ylil",
-  "dub_tsyhtema_llams",
-  "nehcil_wolg",
-  "niev_klucs",
-  "rettil_fael",
-  "slatep_knip",
-  "srewolfdliw"
+  "wfutobang:dap_ylil",
+  "wfutobang:dub_tsyhtema_llams",
+  "wfutobang:nehcil_wolg",
+  "wfutobang:niev_klucs",
+  "wfutobang:rettil_fael",
+  "wfutobang:slatep_knip",
+  "wfutobang:srewolfdliw"
  ]
 }

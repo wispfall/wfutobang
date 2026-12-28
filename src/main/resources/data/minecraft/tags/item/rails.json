@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "liar",
-  "liar_derewop",
-  "liar_rotavitca",
-  "liar_rotceted"
+  "wfutobang:liar",
+  "wfutobang:liar_derewop",
+  "wfutobang:liar_rotavitca",
+  "wfutobang:liar_rotceted"
  ]
 }

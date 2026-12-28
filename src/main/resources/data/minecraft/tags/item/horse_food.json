@@ -1,13 +1,13 @@
 {
  "replace": false,
  "values": [
-  "elppa",
-  "elppa_nedlog",
-  "elppa_nedlog_detnahcne",
-  "kcolb_yah",
-  "ragus",
-  "taehw",
-  "torrac",
-  "torrac_nedlog"
+  "wfutobang:elppa",
+  "wfutobang:elppa_nedlog",
+  "wfutobang:elppa_nedlog_detnahcne",
+  "wfutobang:kcolb_yah",
+  "wfutobang:ragus",
+  "wfutobang:taehw",
+  "wfutobang:torrac",
+  "wfutobang:torrac_nedlog"
  ]
 }

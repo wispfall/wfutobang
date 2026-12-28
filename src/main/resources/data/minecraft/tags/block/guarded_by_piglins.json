@@ -1,10 +1,10 @@
 {
  "replace": false,
  "values": [
-  "kcolb_dlog",
-  "kcolb_dlog_war",
-  "lerrab",
-  "tsehc",
-  "tsehc_deppart"
+  "wfutobang:kcolb_dlog",
+  "wfutobang:kcolb_dlog_war",
+  "wfutobang:lerrab",
+  "wfutobang:tsehc",
+  "wfutobang:tsehc_deppart"
  ]
 }

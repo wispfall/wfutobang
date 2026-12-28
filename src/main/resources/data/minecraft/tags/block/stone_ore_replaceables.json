@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "enots",
-  "etinarg",
-  "etiroid",
-  "etisedna"
+  "wfutobang:enots",
+  "wfutobang:etinarg",
+  "wfutobang:etiroid",
+  "wfutobang:etisedna"
  ]
 }

@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "livna",
-  "livna_degamad",
-  "livna_deppihc"
+  "wfutobang:livna",
+  "wfutobang:livna_degamad",
+  "wfutobang:livna_deppihc"
  ]
 }

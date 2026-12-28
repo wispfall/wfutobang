@@ -1,12 +1,12 @@
 {
  "replace": false,
  "values": [
-  "attocarret",
-  "attocarret_der",
-  "attocarret_egnaro",
-  "attocarret_etihw",
-  "attocarret_nworb",
-  "attocarret_wolley",
-  "attocarret_yarg_thgil"
+  "wfutobang:attocarret",
+  "wfutobang:attocarret_der",
+  "wfutobang:attocarret_egnaro",
+  "wfutobang:attocarret_etihw",
+  "wfutobang:attocarret_nworb",
+  "wfutobang:attocarret_wolley",
+  "wfutobang:attocarret_yarg_thgil"
  ]
 }

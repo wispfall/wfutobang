@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "taob_aicaca",
-  "taob_ecurps",
-  "taob_elgnuj",
-  "taob_evorgnam",
-  "taob_hcrib",
-  "taob_kao",
-  "taob_kao_elap",
-  "taob_kao_krad",
-  "taob_yrrehc",
-  "tfar_oobmab"
+  "wfutobang:taob_aicaca",
+  "wfutobang:taob_ecurps",
+  "wfutobang:taob_elgnuj",
+  "wfutobang:taob_evorgnam",
+  "wfutobang:taob_hcrib",
+  "wfutobang:taob_kao",
+  "wfutobang:taob_kao_elap",
+  "wfutobang:taob_kao_krad",
+  "wfutobang:taob_yrrehc",
+  "wfutobang:tfar_oobmab"
  ]
 }

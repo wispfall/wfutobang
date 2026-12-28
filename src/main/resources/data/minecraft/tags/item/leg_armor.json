@@ -1,11 +1,11 @@
 {
  "replace": false,
  "values": [
-  "sgniggel_dnomaid",
-  "sgniggel_liamniahc",
-  "sgniggel_nedlog",
-  "sgniggel_nori",
-  "sgniggel_rehtael",
-  "sgniggel_reppoc"
+  "wfutobang:sgniggel_dnomaid",
+  "wfutobang:sgniggel_liamniahc",
+  "wfutobang:sgniggel_nedlog",
+  "wfutobang:sgniggel_nori",
+  "wfutobang:sgniggel_rehtael",
+  "wfutobang:sgniggel_reppoc"
  ]
 }

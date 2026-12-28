@@ -1,12 +1,12 @@
 {
  "replace": false,
  "values": [
-  "eniv",
-  "faelpird_gib",
-  "nehcil_wolg",
-  "nikpmup",
-  "nikpmup_devrac",
-  "nolem",
-  "nretnal_o_kcaj"
+  "wfutobang:eniv",
+  "wfutobang:faelpird_gib",
+  "wfutobang:nehcil_wolg",
+  "wfutobang:nikpmup",
+  "wfutobang:nikpmup_devrac",
+  "wfutobang:nolem",
+  "wfutobang:nretnal_o_kcaj"
  ]
 }

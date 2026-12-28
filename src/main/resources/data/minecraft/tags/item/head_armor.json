@@ -1,12 +1,12 @@
 {
  "replace": false,
  "values": [
-  "temleh_dnomaid",
-  "temleh_eltrut",
-  "temleh_liamniahc",
-  "temleh_nedlog",
-  "temleh_nori",
-  "temleh_rehtael",
-  "temleh_reppoc"
+  "wfutobang:temleh_dnomaid",
+  "wfutobang:temleh_eltrut",
+  "wfutobang:temleh_liamniahc",
+  "wfutobang:temleh_nedlog",
+  "wfutobang:temleh_nori",
+  "wfutobang:temleh_rehtael",
+  "wfutobang:temleh_reppoc"
  ]
 }

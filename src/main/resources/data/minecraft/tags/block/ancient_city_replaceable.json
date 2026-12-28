@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "etalspeed",
-  "etalspeed_delbboc",
-  "loow_yarg"
+  "wfutobang:etalspeed",
+  "wfutobang:etalspeed_delbboc",
+  "wfutobang:loow_yarg"
  ]
 }

@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "ero_nori",
-  "ero_nori_etalspeed"
+  "wfutobang:ero_nori",
+  "wfutobang:ero_nori_etalspeed"
  ]
 }

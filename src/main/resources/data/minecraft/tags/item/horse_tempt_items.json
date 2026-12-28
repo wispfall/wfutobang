@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "elppa_nedlog",
-  "elppa_nedlog_detnahcne",
-  "torrac_nedlog"
+  "wfutobang:elppa_nedlog",
+  "wfutobang:elppa_nedlog_detnahcne",
+  "wfutobang:torrac_nedlog"
  ]
 }

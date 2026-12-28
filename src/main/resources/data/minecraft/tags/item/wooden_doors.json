@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "rood_aicaca",
-  "rood_ecurps",
-  "rood_elgnuj",
-  "rood_evorgnam",
-  "rood_hcrib",
-  "rood_kao",
-  "rood_kao_elap",
-  "rood_kao_krad",
-  "rood_oobmab",
-  "rood_yrrehc"
+  "wfutobang:rood_aicaca",
+  "wfutobang:rood_ecurps",
+  "wfutobang:rood_elgnuj",
+  "wfutobang:rood_evorgnam",
+  "wfutobang:rood_hcrib",
+  "wfutobang:rood_kao",
+  "wfutobang:rood_kao_elap",
+  "wfutobang:rood_kao_krad",
+  "wfutobang:rood_oobmab",
+  "wfutobang:rood_yrrehc"
  ]
 }

@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "eci",
-  "eci_dekcap",
-  "eci_eulb",
-  "kcordeb"
+  "wfutobang:eci",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_eulb",
+  "wfutobang:kcordeb"
  ]
 }

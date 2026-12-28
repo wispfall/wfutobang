@@ -1,14 +1,14 @@
 {
  "replace": false,
  "values": [
-  "gol_aicaca",
-  "gol_ecurps",
-  "gol_elgnuj",
-  "gol_evorgnam",
-  "gol_hcrib",
-  "gol_kao",
-  "gol_kao_elap",
-  "gol_kao_krad",
-  "gol_yrrehc"
+  "wfutobang:gol_aicaca",
+  "wfutobang:gol_ecurps",
+  "wfutobang:gol_elgnuj",
+  "wfutobang:gol_evorgnam",
+  "wfutobang:gol_hcrib",
+  "wfutobang:gol_kao",
+  "wfutobang:gol_kao_elap",
+  "wfutobang:gol_kao_krad",
+  "wfutobang:gol_yrrehc"
  ]
 }

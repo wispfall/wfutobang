@@ -1,10 +1,10 @@
 {
  "replace": false,
  "values": [
-  "eci_dekcap",
-  "enots",
-  "kcolb_wons",
-  "levarg",
-  "wons"
+  "wfutobang:eci_dekcap",
+  "wfutobang:enots",
+  "wfutobang:kcolb_wons",
+  "wfutobang:levarg",
+  "wfutobang:wons"
  ]
 }

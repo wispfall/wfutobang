@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "skcirb_enots_dekcarc",
-  "skcirb_enots_delesihc",
-  "skcirb_enots_yssom"
+  "wfutobang:skcirb_enots_dekcarc",
+  "wfutobang:skcirb_enots_delesihc",
+  "wfutobang:skcirb_enots_yssom"
  ]
 }

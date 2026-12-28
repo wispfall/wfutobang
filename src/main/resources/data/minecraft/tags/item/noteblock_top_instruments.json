@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "daeh_eibmoz",
-  "daeh_repeerc",
-  "daeh_reyalp",
-  "lluks_noteleks"
+  "wfutobang:daeh_eibmoz",
+  "wfutobang:daeh_repeerc",
+  "wfutobang:daeh_reyalp",
+  "wfutobang:lluks_noteleks"
  ]
 }

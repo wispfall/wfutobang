@@ -1,21 +1,21 @@
 {
  "replace": false,
  "values": [
-  "deb_atnegam",
-  "deb_der",
-  "deb_egnaro",
-  "deb_elprup",
-  "deb_emil",
-  "deb_etihw",
-  "deb_eulb",
-  "deb_eulb_thgil",
-  "deb_kcalb",
-  "deb_knip",
-  "deb_nayc",
-  "deb_neerg",
-  "deb_nworb",
-  "deb_wolley",
-  "deb_yarg",
-  "deb_yarg_thgil"
+  "wfutobang:deb_atnegam",
+  "wfutobang:deb_der",
+  "wfutobang:deb_egnaro",
+  "wfutobang:deb_elprup",
+  "wfutobang:deb_emil",
+  "wfutobang:deb_etihw",
+  "wfutobang:deb_eulb",
+  "wfutobang:deb_eulb_thgil",
+  "wfutobang:deb_kcalb",
+  "wfutobang:deb_knip",
+  "wfutobang:deb_nayc",
+  "wfutobang:deb_neerg",
+  "wfutobang:deb_nworb",
+  "wfutobang:deb_wolley",
+  "wfutobang:deb_yarg",
+  "wfutobang:deb_yarg_thgil"
  ]
 }

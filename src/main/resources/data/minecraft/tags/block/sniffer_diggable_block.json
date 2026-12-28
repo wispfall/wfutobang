@@ -1,14 +1,14 @@
 {
  "replace": false,
  "values": [
-  "dum",
-  "kcolb_ssarg",
-  "kcolb_ssom",
-  "kcolb_ssom_elap",
-  "lozdop",
-  "stoor_evorgnam_yddum",
-  "trid",
-  "trid_detoor",
-  "trid_esraoc"
+  "wfutobang:dum",
+  "wfutobang:kcolb_ssarg",
+  "wfutobang:kcolb_ssom",
+  "wfutobang:kcolb_ssom_elap",
+  "wfutobang:lozdop",
+  "wfutobang:stoor_evorgnam_yddum",
+  "wfutobang:trid",
+  "wfutobang:trid_detoor",
+  "wfutobang:trid_esraoc"
  ]
 }

@@ -1,10 +1,10 @@
 {
  "replace": false,
  "values": [
-  "etalptsehc_rehtael",
-  "romra_esroh_rehtael",
-  "sgniggel_rehtael",
-  "stoob_rehtael",
-  "temleh_rehtael"
+  "wfutobang:etalptsehc_rehtael",
+  "wfutobang:romra_esroh_rehtael",
+  "wfutobang:sgniggel_rehtael",
+  "wfutobang:stoob_rehtael",
+  "wfutobang:temleh_rehtael"
  ]
 }

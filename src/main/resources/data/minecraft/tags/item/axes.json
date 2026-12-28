@@ -1,11 +1,11 @@
 {
  "replace": false,
  "values": [
-  "exa_dnomaid",
-  "exa_enots",
-  "exa_nedlog",
-  "exa_nedoow",
-  "exa_nori",
-  "exa_reppoc"
+  "wfutobang:exa_dnomaid",
+  "wfutobang:exa_enots",
+  "wfutobang:exa_nedlog",
+  "wfutobang:exa_nedoow",
+  "wfutobang:exa_nori",
+  "wfutobang:exa_reppoc"
  ]
 }

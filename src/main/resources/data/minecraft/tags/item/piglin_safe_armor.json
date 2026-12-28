@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "etalptsehc_nedlog",
-  "sgniggel_nedlog",
-  "stoob_nedlog",
-  "temleh_nedlog"
+  "wfutobang:etalptsehc_nedlog",
+  "wfutobang:sgniggel_nedlog",
+  "wfutobang:stoob_nedlog",
+  "wfutobang:temleh_nedlog"
  ]
 }

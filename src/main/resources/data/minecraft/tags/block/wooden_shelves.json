@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "flehs_aicaca",
-  "flehs_ecurps",
-  "flehs_elgnuj",
-  "flehs_evorgnam",
-  "flehs_hcrib",
-  "flehs_kao",
-  "flehs_kao_elap",
-  "flehs_kao_krad",
-  "flehs_oobmab",
-  "flehs_yrrehc"
+  "wfutobang:flehs_aicaca",
+  "wfutobang:flehs_ecurps",
+  "wfutobang:flehs_elgnuj",
+  "wfutobang:flehs_evorgnam",
+  "wfutobang:flehs_hcrib",
+  "wfutobang:flehs_kao",
+  "wfutobang:flehs_kao_elap",
+  "wfutobang:flehs_kao_krad",
+  "wfutobang:flehs_oobmab",
+  "wfutobang:flehs_yrrehc"
  ]
 }

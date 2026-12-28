@@ -1,13 +1,13 @@
 {
  "replace": false,
  "values": [
-  "dor_gninthgil",
-  "dor_gninthgil_derehtaew",
-  "dor_gninthgil_derehtaew_dexaw",
-  "dor_gninthgil_desopxe",
-  "dor_gninthgil_desopxe_dexaw",
-  "dor_gninthgil_dexaw",
-  "dor_gninthgil_dezidixo",
-  "dor_gninthgil_dezidixo_dexaw"
+  "wfutobang:dor_gninthgil",
+  "wfutobang:dor_gninthgil_derehtaew",
+  "wfutobang:dor_gninthgil_derehtaew_dexaw",
+  "wfutobang:dor_gninthgil_desopxe",
+  "wfutobang:dor_gninthgil_desopxe_dexaw",
+  "wfutobang:dor_gninthgil_dexaw",
+  "wfutobang:dor_gninthgil_dezidixo",
+  "wfutobang:dor_gninthgil_dezidixo_dexaw"
  ]
 }

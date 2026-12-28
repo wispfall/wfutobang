@@ -1,12 +1,12 @@
 {
  "replace": false,
  "values": [
-  "eci_dekcap",
-  "enotsdnas",
-  "enotsdnas_der",
-  "eticlac",
-  "kcolb_nori_war",
-  "kcolb_reppoc_war",
-  "levarg"
+  "wfutobang:eci_dekcap",
+  "wfutobang:enotsdnas",
+  "wfutobang:enotsdnas_der",
+  "wfutobang:eticlac",
+  "wfutobang:kcolb_nori_war",
+  "wfutobang:kcolb_reppoc_war",
+  "wfutobang:levarg"
  ]
 }

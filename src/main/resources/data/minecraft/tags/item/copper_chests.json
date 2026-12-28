@@ -1,13 +1,13 @@
 {
  "replace": false,
  "values": [
-  "tsehc_reppoc",
-  "tsehc_reppoc_derehtaew",
-  "tsehc_reppoc_derehtaew_dexaw",
-  "tsehc_reppoc_desopxe",
-  "tsehc_reppoc_desopxe_dexaw",
-  "tsehc_reppoc_dexaw",
-  "tsehc_reppoc_dezidixo",
-  "tsehc_reppoc_dezidixo_dexaw"
+  "wfutobang:tsehc_reppoc",
+  "wfutobang:tsehc_reppoc_derehtaew",
+  "wfutobang:tsehc_reppoc_derehtaew_dexaw",
+  "wfutobang:tsehc_reppoc_desopxe",
+  "wfutobang:tsehc_reppoc_desopxe_dexaw",
+  "wfutobang:tsehc_reppoc_dexaw",
+  "wfutobang:tsehc_reppoc_dezidixo",
+  "wfutobang:tsehc_reppoc_dezidixo_dexaw"
  ]
 }

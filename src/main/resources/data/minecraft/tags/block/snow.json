@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "kcolb_wons",
-  "wons"
+  "wfutobang:kcolb_wons",
+  "wfutobang:wons"
  ]
 }

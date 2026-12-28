@@ -1,13 +1,13 @@
 {
  "replace": false,
  "values": [
-  "dum",
-  "elugaporp_evorgnam",
-  "eniv",
-  "gol_evorgnam",
-  "sevael_evorgnam",
-  "stoor_evorgnam",
-  "stoor_evorgnam_yddum",
-  "teprac_ssom"
+  "wfutobang:dum",
+  "wfutobang:elugaporp_evorgnam",
+  "wfutobang:eniv",
+  "wfutobang:gol_evorgnam",
+  "wfutobang:sevael_evorgnam",
+  "wfutobang:stoor_evorgnam",
+  "wfutobang:stoor_evorgnam_yddum",
+  "wfutobang:teprac_ssom"
  ]
 }

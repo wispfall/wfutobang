@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "bals_enots",
-  "bals_enots_htooms",
-  "bals_kcirb_enots",
-  "bals_kcirb_niser"
+  "wfutobang:bals_enots",
+  "wfutobang:bals_enots_htooms",
+  "wfutobang:bals_kcirb_enots",
+  "wfutobang:bals_kcirb_niser"
  ]
 }

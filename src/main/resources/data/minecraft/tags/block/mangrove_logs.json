@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "doow_evorgnam",
-  "doow_evorgnam_deppirts",
-  "gol_evorgnam",
-  "gol_evorgnam_deppirts"
+  "wfutobang:doow_evorgnam",
+  "wfutobang:doow_evorgnam_deppirts",
+  "wfutobang:gol_evorgnam",
+  "wfutobang:gol_evorgnam_deppirts"
  ]
 }

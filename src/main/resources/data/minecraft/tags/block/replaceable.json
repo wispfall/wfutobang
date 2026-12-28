@@ -1,20 +1,20 @@
 {
  "replace": false,
  "values": [
-  "eniv",
-  "hsub",
-  "hsub_daed",
-  "nehcil_wolg",
-  "nref",
-  "nref_egral",
-  "pmulc_niser",
-  "rettil_fael",
-  "ssarg_llat",
-  "ssarg_trohs",
-  "ssarg_yrd_llat",
-  "ssarg_yrd_trohs",
-  "ssargaes",
-  "stoor_gnignah",
-  "wons"
+  "wfutobang:eniv",
+  "wfutobang:hsub",
+  "wfutobang:hsub_daed",
+  "wfutobang:nehcil_wolg",
+  "wfutobang:nref",
+  "wfutobang:nref_egral",
+  "wfutobang:pmulc_niser",
+  "wfutobang:rettil_fael",
+  "wfutobang:ssarg_llat",
+  "wfutobang:ssarg_trohs",
+  "wfutobang:ssarg_yrd_llat",
+  "wfutobang:ssarg_yrd_trohs",
+  "wfutobang:ssargaes",
+  "wfutobang:stoor_gnignah",
+  "wfutobang:wons"
  ]
 }

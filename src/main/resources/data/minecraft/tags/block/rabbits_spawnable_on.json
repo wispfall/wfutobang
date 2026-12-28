@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "dnas",
-  "kcolb_ssarg",
-  "kcolb_wons",
-  "wons"
+  "wfutobang:dnas",
+  "wfutobang:kcolb_ssarg",
+  "wfutobang:kcolb_wons",
+  "wfutobang:wons"
  ]
 }

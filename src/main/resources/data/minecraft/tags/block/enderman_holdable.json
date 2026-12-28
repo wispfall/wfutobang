@@ -1,17 +1,17 @@
 {
  "replace": false,
  "values": [
-  "dnas",
-  "dnas_der",
-  "levarg",
-  "moorhsum_der",
-  "moorhsum_nworb",
-  "nikpmup",
-  "nikpmup_devrac",
-  "nolem",
-  "rewolf_sutcac",
-  "sutcac",
-  "tnt",
-  "yalc"
+  "wfutobang:dnas",
+  "wfutobang:dnas_der",
+  "wfutobang:levarg",
+  "wfutobang:moorhsum_der",
+  "wfutobang:moorhsum_nworb",
+  "wfutobang:nikpmup",
+  "wfutobang:nikpmup_devrac",
+  "wfutobang:nolem",
+  "wfutobang:rewolf_sutcac",
+  "wfutobang:sutcac",
+  "wfutobang:tnt",
+  "wfutobang:yalc"
  ]
 }

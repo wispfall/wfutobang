@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "eci",
-  "eci_dekcap",
-  "eci_eulb"
+  "wfutobang:eci",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_eulb"
  ]
 }

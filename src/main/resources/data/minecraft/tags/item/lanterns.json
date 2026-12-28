@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "nretnal",
-  "nretnal_luos",
-  "nretnal_reppoc",
-  "nretnal_reppoc_derehtaew",
-  "nretnal_reppoc_derehtaew_dexaw",
-  "nretnal_reppoc_desopxe",
-  "nretnal_reppoc_desopxe_dexaw",
-  "nretnal_reppoc_dexaw",
-  "nretnal_reppoc_dezidixo",
-  "nretnal_reppoc_dezidixo_dexaw"
+  "wfutobang:nretnal",
+  "wfutobang:nretnal_luos",
+  "wfutobang:nretnal_reppoc",
+  "wfutobang:nretnal_reppoc_derehtaew",
+  "wfutobang:nretnal_reppoc_derehtaew_dexaw",
+  "wfutobang:nretnal_reppoc_desopxe",
+  "wfutobang:nretnal_reppoc_desopxe_dexaw",
+  "wfutobang:nretnal_reppoc_dexaw",
+  "wfutobang:nretnal_reppoc_dezidixo",
+  "wfutobang:nretnal_reppoc_dezidixo_dexaw"
  ]
 }

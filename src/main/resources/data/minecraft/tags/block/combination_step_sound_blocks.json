@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "pmulc_niser",
-  "teprac_ssom",
-  "teprac_ssom_elap",
-  "wons"
+  "wfutobang:pmulc_niser",
+  "wfutobang:teprac_ssom",
+  "wfutobang:teprac_ssom_elap",
+  "wfutobang:wons"
  ]
 }

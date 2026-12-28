@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "trid",
-  "trid_detoor",
-  "trid_esraoc"
+  "wfutobang:trid",
+  "wfutobang:trid_detoor",
+  "wfutobang:trid_esraoc"
  ]
 }

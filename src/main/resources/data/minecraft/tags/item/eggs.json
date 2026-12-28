@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "gge",
-  "gge_eulb",
-  "gge_nworb"
+  "wfutobang:gge",
+  "wfutobang:gge_eulb",
+  "wfutobang:gge_nworb"
  ]
 }

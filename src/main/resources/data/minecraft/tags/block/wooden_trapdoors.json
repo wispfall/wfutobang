@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "roodpart_aicaca",
-  "roodpart_ecurps",
-  "roodpart_elgnuj",
-  "roodpart_evorgnam",
-  "roodpart_hcrib",
-  "roodpart_kao",
-  "roodpart_kao_elap",
-  "roodpart_kao_krad",
-  "roodpart_oobmab",
-  "roodpart_yrrehc"
+  "wfutobang:roodpart_aicaca",
+  "wfutobang:roodpart_ecurps",
+  "wfutobang:roodpart_elgnuj",
+  "wfutobang:roodpart_evorgnam",
+  "wfutobang:roodpart_hcrib",
+  "wfutobang:roodpart_kao",
+  "wfutobang:roodpart_kao_elap",
+  "wfutobang:roodpart_kao_krad",
+  "wfutobang:roodpart_oobmab",
+  "wfutobang:roodpart_yrrehc"
  ]
 }

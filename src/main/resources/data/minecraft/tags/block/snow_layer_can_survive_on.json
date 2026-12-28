@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "dnas_luos",
-  "dum",
-  "kcolb_yenoh"
+  "wfutobang:dnas_luos",
+  "wfutobang:dum",
+  "wfutobang:kcolb_yenoh"
  ]
 }

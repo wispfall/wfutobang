@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "ero_sipal",
-  "ero_sipal_etalspeed"
+  "wfutobang:ero_sipal",
+  "wfutobang:ero_sipal_etalspeed"
  ]
 }

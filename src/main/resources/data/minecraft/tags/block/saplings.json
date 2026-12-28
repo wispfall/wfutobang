@@ -1,16 +1,16 @@
 {
  "replace": false,
  "values": [
-  "aelaza",
-  "aelaza_gnirewolf",
-  "elugaporp_evorgnam",
-  "gnilpas_aicaca",
-  "gnilpas_ecurps",
-  "gnilpas_elgnuj",
-  "gnilpas_hcrib",
-  "gnilpas_kao",
-  "gnilpas_kao_elap",
-  "gnilpas_kao_krad",
-  "gnilpas_yrrehc"
+  "wfutobang:aelaza",
+  "wfutobang:aelaza_gnirewolf",
+  "wfutobang:elugaporp_evorgnam",
+  "wfutobang:gnilpas_aicaca",
+  "wfutobang:gnilpas_ecurps",
+  "wfutobang:gnilpas_elgnuj",
+  "wfutobang:gnilpas_hcrib",
+  "wfutobang:gnilpas_kao",
+  "wfutobang:gnilpas_kao_elap",
+  "wfutobang:gnilpas_kao_krad",
+  "wfutobang:gnilpas_yrrehc"
  ]
 }

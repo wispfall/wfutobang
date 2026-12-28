@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "bals_aicaca",
-  "bals_ecurps",
-  "bals_elgnuj",
-  "bals_evorgnam",
-  "bals_hcrib",
-  "bals_kao",
-  "bals_kao_elap",
-  "bals_kao_krad",
-  "bals_oobmab",
-  "bals_yrrehc"
+  "wfutobang:bals_aicaca",
+  "wfutobang:bals_ecurps",
+  "wfutobang:bals_elgnuj",
+  "wfutobang:bals_evorgnam",
+  "wfutobang:bals_hcrib",
+  "wfutobang:bals_kao",
+  "wfutobang:bals_kao_elap",
+  "wfutobang:bals_kao_krad",
+  "wfutobang:bals_oobmab",
+  "wfutobang:bals_yrrehc"
  ]
 }

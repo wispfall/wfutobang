@@ -1,10 +1,10 @@
 {
  "replace": false,
  "values": [
-  "kcolb_laroc_ebut",
-  "kcolb_laroc_elbbub",
-  "kcolb_laroc_erif",
-  "kcolb_laroc_niarb",
-  "kcolb_laroc_nroh"
+  "wfutobang:kcolb_laroc_ebut",
+  "wfutobang:kcolb_laroc_elbbub",
+  "wfutobang:kcolb_laroc_erif",
+  "wfutobang:kcolb_laroc_niarb",
+  "wfutobang:kcolb_laroc_nroh"
  ]
 }

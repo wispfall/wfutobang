@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "ero_dlog",
-  "ero_dlog_etalspeed"
+  "wfutobang:ero_dlog",
+  "wfutobang:ero_dlog_etalspeed"
  ]
 }

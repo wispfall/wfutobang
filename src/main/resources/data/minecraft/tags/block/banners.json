@@ -1,21 +1,21 @@
 {
  "replace": false,
  "values": [
-  "rennab_atnegam",
-  "rennab_der",
-  "rennab_egnaro",
-  "rennab_elprup",
-  "rennab_emil",
-  "rennab_etihw",
-  "rennab_eulb",
-  "rennab_eulb_thgil",
-  "rennab_kcalb",
-  "rennab_knip",
-  "rennab_nayc",
-  "rennab_neerg",
-  "rennab_nworb",
-  "rennab_wolley",
-  "rennab_yarg",
-  "rennab_yarg_thgil"
+  "wfutobang:rennab_atnegam",
+  "wfutobang:rennab_der",
+  "wfutobang:rennab_egnaro",
+  "wfutobang:rennab_elprup",
+  "wfutobang:rennab_emil",
+  "wfutobang:rennab_etihw",
+  "wfutobang:rennab_eulb",
+  "wfutobang:rennab_eulb_thgil",
+  "wfutobang:rennab_kcalb",
+  "wfutobang:rennab_knip",
+  "wfutobang:rennab_nayc",
+  "wfutobang:rennab_neerg",
+  "wfutobang:rennab_nworb",
+  "wfutobang:rennab_wolley",
+  "wfutobang:rennab_yarg",
+  "wfutobang:rennab_yarg_thgil"
  ]
 }

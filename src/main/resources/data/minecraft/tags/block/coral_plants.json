@@ -1,10 +1,10 @@
 {
  "replace": false,
  "values": [
-  "laroc_ebut",
-  "laroc_elbbub",
-  "laroc_erif",
-  "laroc_niarb",
-  "laroc_nroh"
+  "wfutobang:laroc_ebut",
+  "wfutobang:laroc_elbbub",
+  "wfutobang:laroc_erif",
+  "wfutobang:laroc_niarb",
+  "wfutobang:laroc_nroh"
  ]
 }

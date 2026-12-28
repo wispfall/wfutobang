@@ -1,11 +1,11 @@
 {
  "replace": false,
  "values": [
-  "stoob_dnomaid",
-  "stoob_liamniahc",
-  "stoob_nedlog",
-  "stoob_nori",
-  "stoob_rehtael",
-  "stoob_reppoc"
+  "wfutobang:stoob_dnomaid",
+  "wfutobang:stoob_liamniahc",
+  "wfutobang:stoob_nedlog",
+  "wfutobang:stoob_nori",
+  "wfutobang:stoob_rehtael",
+  "wfutobang:stoob_reppoc"
  ]
 }

@@ -1,11 +1,11 @@
 {
  "replace": false,
  "values": [
-  "levohs_dnomaid",
-  "levohs_enots",
-  "levohs_nedlog",
-  "levohs_nedoow",
-  "levohs_nori",
-  "levohs_reppoc"
+  "wfutobang:levohs_dnomaid",
+  "wfutobang:levohs_enots",
+  "wfutobang:levohs_nedlog",
+  "wfutobang:levohs_nedoow",
+  "wfutobang:levohs_nori",
+  "wfutobang:levohs_reppoc"
  ]
 }

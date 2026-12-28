@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "erifpmac",
-  "erifpmac_luos"
+  "wfutobang:erifpmac",
+  "wfutobang:erifpmac_luos"
  ]
 }

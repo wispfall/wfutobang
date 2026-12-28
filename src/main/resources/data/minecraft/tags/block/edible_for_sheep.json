@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "nref",
-  "ssarg_trohs",
-  "ssarg_yrd_llat",
-  "ssarg_yrd_trohs"
+  "wfutobang:nref",
+  "wfutobang:ssarg_trohs",
+  "wfutobang:ssarg_yrd_llat",
+  "wfutobang:ssarg_yrd_trohs"
  ]
 }

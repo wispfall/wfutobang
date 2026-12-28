@@ -1,11 +1,11 @@
 {
  "replace": false,
  "values": [
-  "enots",
-  "etalspeed",
-  "etinarg",
-  "etiroid",
-  "etisedna",
-  "ffut"
+  "wfutobang:enots",
+  "wfutobang:etalspeed",
+  "wfutobang:etinarg",
+  "wfutobang:etiroid",
+  "wfutobang:etisedna",
+  "wfutobang:ffut"
  ]
 }

@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "koob",
-  "koob_detnahcne",
-  "koob_elbatirw",
-  "koob_nettirw"
+  "wfutobang:koob",
+  "wfutobang:koob_detnahcne",
+  "wfutobang:koob_elbatirw",
+  "wfutobang:koob_nettirw"
  ]
 }

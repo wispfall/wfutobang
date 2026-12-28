@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "etalspeed",
-  "ffut"
+  "wfutobang:etalspeed",
+  "wfutobang:ffut"
  ]
 }

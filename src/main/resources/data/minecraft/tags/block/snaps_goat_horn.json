@@ -1,11 +1,11 @@
 {
  "replace": false,
  "values": [
-  "eci_dekcap",
-  "enots",
-  "ero_dlareme",
-  "ero_laoc",
-  "ero_nori",
-  "ero_reppoc"
+  "wfutobang:eci_dekcap",
+  "wfutobang:enots",
+  "wfutobang:ero_dlareme",
+  "wfutobang:ero_laoc",
+  "wfutobang:ero_nori",
+  "wfutobang:ero_reppoc"
  ]
 }

@@ -1,21 +1,21 @@
 {
  "replace": false,
  "values": [
-  "loow_atnegam",
-  "loow_der",
-  "loow_egnaro",
-  "loow_elprup",
-  "loow_emil",
-  "loow_etihw",
-  "loow_eulb",
-  "loow_eulb_thgil",
-  "loow_kcalb",
-  "loow_knip",
-  "loow_nayc",
-  "loow_neerg",
-  "loow_nworb",
-  "loow_wolley",
-  "loow_yarg",
-  "loow_yarg_thgil"
+  "wfutobang:loow_atnegam",
+  "wfutobang:loow_der",
+  "wfutobang:loow_egnaro",
+  "wfutobang:loow_elprup",
+  "wfutobang:loow_emil",
+  "wfutobang:loow_etihw",
+  "wfutobang:loow_eulb",
+  "wfutobang:loow_eulb_thgil",
+  "wfutobang:loow_kcalb",
+  "wfutobang:loow_knip",
+  "wfutobang:loow_nayc",
+  "wfutobang:loow_neerg",
+  "wfutobang:loow_nworb",
+  "wfutobang:loow_wolley",
+  "wfutobang:loow_yarg",
+  "wfutobang:loow_yarg_thgil"
  ]
 }

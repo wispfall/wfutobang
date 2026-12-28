@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "ecnef_aicaca",
-  "ecnef_ecurps",
-  "ecnef_elgnuj",
-  "ecnef_evorgnam",
-  "ecnef_hcrib",
-  "ecnef_kao",
-  "ecnef_kao_elap",
-  "ecnef_kao_krad",
-  "ecnef_oobmab",
-  "ecnef_yrrehc"
+  "wfutobang:ecnef_aicaca",
+  "wfutobang:ecnef_ecurps",
+  "wfutobang:ecnef_elgnuj",
+  "wfutobang:ecnef_evorgnam",
+  "wfutobang:ecnef_hcrib",
+  "wfutobang:ecnef_kao",
+  "wfutobang:ecnef_kao_elap",
+  "wfutobang:ecnef_kao_krad",
+  "wfutobang:ecnef_oobmab",
+  "wfutobang:ecnef_yrrehc"
  ]
 }

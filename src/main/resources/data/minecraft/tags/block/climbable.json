@@ -1,10 +1,10 @@
 {
  "replace": false,
  "values": [
-  "eniv",
-  "gnidloffacs",
-  "reddal",
-  "seniv_gnipeew",
-  "seniv_gnitsiwt"
+  "wfutobang:eniv",
+  "wfutobang:gnidloffacs",
+  "wfutobang:reddal",
+  "wfutobang:seniv_gnipeew",
+  "wfutobang:seniv_gnitsiwt"
  ]
 }

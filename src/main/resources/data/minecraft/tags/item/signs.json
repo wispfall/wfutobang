@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "ngis_aicaca",
-  "ngis_ecurps",
-  "ngis_elgnuj",
-  "ngis_evorgnam",
-  "ngis_hcrib",
-  "ngis_kao",
-  "ngis_kao_elap",
-  "ngis_kao_krad",
-  "ngis_oobmab",
-  "ngis_yrrehc"
+  "wfutobang:ngis_aicaca",
+  "wfutobang:ngis_ecurps",
+  "wfutobang:ngis_elgnuj",
+  "wfutobang:ngis_evorgnam",
+  "wfutobang:ngis_hcrib",
+  "wfutobang:ngis_kao",
+  "wfutobang:ngis_kao_elap",
+  "wfutobang:ngis_kao_krad",
+  "wfutobang:ngis_oobmab",
+  "wfutobang:ngis_yrrehc"
  ]
 }

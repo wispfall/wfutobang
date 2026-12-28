@@ -1,14 +1,14 @@
 {
  "replace": false,
  "values": [
-  "dnas",
-  "dnas_der",
-  "dnas_luos",
-  "enotsdnas",
-  "enotsdnas_der",
-  "eticlac",
-  "levarg",
-  "tlasab_htooms",
-  "yalc"
+  "wfutobang:dnas",
+  "wfutobang:dnas_der",
+  "wfutobang:dnas_luos",
+  "wfutobang:enotsdnas",
+  "wfutobang:enotsdnas_der",
+  "wfutobang:eticlac",
+  "wfutobang:levarg",
+  "wfutobang:tlasab_htooms",
+  "wfutobang:yalc"
  ]
 }

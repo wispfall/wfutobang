@@ -1,17 +1,17 @@
 {
  "replace": false,
  "values": [
-  "ero_dlareme",
-  "ero_dlareme_etalspeed",
-  "ero_dlog",
-  "ero_dlog_etalspeed",
-  "ero_dnomaid",
-  "ero_dnomaid_etalspeed",
-  "ero_enotsder",
-  "ero_enotsder_etalspeed",
-  "kcolb_dlareme",
-  "kcolb_dlog",
-  "kcolb_dlog_war",
-  "kcolb_dnomaid"
+  "wfutobang:ero_dlareme",
+  "wfutobang:ero_dlareme_etalspeed",
+  "wfutobang:ero_dlog",
+  "wfutobang:ero_dlog_etalspeed",
+  "wfutobang:ero_dnomaid",
+  "wfutobang:ero_dnomaid_etalspeed",
+  "wfutobang:ero_enotsder",
+  "wfutobang:ero_enotsder_etalspeed",
+  "wfutobang:kcolb_dlareme",
+  "wfutobang:kcolb_dlog",
+  "wfutobang:kcolb_dlog_war",
+  "wfutobang:kcolb_dnomaid"
  ]
 }

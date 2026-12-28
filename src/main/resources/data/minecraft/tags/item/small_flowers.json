@@ -1,20 +1,20 @@
 {
  "replace": false,
  "values": [
-  "dihcro_eulb",
-  "mossolbeye_desolc",
-  "mossolbeye_nepo",
-  "muilla",
-  "noilednad",
-  "pilut_der",
-  "pilut_egnaro",
-  "pilut_etihw",
-  "pilut_knip",
-  "rewolfhcrot",
-  "rewolfnroc",
-  "teulb_eruza",
-  "yellav_eht_fo_ylil",
-  "yppop",
-  "ysiad_eyexo"
+  "wfutobang:dihcro_eulb",
+  "wfutobang:mossolbeye_desolc",
+  "wfutobang:mossolbeye_nepo",
+  "wfutobang:muilla",
+  "wfutobang:noilednad",
+  "wfutobang:pilut_der",
+  "wfutobang:pilut_egnaro",
+  "wfutobang:pilut_etihw",
+  "wfutobang:pilut_knip",
+  "wfutobang:rewolfhcrot",
+  "wfutobang:rewolfnroc",
+  "wfutobang:teulb_eruza",
+  "wfutobang:yellav_eht_fo_ylil",
+  "wfutobang:yppop",
+  "wfutobang:ysiad_eyexo"
  ]
 }

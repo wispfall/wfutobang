@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "dum",
-  "kcolb_ssarg",
-  "stoor_evorgnam",
-  "stoor_evorgnam_yddum"
+  "wfutobang:dum",
+  "wfutobang:kcolb_ssarg",
+  "wfutobang:stoor_evorgnam",
+  "wfutobang:stoor_evorgnam_yddum"
  ]
 }

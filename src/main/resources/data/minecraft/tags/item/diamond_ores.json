@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "ero_dnomaid",
-  "ero_dnomaid_etalspeed"
+  "wfutobang:ero_dnomaid",
+  "wfutobang:ero_dnomaid_etalspeed"
  ]
 }

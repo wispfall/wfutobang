@@ -1,14 +1,14 @@
 {
  "replace": false,
  "values": [
-  "dlareme",
-  "dnomaid",
-  "drahs_tsyhtema",
-  "enotsder",
-  "iluzal_sipal",
-  "kcirb_niser",
-  "togni_dlog",
-  "togni_nori",
-  "togni_reppoc"
+  "wfutobang:dlareme",
+  "wfutobang:dnomaid",
+  "wfutobang:drahs_tsyhtema",
+  "wfutobang:enotsder",
+  "wfutobang:iluzal_sipal",
+  "wfutobang:kcirb_niser",
+  "wfutobang:togni_dlog",
+  "wfutobang:togni_nori",
+  "wfutobang:togni_reppoc"
  ]
 }

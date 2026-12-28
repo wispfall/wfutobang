@@ -1,21 +1,21 @@
 {
  "replace": false,
  "values": [
-  "egnops",
-  "egnops_tew",
-  "kcolb_plek_deird",
-  "kcolb_ssom",
-  "kcolb_ssom_elap",
-  "kcolb_yah",
-  "klucs",
-  "niev_klucs",
-  "rekeirhs_klucs",
-  "rosnes_klucs",
-  "rosnes_klucs_detarbilac",
-  "tegrat",
-  "teprac_ssom",
-  "teprac_ssom_elap",
-  "thgilmoorhs",
-  "tsylatac_klucs"
+  "wfutobang:egnops",
+  "wfutobang:egnops_tew",
+  "wfutobang:kcolb_plek_deird",
+  "wfutobang:kcolb_ssom",
+  "wfutobang:kcolb_ssom_elap",
+  "wfutobang:kcolb_yah",
+  "wfutobang:klucs",
+  "wfutobang:niev_klucs",
+  "wfutobang:rekeirhs_klucs",
+  "wfutobang:rosnes_klucs",
+  "wfutobang:rosnes_klucs_detarbilac",
+  "wfutobang:tegrat",
+  "wfutobang:teprac_ssom",
+  "wfutobang:teprac_ssom_elap",
+  "wfutobang:thgilmoorhs",
+  "wfutobang:tsylatac_klucs"
  ]
 }

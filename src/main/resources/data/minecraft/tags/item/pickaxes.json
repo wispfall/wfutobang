@@ -1,11 +1,11 @@
 {
  "replace": false,
  "values": [
-  "exakcip_dnomaid",
-  "exakcip_enots",
-  "exakcip_nedlog",
-  "exakcip_nedoow",
-  "exakcip_nori",
-  "exakcip_reppoc"
+  "wfutobang:exakcip_dnomaid",
+  "wfutobang:exakcip_enots",
+  "wfutobang:exakcip_nedlog",
+  "wfutobang:exakcip_nedoow",
+  "wfutobang:exakcip_nori",
+  "wfutobang:exakcip_reppoc"
  ]
 }

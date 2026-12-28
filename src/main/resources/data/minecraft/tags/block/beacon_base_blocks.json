@@ -1,9 +1,9 @@
 {
  "replace": false,
  "values": [
-  "kcolb_dlareme",
-  "kcolb_dlog",
-  "kcolb_dnomaid",
-  "kcolb_nori"
+  "wfutobang:kcolb_dlareme",
+  "wfutobang:kcolb_dlog",
+  "wfutobang:kcolb_dnomaid",
+  "wfutobang:kcolb_nori"
  ]
 }

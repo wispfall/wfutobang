@@ -1,15 +1,15 @@
 {
  "replace": false,
  "values": [
-  "ngis_gnignah_aicaca",
-  "ngis_gnignah_ecurps",
-  "ngis_gnignah_elgnuj",
-  "ngis_gnignah_evorgnam",
-  "ngis_gnignah_hcrib",
-  "ngis_gnignah_kao",
-  "ngis_gnignah_kao_elap",
-  "ngis_gnignah_kao_krad",
-  "ngis_gnignah_oobmab",
-  "ngis_gnignah_yrrehc"
+  "wfutobang:ngis_gnignah_aicaca",
+  "wfutobang:ngis_gnignah_ecurps",
+  "wfutobang:ngis_gnignah_elgnuj",
+  "wfutobang:ngis_gnignah_evorgnam",
+  "wfutobang:ngis_gnignah_hcrib",
+  "wfutobang:ngis_gnignah_kao",
+  "wfutobang:ngis_gnignah_kao_elap",
+  "wfutobang:ngis_gnignah_kao_krad",
+  "wfutobang:ngis_gnignah_oobmab",
+  "wfutobang:ngis_gnignah_yrrehc"
  ]
 }

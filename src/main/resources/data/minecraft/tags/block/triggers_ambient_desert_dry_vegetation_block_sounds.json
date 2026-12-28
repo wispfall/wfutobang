@@ -1,7 +1,7 @@
 {
  "replace": false,
  "values": [
-  "dnas",
-  "dnas_der"
+  "wfutobang:dnas",
+  "wfutobang:dnas_der"
  ]
 }

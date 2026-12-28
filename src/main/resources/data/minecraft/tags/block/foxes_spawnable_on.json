@@ -1,10 +1,10 @@
 {
  "replace": false,
  "values": [
-  "kcolb_ssarg",
-  "kcolb_wons",
-  "lozdop",
-  "trid_esraoc",
-  "wons"
+  "wfutobang:kcolb_ssarg",
+  "wfutobang:kcolb_wons",
+  "wfutobang:lozdop",
+  "wfutobang:trid_esraoc",
+  "wfutobang:wons"
  ]
 }

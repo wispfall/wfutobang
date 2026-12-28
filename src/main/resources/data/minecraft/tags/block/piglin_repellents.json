@@ -1,8 +1,8 @@
 {
  "replace": false,
  "values": [
-  "erifpmac_luos",
-  "hcrot_luos",
-  "nretnal_luos"
+  "wfutobang:erifpmac_luos",
+  "wfutobang:hcrot_luos",
+  "wfutobang:nretnal_luos"
  ]
 }
