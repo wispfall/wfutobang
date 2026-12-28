@@ -995,7 +995,7 @@ public final class ReversedContent {
                 BlockBehaviour.Properties props = "kcordeb".equals(id)
                         ? BlockBehaviour.Properties.of().strength(-1.0F, 3600000.0F)
                         : BlockBehaviour.Properties.of().strength(1.5F, 3.5F);
-                DeferredBlock<Block> db = BLOCKS.register(id, loc -> new Block(props));
+                DeferredBlock<Block> db = BLOCKS.register(id, loc -> new Block(props.setId(ResourceKey.create(Registries.BLOCK, loc))));
                 BLOCK_MAP.put(id, db);
                 ALL_ITEMS.add(ITEMS.register(id, loc -> new BlockItem(db.get(),
                         new Item.Properties().setId(ResourceKey.create(Registries.ITEM, loc)))));
