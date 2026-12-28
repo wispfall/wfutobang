@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/pot_etalspeed",
+  "side": "wfutobang:block/etalspeed"
+ }
+}

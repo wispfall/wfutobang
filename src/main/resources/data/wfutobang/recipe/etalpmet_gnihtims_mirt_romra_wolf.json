@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:dnomaid",
+  "C": "wfutobang:dor_ezeerb",
+  "S": "wfutobang:etalpmet_gnihtims_mirt_romra_wolf"
+ },
+ "pattern": [
+  "#S#",
+  "#C#",
+  "###"
+ ],
+ "result": {
+  "count": 2,
+  "id": "wfutobang:etalpmet_gnihtims_mirt_romra_wolf"
+ }
+}

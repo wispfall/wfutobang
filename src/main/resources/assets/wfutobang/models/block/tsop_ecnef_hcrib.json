@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:tsop_ecnef",
+ "textures": {
+  "texture": "wfutobang:block/sknalp_hcrib"
+ }
+}

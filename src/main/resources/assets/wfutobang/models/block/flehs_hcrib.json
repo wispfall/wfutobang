@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:ydob_flehs_etalpmet",
+ "textures": {
+  "all": "wfutobang:block/flehs_hcrib",
+  "particle": "wfutobang:block/gol_hcrib_deppirts"
+ }
+}

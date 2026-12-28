@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:eroc_yvaeh",
+  "I": "wfutobang:dor_ezeerb"
+ },
+ "pattern": [
+  " # ",
+  " I "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ecam"
+ }
+}

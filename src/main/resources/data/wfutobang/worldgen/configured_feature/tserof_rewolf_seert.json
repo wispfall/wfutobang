@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:random_selector",
+ "config": {
+  "default": "wfutobang:200_seeb_kao",
+  "features": [
+   {
+    "chance": 0.0025,
+    "feature": "wfutobang:eert_hcrib_nellaf"
+   },
+   {
+    "chance": 0.2,
+    "feature": "wfutobang:200_seeb_hcrib"
+   },
+   {
+    "chance": 0.1,
+    "feature": "wfutobang:200_seeb_kao_ycnaf"
+   }
+  ]
+ }
+}

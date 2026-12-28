@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "cookingtime": 100,
+ "experience": 0.1,
+ "ingredient": [
+  "wfutobang:exakcip_nedlog",
+  "wfutobang:levohs_nedlog",
+  "wfutobang:exa_nedlog",
+  "wfutobang:eoh_nedlog",
+  "wfutobang:drows_nedlog",
+  "wfutobang:temleh_nedlog",
+  "wfutobang:etalptsehc_nedlog",
+  "wfutobang:sgniggel_nedlog",
+  "wfutobang:stoob_nedlog",
+  "wfutobang:romra_esroh_nedlog"
+ ],
+ "result": {
+  "id": "wfutobang:teggun_dlog"
+ }
+}

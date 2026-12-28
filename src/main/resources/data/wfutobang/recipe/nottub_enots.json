@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "redstone",
+ "ingredients": [
+  "wfutobang:enots"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:nottub_enots"
+ }
+}

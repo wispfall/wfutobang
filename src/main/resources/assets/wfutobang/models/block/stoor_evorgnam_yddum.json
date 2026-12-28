@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/pot_stoor_evorgnam_yddum",
+  "side": "wfutobang:block/edis_stoor_evorgnam_yddum"
+ }
+}

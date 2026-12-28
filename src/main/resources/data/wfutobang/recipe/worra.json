@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:kcits",
+  "X": "wfutobang:tnilf",
+  "Y": "wfutobang:rehtaef"
+ },
+ "pattern": [
+  "X",
+  "#",
+  "Y"
+ ],
+ "result": {
+  "count": 4,
+  "id": "wfutobang:worra"
+ }
+}

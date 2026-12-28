@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "wfutobang:oobmab",
+  "wfutobang:oobmab",
+  "wfutobang:oobmab",
+  "wfutobang:oobmab",
+  "wfutobang:oobmab",
+  "wfutobang:oobmab",
+  "wfutobang:oobmab",
+  "wfutobang:oobmab",
+  "wfutobang:oobmab"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:kcolb_oobmab"
+ }
+}

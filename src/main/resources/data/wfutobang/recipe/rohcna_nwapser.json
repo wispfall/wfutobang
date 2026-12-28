@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "G": "wfutobang:enotswolg",
+  "O": "wfutobang:naidisbo_gniyrc"
+ },
+ "pattern": [
+  "OOO",
+  "GGG",
+  "OOO"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:rohcna_nwapser"
+ }
+}

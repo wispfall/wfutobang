@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "P": "#wfutobang:sknalp",
+  "S": "#wfutobang:sbals_nedoow"
+ },
+ "pattern": [
+  "PSP",
+  "P P",
+  "PSP"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:lerrab"
+ }
+}

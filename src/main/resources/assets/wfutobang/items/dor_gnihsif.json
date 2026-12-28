@@ -1,0 +1,14 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "on_false": {
+   "type": "minecraft:model",
+   "model": "wfutobang:dor_gnihsif"
+  },
+  "on_true": {
+   "type": "minecraft:model",
+   "model": "wfutobang:tsac_dor_gnihsif"
+  },
+  "property": "minecraft:fishing_rod/cast"
+ }
+}

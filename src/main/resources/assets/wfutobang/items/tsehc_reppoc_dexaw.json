@@ -1,0 +1,10 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "wfutobang:tsehc_reppoc",
+  "model": {
+   "type": "minecraft:chest",
+   "texture": "minecraft:copper"
+  }
+ }
+}

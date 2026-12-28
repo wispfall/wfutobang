@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:loow_wolley",
+  "G": "wfutobang:ssalg",
+  "L": "wfutobang:rehtael"
+ },
+ "pattern": [
+  "LLL",
+  "G#G"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ssenrah_wolley"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:enots_htooms",
+  "I": "wfutobang:togni_nori",
+  "X": "wfutobang:ecanruf"
+ },
+ "pattern": [
+  "III",
+  "IXI",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ecanruf_tsalb"
+ }
+}

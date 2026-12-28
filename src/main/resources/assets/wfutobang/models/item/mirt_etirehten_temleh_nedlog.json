@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/temleh_nedlog",
+  "layer1": "minecraft:trims/items/helmet_trim_netherite"
+ }
+}

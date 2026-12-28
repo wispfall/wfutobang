@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/pot_kcolb_yah",
+  "side": "wfutobang:block/edis_kcolb_yah"
+ }
+}

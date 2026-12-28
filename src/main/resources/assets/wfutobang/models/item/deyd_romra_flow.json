@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/romra_flow",
+  "layer1": "wfutobang:item/yalrevo_romra_flow"
+ }
+}

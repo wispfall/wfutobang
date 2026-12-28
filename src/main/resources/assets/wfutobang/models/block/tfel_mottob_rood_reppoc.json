@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:tfel_mottob_rood",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_rood_reppoc",
+  "top": "wfutobang:block/pot_rood_reppoc"
+ }
+}

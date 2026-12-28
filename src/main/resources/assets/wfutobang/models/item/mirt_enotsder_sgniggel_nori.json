@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/sgniggel_nori",
+  "layer1": "minecraft:trims/items/leggings_trim_redstone"
+ }
+}

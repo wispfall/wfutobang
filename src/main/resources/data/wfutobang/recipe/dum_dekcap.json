@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "wfutobang:dum",
+  "wfutobang:taehw"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:dum_dekcap"
+ }
+}

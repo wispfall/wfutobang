@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:bals",
+ "textures": {
+  "bottom": "wfutobang:block/skcirb_enots",
+  "side": "wfutobang:block/skcirb_enots",
+  "top": "wfutobang:block/skcirb_enots"
+ }
+}

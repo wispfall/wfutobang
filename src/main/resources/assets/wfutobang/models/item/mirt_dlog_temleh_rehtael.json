@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/temleh_rehtael",
+  "layer1": "wfutobang:item/yalrevo_temleh_rehtael",
+  "layer2": "minecraft:trims/items/helmet_trim_gold"
+ }
+}

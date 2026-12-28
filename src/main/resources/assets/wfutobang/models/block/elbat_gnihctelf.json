@@ -1,0 +1,12 @@
+{
+ "parent": "wfutobang:ebuc",
+ "textures": {
+  "down": "wfutobang:block/sknalp_hcrib",
+  "east": "wfutobang:block/edis_elbat_gnihctelf",
+  "north": "wfutobang:block/tnorf_elbat_gnihctelf",
+  "particle": "wfutobang:block/tnorf_elbat_gnihctelf",
+  "south": "wfutobang:block/tnorf_elbat_gnihctelf",
+  "up": "wfutobang:block/pot_elbat_gnihctelf",
+  "west": "wfutobang:block/edis_elbat_gnihctelf"
+ }
+}

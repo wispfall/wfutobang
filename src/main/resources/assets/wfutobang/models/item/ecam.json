@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:ecam_dlehdnah",
+ "textures": {
+  "layer0": "wfutobang:item/ecam"
+ }
+}

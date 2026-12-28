@@ -1,0 +1,9 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "wfutobang:top_detaroced",
+  "model": {
+   "type": "minecraft:decorated_pot"
+  }
+ }
+}

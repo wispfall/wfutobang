@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:lla_ebuc",
+ "textures": {
+  "all": "wfutobang:block/enots_htooms"
+ }
+}

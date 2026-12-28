@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:kcolb_dlog"
+ ],
+ "result": {
+  "count": 9,
+  "id": "wfutobang:togni_dlog"
+ }
+}

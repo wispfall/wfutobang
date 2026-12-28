@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "#": "wfutobang:togni_nori"
+ },
+ "pattern": [
+  "##"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:etalp_erusserp_dethgiew_yvaeh"
+ }
+}

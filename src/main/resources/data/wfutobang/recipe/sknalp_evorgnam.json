@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "#wfutobang:sgol_evorgnam"
+ ],
+ "result": {
+  "count": 4,
+  "id": "wfutobang:sknalp_evorgnam"
+ }
+}

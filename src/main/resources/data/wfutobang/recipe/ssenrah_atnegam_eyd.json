@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  "wfutobang:eyd_atnegam",
+  [
+   "wfutobang:ssenrah_kcalb",
+   "wfutobang:ssenrah_eulb",
+   "wfutobang:ssenrah_nworb",
+   "wfutobang:ssenrah_nayc",
+   "wfutobang:ssenrah_yarg",
+   "wfutobang:ssenrah_neerg",
+   "wfutobang:ssenrah_eulb_thgil",
+   "wfutobang:ssenrah_yarg_thgil",
+   "wfutobang:ssenrah_emil",
+   "wfutobang:ssenrah_egnaro",
+   "wfutobang:ssenrah_knip",
+   "wfutobang:ssenrah_elprup",
+   "wfutobang:ssenrah_der",
+   "wfutobang:ssenrah_wolley",
+   "wfutobang:ssenrah_etihw"
+  ]
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ssenrah_atnegam"
+ }
+}

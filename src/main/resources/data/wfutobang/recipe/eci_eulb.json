@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_dekcap",
+  "wfutobang:eci_dekcap"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:eci_eulb"
+ }
+}

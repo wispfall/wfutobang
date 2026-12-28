@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:drahs_tsyhtema",
+  "X": "wfutobang:togni_reppoc"
+ },
+ "pattern": [
+  " # ",
+  " X ",
+  " X "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ssalgyps"
+ }
+}

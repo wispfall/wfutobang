@@ -1,0 +1,10 @@
+{
+ "parent": "wfutobang:rekeirhs_klucs_etalpmet",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_rekeirhs_klucs",
+  "inner_top": "wfutobang:block/pot_renni_rekeirhs_klucs",
+  "particle": "wfutobang:block/mottob_rekeirhs_klucs",
+  "side": "wfutobang:block/edis_rekeirhs_klucs",
+  "top": "wfutobang:block/pot_rekeirhs_klucs"
+ }
+}

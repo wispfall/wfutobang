@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:koob",
+  "wfutobang:cas_kni",
+  "wfutobang:rehtaef"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:koob_elbatirw"
+ }
+}

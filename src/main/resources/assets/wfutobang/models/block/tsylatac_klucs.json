@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:pot_mottob_ebuc",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_tsylatac_klucs",
+  "side": "wfutobang:block/edis_tsylatac_klucs",
+  "top": "wfutobang:block/pot_tsylatac_klucs"
+ }
+}

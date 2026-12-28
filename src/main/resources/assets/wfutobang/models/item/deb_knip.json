@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:deb_etalpmet",
+ "textures": {
+  "particle": "wfutobang:block/loow_knip"
+ }
+}

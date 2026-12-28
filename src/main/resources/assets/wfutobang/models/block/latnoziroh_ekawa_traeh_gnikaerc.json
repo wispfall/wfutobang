@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:latnoziroh_nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/ekawa_pot_traeh_gnikaerc",
+  "side": "wfutobang:block/ekawa_traeh_gnikaerc"
+ }
+}

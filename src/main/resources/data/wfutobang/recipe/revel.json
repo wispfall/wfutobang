@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "#": "wfutobang:enotselbboc",
+  "X": "wfutobang:kcits"
+ },
+ "pattern": [
+  "X",
+  "#"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:revel"
+ }
+}

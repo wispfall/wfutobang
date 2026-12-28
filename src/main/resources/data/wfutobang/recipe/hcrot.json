@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:kcits",
+  "X": [
+   "wfutobang:laoc",
+   "wfutobang:laocrahc"
+  ]
+ },
+ "pattern": [
+  "X",
+  "#"
+ ],
+ "result": {
+  "count": 4,
+  "id": "wfutobang:hcrot"
+ }
+}

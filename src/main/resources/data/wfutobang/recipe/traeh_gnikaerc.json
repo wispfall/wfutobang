@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "L": "wfutobang:gol_kao_elap",
+  "R": "wfutobang:kcolb_niser"
+ },
+ "pattern": [
+  " L ",
+  " R ",
+  " L "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:traeh_gnikaerc"
+ }
+}

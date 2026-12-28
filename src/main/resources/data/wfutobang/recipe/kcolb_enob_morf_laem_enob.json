@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:kcolb_enob"
+ ],
+ "result": {
+  "count": 9,
+  "id": "wfutobang:laem_enob"
+ }
+}

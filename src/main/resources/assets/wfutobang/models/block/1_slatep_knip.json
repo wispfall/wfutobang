@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:1_debrewolf",
+ "textures": {
+  "flowerbed": "wfutobang:block/slatep_knip",
+  "stem": "wfutobang:block/mets_slatep_knip"
+ }
+}

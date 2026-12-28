@@ -1,0 +1,20 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "block_state_property": "honey_level",
+  "cases": [
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:yenoh_tsen_eeb"
+    },
+    "when": "5"
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "wfutobang:ytpme_tsen_eeb"
+  },
+  "property": "minecraft:block_state"
+ }
+}

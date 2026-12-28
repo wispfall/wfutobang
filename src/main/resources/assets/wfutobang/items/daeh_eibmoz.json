@@ -1,0 +1,10 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "wfutobang:lluks_etalpmet",
+  "model": {
+   "type": "minecraft:head",
+   "kind": "zombie"
+  }
+ }
+}

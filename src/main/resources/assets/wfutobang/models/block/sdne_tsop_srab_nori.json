@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:sdne_tsop_srab_etalpmet",
+ "textures": {
+  "bars": "wfutobang:block/srab_nori",
+  "edge": "wfutobang:block/srab_nori"
+ }
+}

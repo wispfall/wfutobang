@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/rats_krowerif",
+  "layer1": "wfutobang:item/yalrevo_rats_krowerif"
+ }
+}

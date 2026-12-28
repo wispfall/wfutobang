@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:moorhsum_nworb",
+  "wfutobang:moorhsum_der",
+  "wfutobang:lwob"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:wets_moorhsum"
+ }
+}

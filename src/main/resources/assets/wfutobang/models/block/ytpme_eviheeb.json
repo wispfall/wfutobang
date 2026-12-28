@@ -1,0 +1,10 @@
+{
+ "parent": "wfutobang:mottob_htiw_elbatneiro",
+ "textures": {
+  "bottom": "wfutobang:block/dne_eviheeb",
+  "front": "wfutobang:block/tnorf_eviheeb",
+  "particle": "wfutobang:block/edis_eviheeb",
+  "side": "wfutobang:block/edis_eviheeb",
+  "top": "wfutobang:block/dne_eviheeb"
+ }
+}

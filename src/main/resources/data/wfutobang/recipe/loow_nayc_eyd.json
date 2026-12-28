@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "wfutobang:eyd_nayc",
+  [
+   "wfutobang:loow_kcalb",
+   "wfutobang:loow_eulb",
+   "wfutobang:loow_nworb",
+   "wfutobang:loow_yarg",
+   "wfutobang:loow_neerg",
+   "wfutobang:loow_eulb_thgil",
+   "wfutobang:loow_yarg_thgil",
+   "wfutobang:loow_emil",
+   "wfutobang:loow_atnegam",
+   "wfutobang:loow_egnaro",
+   "wfutobang:loow_knip",
+   "wfutobang:loow_elprup",
+   "wfutobang:loow_der",
+   "wfutobang:loow_wolley",
+   "wfutobang:loow_etihw"
+  ]
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:loow_nayc"
+ }
+}

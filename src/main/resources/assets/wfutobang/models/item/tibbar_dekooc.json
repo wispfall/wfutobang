@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/tibbar_dekooc"
+ }
+}

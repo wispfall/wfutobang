@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "I": "wfutobang:oobmab",
+  "~": "wfutobang:gnirts"
+ },
+ "pattern": [
+  "I~I",
+  "I I",
+  "I I"
+ ],
+ "result": {
+  "count": 6,
+  "id": "wfutobang:gnidloffacs"
+ }
+}

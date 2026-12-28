@@ -1,0 +1,161 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "cases": [
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_ztrauq_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:quartz"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_nori_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:iron"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_etirehten_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:netherite"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_enotsder_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:redstone"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_reppoc_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:copper"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_dlog_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:gold"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_dlareme_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:emerald"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_dnomaid_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:diamond"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_sipal_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:lapis"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_tsyhtema_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:amethyst"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_niser_temleh_rehtael",
+     "tints": [
+      {
+       "type": "minecraft:dye",
+       "default": -6265536
+      }
+     ]
+    },
+    "when": "minecraft:resin"
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "wfutobang:temleh_rehtael",
+   "tints": [
+    {
+     "type": "minecraft:dye",
+     "default": -6265536
+    }
+   ]
+  },
+  "property": "minecraft:trim_material"
+ }
+}

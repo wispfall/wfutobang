@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:x_dekcol_vu_nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/pot_gol_yrrehc_deppirts",
+  "side": "wfutobang:block/gol_yrrehc_deppirts"
+ }
+}

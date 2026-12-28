@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "#": "wfutobang:enotselbboc",
+  "R": "wfutobang:enotsder",
+  "T": "#wfutobang:sknalp",
+  "X": "wfutobang:togni_nori"
+ },
+ "pattern": [
+  "TTT",
+  "#X#",
+  "#R#"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:notsip"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "cookingtime": 100,
+ "experience": 0.1,
+ "ingredient": [
+  "wfutobang:exakcip_nori",
+  "wfutobang:levohs_nori",
+  "wfutobang:exa_nori",
+  "wfutobang:eoh_nori",
+  "wfutobang:drows_nori",
+  "wfutobang:temleh_nori",
+  "wfutobang:etalptsehc_nori",
+  "wfutobang:sgniggel_nori",
+  "wfutobang:stoob_nori",
+  "wfutobang:romra_esroh_nori",
+  "wfutobang:temleh_liamniahc",
+  "wfutobang:etalptsehc_liamniahc",
+  "wfutobang:sgniggel_liamniahc",
+  "wfutobang:stoob_liamniahc"
+ ],
+ "result": {
+  "id": "wfutobang:teggun_nori"
+ }
+}

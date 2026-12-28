@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:elbatneiro",
+ "textures": {
+  "front": "wfutobang:block/tnorf_ecanruf",
+  "side": "wfutobang:block/edis_ecanruf",
+  "top": "wfutobang:block/pot_ecanruf"
+ }
+}

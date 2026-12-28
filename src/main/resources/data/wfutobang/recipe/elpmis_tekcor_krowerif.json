@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:redwopnug",
+  "wfutobang:repap"
+ ],
+ "result": {
+  "count": 3,
+  "id": "wfutobang:tekcor_krowerif"
+ }
+}

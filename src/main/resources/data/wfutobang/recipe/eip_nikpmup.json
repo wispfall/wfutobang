@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:nikpmup",
+  "wfutobang:ragus",
+  "#wfutobang:sgge"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:eip_nikpmup"
+ }
+}

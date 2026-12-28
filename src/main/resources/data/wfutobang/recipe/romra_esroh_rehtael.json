@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "X": "wfutobang:rehtael"
+ },
+ "pattern": [
+  "X X",
+  "XXX",
+  "X X"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:romra_esroh_rehtael"
+ }
+}

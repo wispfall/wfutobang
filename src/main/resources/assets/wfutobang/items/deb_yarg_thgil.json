@@ -1,0 +1,10 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "wfutobang:deb_yarg_thgil",
+  "model": {
+   "type": "minecraft:bed",
+   "texture": "minecraft:light_gray"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:pot_ebuc",
+ "textures": {
+  "side": "wfutobang:block/edis_xobekuj",
+  "top": "wfutobang:block/pot_xobekuj"
+ }
+}

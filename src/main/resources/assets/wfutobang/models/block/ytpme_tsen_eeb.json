@@ -1,0 +1,10 @@
+{
+ "parent": "wfutobang:mottob_htiw_elbatneiro",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_tsen_eeb",
+  "front": "wfutobang:block/tnorf_tsen_eeb",
+  "particle": "wfutobang:block/edis_tsen_eeb",
+  "side": "wfutobang:block/edis_tsen_eeb",
+  "top": "wfutobang:block/pot_tsen_eeb"
+ }
+}

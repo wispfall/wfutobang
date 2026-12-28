@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "redstone",
+ "ingredients": [
+  "wfutobang:tsehc",
+  "wfutobang:kooh_eriwpirt"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:tsehc_deppart"
+ }
+}

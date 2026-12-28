@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "C": "wfutobang:slatsyrc_eniramsirp",
+  "S": "wfutobang:drahs_eniramsirp"
+ },
+ "pattern": [
+  "SCS",
+  "CCC",
+  "SCS"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:nretnal_aes"
+ }
+}

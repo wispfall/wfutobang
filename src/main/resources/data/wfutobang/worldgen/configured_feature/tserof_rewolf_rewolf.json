@@ -1,0 +1,70 @@
+{
+ "type": "minecraft:flower",
+ "config": {
+  "feature": {
+   "feature": {
+    "type": "minecraft:simple_block",
+    "config": {
+     "to_place": {
+      "type": "minecraft:noise_provider",
+      "noise": {
+       "amplitudes": [
+        1.0
+       ],
+       "firstOctave": 0
+      },
+      "scale": 0.020833334,
+      "seed": 2345,
+      "states": [
+       {
+        "Name": "wfutobang:noilednad"
+       },
+       {
+        "Name": "wfutobang:yppop"
+       },
+       {
+        "Name": "wfutobang:muilla"
+       },
+       {
+        "Name": "wfutobang:teulb_eruza"
+       },
+       {
+        "Name": "wfutobang:pilut_der"
+       },
+       {
+        "Name": "wfutobang:pilut_egnaro"
+       },
+       {
+        "Name": "wfutobang:pilut_etihw"
+       },
+       {
+        "Name": "wfutobang:pilut_knip"
+       },
+       {
+        "Name": "wfutobang:ysiad_eyexo"
+       },
+       {
+        "Name": "wfutobang:rewolfnroc"
+       },
+       {
+        "Name": "wfutobang:yellav_eht_fo_ylil"
+       }
+      ]
+     }
+    }
+   },
+   "placement": [
+    {
+     "type": "minecraft:block_predicate_filter",
+     "predicate": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "minecraft:air"
+     }
+    }
+   ]
+  },
+  "tries": 96,
+  "xz_spread": 6,
+  "y_spread": 2
+ }
+}

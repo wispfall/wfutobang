@@ -1,0 +1,25 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/doc"
+ },
+ "display": {
+  "head": {
+   "rotation": [
+    0,
+    90,
+    -60
+   ],
+   "translation": [
+    -7,
+    -4,
+    -7
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ }
+}

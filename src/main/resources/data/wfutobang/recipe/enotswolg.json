@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "wfutobang:tsud_enotswolg"
+ },
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:enotswolg"
+ }
+}

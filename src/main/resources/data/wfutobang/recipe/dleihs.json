@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "W": "#wfutobang:slairetam_loot_nedoow",
+  "o": "wfutobang:togni_nori"
+ },
+ "pattern": [
+  "WoW",
+  "WWW",
+  " W "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:dleihs"
+ }
+}

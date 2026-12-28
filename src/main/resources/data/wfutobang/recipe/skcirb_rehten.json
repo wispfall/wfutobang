@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "wfutobang:kcirb_rehten"
+ },
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:skcirb_rehten"
+ }
+}

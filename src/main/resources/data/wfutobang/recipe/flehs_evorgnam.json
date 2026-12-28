@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:gol_evorgnam_deppirts"
+ },
+ "pattern": [
+  "###",
+  "   ",
+  "###"
+ ],
+ "result": {
+  "count": 6,
+  "id": "wfutobang:flehs_evorgnam"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:wob",
+ "textures": {
+  "layer0": "wfutobang:item/0_gnillup_wob"
+ }
+}

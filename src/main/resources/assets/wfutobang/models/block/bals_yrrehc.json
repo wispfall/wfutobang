@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:bals",
+ "textures": {
+  "bottom": "wfutobang:block/sknalp_yrrehc",
+  "side": "wfutobang:block/sknalp_yrrehc",
+  "top": "wfutobang:block/sknalp_yrrehc"
+ }
+}

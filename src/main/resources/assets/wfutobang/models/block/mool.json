@@ -1,0 +1,9 @@
+{
+ "parent": "wfutobang:mottob_htiw_elbatneiro",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_mool",
+  "front": "wfutobang:block/tnorf_mool",
+  "side": "wfutobang:block/edis_mool",
+  "top": "wfutobang:block/pot_mool"
+ }
+}

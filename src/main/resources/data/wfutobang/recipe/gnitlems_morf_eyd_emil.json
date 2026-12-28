@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "cookingtime": 200,
+ "experience": 0.1,
+ "ingredient": "wfutobang:elkcip_aes",
+ "result": {
+  "id": "wfutobang:eyd_emil"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "#": "wfutobang:drahs_tsyhtema",
+  "X": "wfutobang:rosnes_klucs"
+ },
+ "pattern": [
+  " # ",
+  "#X#"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:rosnes_klucs_detarbilac"
+ }
+}

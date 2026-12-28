@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:eldnac_etalpmet",
+ "textures": {
+  "all": "wfutobang:block/eldnac",
+  "particle": "wfutobang:block/eldnac"
+ }
+}

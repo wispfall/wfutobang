@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "#wfutobang:skcolb_esab_erif_luos",
+  "L": "#wfutobang:sgol",
+  "S": "wfutobang:kcits"
+ },
+ "pattern": [
+  " S ",
+  "S#S",
+  "LLL"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:erifpmac_luos"
+ }
+}

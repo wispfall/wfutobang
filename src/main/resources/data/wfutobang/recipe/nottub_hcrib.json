@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "redstone",
+ "ingredients": [
+  "wfutobang:sknalp_hcrib"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:nottub_hcrib"
+ }
+}

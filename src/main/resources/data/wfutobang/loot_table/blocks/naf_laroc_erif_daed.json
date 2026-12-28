@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "wfutobang:blocks/naf_laroc_erif_daed",
+ "pools": [
+  {
+   "rolls": 1,
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "wfutobang:naf_laroc_erif_daed"
+    }
+   ]
+  }
+ ]
+}

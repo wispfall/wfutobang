@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:hcrot_enotsder",
+  "S": "wfutobang:kcits",
+  "X": "wfutobang:togni_nori"
+ },
+ "pattern": [
+  "XSX",
+  "X#X",
+  "XSX"
+ ],
+ "result": {
+  "count": 6,
+  "id": "wfutobang:liar_rotavitca"
+ }
+}

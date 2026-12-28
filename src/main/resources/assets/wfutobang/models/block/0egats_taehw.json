@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:porc",
+ "textures": {
+  "crop": "wfutobang:block/0egats_taehw"
+ }
+}

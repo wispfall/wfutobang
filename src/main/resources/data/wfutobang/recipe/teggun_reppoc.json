@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:togni_reppoc"
+ ],
+ "result": {
+  "count": 9,
+  "id": "wfutobang:teggun_reppoc"
+ }
+}

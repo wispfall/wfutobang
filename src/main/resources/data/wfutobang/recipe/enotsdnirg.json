@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "#wfutobang:sknalp",
+  "-": "wfutobang:bals_enots",
+  "I": "wfutobang:kcits"
+ },
+ "pattern": [
+  "I-I",
+  "# #"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:enotsdnirg"
+ }
+}

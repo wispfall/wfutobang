@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "B": "wfutobang:flehskoob",
+  "S": "#wfutobang:sbals_nedoow"
+ },
+ "pattern": [
+  "SSS",
+  " B ",
+  " S "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:nretcel"
+ }
+}

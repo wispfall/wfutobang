@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "#wfutobang:sknalp",
+  "X": "#wfutobang:sbals_nedoow"
+ },
+ "pattern": [
+  "###",
+  "XXX",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:flehskoob_delesihc"
+ }
+}

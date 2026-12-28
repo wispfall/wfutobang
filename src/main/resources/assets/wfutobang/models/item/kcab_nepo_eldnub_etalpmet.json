@@ -1,0 +1,12 @@
+{
+ "parent": "wfutobang:detareneg",
+ "display": {
+  "gui": {
+   "translation": [
+    0,
+    0,
+    -16
+   ]
+  }
+ }
+}

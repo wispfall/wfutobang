@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/sknalp_kao",
+  "side": "wfutobang:block/flehskoob"
+ }
+}

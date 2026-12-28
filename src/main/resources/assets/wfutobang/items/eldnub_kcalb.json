@@ -1,0 +1,39 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "cases": [
+   {
+    "model": {
+     "type": "minecraft:condition",
+     "on_false": {
+      "type": "minecraft:model",
+      "model": "wfutobang:eldnub_kcalb"
+     },
+     "on_true": {
+      "type": "minecraft:composite",
+      "models": [
+       {
+        "type": "minecraft:model",
+        "model": "wfutobang:kcab_nepo_eldnub_kcalb"
+       },
+       {
+        "type": "minecraft:bundle/selected_item"
+       },
+       {
+        "type": "minecraft:model",
+        "model": "wfutobang:tnorf_nepo_eldnub_kcalb"
+       }
+      ]
+     },
+     "property": "minecraft:bundle/has_selected_item"
+    },
+    "when": "gui"
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "wfutobang:eldnub_kcalb"
+  },
+  "property": "minecraft:display_context"
+ }
+}

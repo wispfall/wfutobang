@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/etalptsehc_rehtael",
+  "layer1": "wfutobang:item/yalrevo_etalptsehc_rehtael"
+ }
+}

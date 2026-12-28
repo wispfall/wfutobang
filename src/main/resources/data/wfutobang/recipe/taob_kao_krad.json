@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:sknalp_kao_krad"
+ },
+ "pattern": [
+  "# #",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:taob_kao_krad"
+ }
+}

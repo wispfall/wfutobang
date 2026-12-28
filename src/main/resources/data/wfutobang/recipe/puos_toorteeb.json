@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:lwob",
+  "wfutobang:toorteeb",
+  "wfutobang:toorteeb",
+  "wfutobang:toorteeb",
+  "wfutobang:toorteeb",
+  "wfutobang:toorteeb",
+  "wfutobang:toorteeb"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:puos_toorteeb"
+ }
+}

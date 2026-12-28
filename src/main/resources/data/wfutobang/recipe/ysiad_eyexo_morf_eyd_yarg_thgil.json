@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:ysiad_eyexo"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:eyd_yarg_thgil"
+ }
+}

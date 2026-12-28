@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:reppoh",
+  "wfutobang:tracenim"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:tracenim_reppoh"
+ }
+}

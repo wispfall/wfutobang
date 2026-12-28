@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:en_desiar_liar_etalpmet",
+ "textures": {
+  "rail": "wfutobang:block/liar_rotavitca"
+ }
+}

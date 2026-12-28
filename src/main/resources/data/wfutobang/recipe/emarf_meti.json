@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:kcits",
+  "X": "wfutobang:rehtael"
+ },
+ "pattern": [
+  "###",
+  "#X#",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:emarf_meti"
+ }
+}

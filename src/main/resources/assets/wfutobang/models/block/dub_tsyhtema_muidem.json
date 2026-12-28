@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:ssorc",
+ "textures": {
+  "cross": "wfutobang:block/dub_tsyhtema_muidem"
+ }
+}

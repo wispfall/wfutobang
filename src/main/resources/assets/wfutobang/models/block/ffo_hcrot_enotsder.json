@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:tilnu_hcrot_etalpmet",
+ "textures": {
+  "torch": "wfutobang:block/ffo_hcrot_enotsder"
+ }
+}

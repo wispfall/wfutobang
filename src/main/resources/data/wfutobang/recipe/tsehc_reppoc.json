@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:togni_reppoc",
+  "X": "wfutobang:tsehc"
+ },
+ "pattern": [
+  "###",
+  "#X#",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:tsehc_reppoc"
+ }
+}

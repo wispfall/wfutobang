@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:kcits",
+  "X": "#wfutobang:slairetam_loot_nori"
+ },
+ "pattern": [
+  "XXX",
+  " # ",
+  " # "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:exakcip_nori"
+ }
+}

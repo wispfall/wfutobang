@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:togni_dlog",
+  "X": "wfutobang:elppa"
+ },
+ "pattern": [
+  "###",
+  "#X#",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:elppa_nedlog"
+ }
+}

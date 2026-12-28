@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "#": "wfutobang:hcrot_enotsder",
+  "I": "wfutobang:enots",
+  "X": "wfutobang:enotsder"
+ },
+ "pattern": [
+  "#X#",
+  "III"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:retaeper"
+ }
+}

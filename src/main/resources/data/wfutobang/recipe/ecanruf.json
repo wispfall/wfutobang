@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "#wfutobang:slairetam_gnitfarc_enots"
+ },
+ "pattern": [
+  "###",
+  "# #",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ecanruf"
+ }
+}

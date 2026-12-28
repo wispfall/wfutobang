@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:repap",
+  "X": "wfutobang:ssapmoc"
+ },
+ "pattern": [
+  "###",
+  "#X#",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:pam"
+ }
+}

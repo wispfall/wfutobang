@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "H": "wfutobang:kcolb_yah",
+  "R": "wfutobang:enotsder"
+ },
+ "pattern": [
+  " R ",
+  "RHR",
+  " R "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:tegrat"
+ }
+}

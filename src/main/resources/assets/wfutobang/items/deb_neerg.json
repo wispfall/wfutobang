@@ -1,0 +1,10 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "wfutobang:deb_neerg",
+  "model": {
+   "type": "minecraft:bed",
+   "texture": "minecraft:green"
+  }
+ }
+}

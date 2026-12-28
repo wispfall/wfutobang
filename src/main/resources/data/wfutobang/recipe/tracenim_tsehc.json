@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:tsehc",
+  "wfutobang:tracenim"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:tracenim_tsehc"
+ }
+}

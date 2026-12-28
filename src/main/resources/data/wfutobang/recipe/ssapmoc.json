@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:togni_nori",
+  "X": "wfutobang:enotsder"
+ },
+ "pattern": [
+  " # ",
+  "#X#",
+  " # "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ssapmoc"
+ }
+}

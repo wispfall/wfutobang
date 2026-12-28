@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:random_selector",
+ "config": {
+  "default": {
+   "feature": "wfutobang:500_seeb_kao",
+   "placement": []
+  },
+  "features": [
+   {
+    "chance": 0.33333334,
+    "feature": {
+     "feature": "wfutobang:500_seeb_kao_ycnaf",
+     "placement": []
+    }
+   },
+   {
+    "chance": 0.0125,
+    "feature": "wfutobang:eert_kao_nellaf"
+   }
+  ]
+ }
+}

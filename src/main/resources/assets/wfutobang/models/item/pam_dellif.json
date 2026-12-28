@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/pam_dellif",
+  "layer1": "wfutobang:item/sgnikram_pam_dellif"
+ }
+}

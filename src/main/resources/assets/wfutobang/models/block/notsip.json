@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:notsip_etalpmet",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_notsip",
+  "platform": "wfutobang:block/pot_notsip",
+  "side": "wfutobang:block/edis_notsip"
+ }
+}

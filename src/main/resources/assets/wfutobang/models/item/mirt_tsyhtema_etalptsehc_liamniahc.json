@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/etalptsehc_liamniahc",
+  "layer1": "minecraft:trims/items/chestplate_trim_amethyst"
+ }
+}

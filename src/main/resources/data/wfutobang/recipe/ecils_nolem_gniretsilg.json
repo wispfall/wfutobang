@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:teggun_dlog",
+  "X": "wfutobang:ecils_nolem"
+ },
+ "pattern": [
+  "###",
+  "#X#",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ecils_nolem_gniretsilg"
+ }
+}

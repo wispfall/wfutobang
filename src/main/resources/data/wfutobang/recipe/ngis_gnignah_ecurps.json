@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:gol_ecurps_deppirts",
+  "X": "wfutobang:niahc_nori"
+ },
+ "pattern": [
+  "X X",
+  "###",
+  "###"
+ ],
+ "result": {
+  "count": 6,
+  "id": "wfutobang:ngis_gnignah_ecurps"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:eye_redips",
+  "wfutobang:moorhsum_nworb",
+  "wfutobang:ragus"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:eye_redips_detnemref"
+ }
+}

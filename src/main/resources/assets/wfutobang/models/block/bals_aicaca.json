@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:bals",
+ "textures": {
+  "bottom": "wfutobang:block/sknalp_aicaca",
+  "side": "wfutobang:block/sknalp_aicaca",
+  "top": "wfutobang:block/sknalp_aicaca"
+ }
+}

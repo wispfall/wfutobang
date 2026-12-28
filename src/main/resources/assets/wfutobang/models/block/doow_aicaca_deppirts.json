@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/gol_aicaca_deppirts",
+  "side": "wfutobang:block/gol_aicaca_deppirts"
+ }
+}

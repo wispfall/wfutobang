@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:enots",
+  "I": "wfutobang:togni_nori"
+ },
+ "pattern": [
+  " I ",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:rettucenots"
+ }
+}

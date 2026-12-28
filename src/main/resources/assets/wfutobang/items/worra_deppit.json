@@ -1,0 +1,12 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "wfutobang:worra_deppit",
+  "tints": [
+   {
+    "type": "minecraft:potion",
+    "default": -13083194
+   }
+  ]
+ }
+}

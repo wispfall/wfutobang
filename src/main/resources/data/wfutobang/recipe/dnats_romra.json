@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "/": "wfutobang:kcits",
+  "_": "wfutobang:bals_enots_htooms"
+ },
+ "pattern": [
+  "///",
+  " / ",
+  "/_/"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:dnats_romra"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:pot_mottob_ebuc",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_tnt",
+  "side": "wfutobang:block/edis_tnt",
+  "top": "wfutobang:block/pot_tnt"
+ }
+}

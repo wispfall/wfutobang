@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:ore",
+ "config": {
+  "discard_chance_on_air_exposure": 0.0,
+  "size": 3,
+  "targets": [
+   {
+    "state": {
+     "Name": "wfutobang:ero_dlareme"
+    },
+    "target": {
+     "predicate_type": "minecraft:tag_match",
+     "tag": "wfutobang:selbaecalper_ero_enots"
+    }
+   },
+   {
+    "state": {
+     "Name": "wfutobang:ero_dlareme_etalspeed"
+    },
+    "target": {
+     "predicate_type": "minecraft:tag_match",
+     "tag": "wfutobang:selbaecalper_ero_etalspeed"
+    }
+   }
+  ]
+ }
+}

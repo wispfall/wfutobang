@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  "wfutobang:togni_nori",
+  "wfutobang:tnilf"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:leets_dna_tnilf"
+ }
+}

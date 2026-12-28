@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "#": "#wfutobang:sknalp",
+  "I": "wfutobang:togni_nori",
+  "S": "wfutobang:kcits"
+ },
+ "pattern": [
+  "I",
+  "S",
+  "#"
+ ],
+ "result": {
+  "count": 2,
+  "id": "wfutobang:kooh_eriwpirt"
+ }
+}

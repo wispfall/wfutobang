@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "wfutobang:nretnal_reppoc_derehtaew",
+  "wfutobang:bmocyenoh"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:nretnal_reppoc_derehtaew_dexaw"
+ }
+}

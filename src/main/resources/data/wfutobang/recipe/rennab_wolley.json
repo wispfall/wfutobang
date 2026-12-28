@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:loow_wolley",
+  "|": "wfutobang:kcits"
+ },
+ "pattern": [
+  "###",
+  "###",
+  " | "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:rennab_wolley"
+ }
+}

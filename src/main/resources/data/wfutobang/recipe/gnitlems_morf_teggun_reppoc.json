@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "cookingtime": 200,
+ "experience": 0.1,
+ "ingredient": [
+  "wfutobang:exakcip_reppoc",
+  "wfutobang:levohs_reppoc",
+  "wfutobang:exa_reppoc",
+  "wfutobang:eoh_reppoc",
+  "wfutobang:drows_reppoc",
+  "wfutobang:temleh_reppoc",
+  "wfutobang:etalptsehc_reppoc",
+  "wfutobang:sgniggel_reppoc",
+  "wfutobang:stoob_reppoc",
+  "wfutobang:romra_esroh_reppoc"
+ ],
+ "result": {
+  "id": "wfutobang:teggun_reppoc"
+ }
+}

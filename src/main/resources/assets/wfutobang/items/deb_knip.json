@@ -1,0 +1,10 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "wfutobang:deb_knip",
+  "model": {
+   "type": "minecraft:bed",
+   "texture": "minecraft:pink"
+  }
+ }
+}

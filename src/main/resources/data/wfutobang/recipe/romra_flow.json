@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "X": "wfutobang:etucs_ollidamra"
+ },
+ "pattern": [
+  "X  ",
+  "XXX",
+  "X X"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:romra_flow"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "A": "wfutobang:tekcub_klim",
+  "B": "wfutobang:ragus",
+  "C": "wfutobang:taehw",
+  "E": "#wfutobang:sgge"
+ },
+ "pattern": [
+  "AAA",
+  "BEB",
+  "CCC"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:ekac"
+ }
+}

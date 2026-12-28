@@ -1,0 +1,54 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "cases": [
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:worra_wobssorc"
+    },
+    "when": "arrow"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:krowerif_wobssorc"
+    },
+    "when": "rocket"
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:condition",
+   "on_false": {
+    "type": "minecraft:model",
+    "model": "wfutobang:wobssorc"
+   },
+   "on_true": {
+    "type": "minecraft:range_dispatch",
+    "entries": [
+     {
+      "model": {
+       "type": "minecraft:model",
+       "model": "wfutobang:1_gnillup_wobssorc"
+      },
+      "threshold": 0.58
+     },
+     {
+      "model": {
+       "type": "minecraft:model",
+       "model": "wfutobang:2_gnillup_wobssorc"
+      },
+      "threshold": 1.0
+     }
+    ],
+    "fallback": {
+     "type": "minecraft:model",
+     "model": "wfutobang:0_gnillup_wobssorc"
+    },
+    "property": "minecraft:crossbow/pull"
+   },
+   "property": "minecraft:using_item"
+  },
+  "property": "minecraft:charge_type"
+ }
+}

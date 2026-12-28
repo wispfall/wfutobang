@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "wfutobang:plek_deird"
+ },
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:kcolb_plek_deird"
+ }
+}

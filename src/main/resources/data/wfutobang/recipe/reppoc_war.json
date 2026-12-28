@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:kcolb_reppoc_war"
+ ],
+ "result": {
+  "count": 9,
+  "id": "wfutobang:reppoc_war"
+ }
+}

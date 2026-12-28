@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/pot_gol_kao_deppirts",
+  "side": "wfutobang:block/gol_kao_deppirts"
+ }
+}

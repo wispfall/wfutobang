@@ -1,0 +1,12 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "wfutobang:sevael_ecurps",
+  "tints": [
+   {
+    "type": "minecraft:constant",
+    "value": -10380959
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:emarf_meti",
+  "wfutobang:cas_kni_wolg"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:emarf_meti_wolg"
+ }
+}

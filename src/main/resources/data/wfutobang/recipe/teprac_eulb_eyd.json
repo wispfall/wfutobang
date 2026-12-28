@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:eyd_eulb",
+  [
+   "wfutobang:teprac_kcalb",
+   "wfutobang:teprac_nworb",
+   "wfutobang:teprac_nayc",
+   "wfutobang:teprac_yarg",
+   "wfutobang:teprac_neerg",
+   "wfutobang:teprac_eulb_thgil",
+   "wfutobang:teprac_yarg_thgil",
+   "wfutobang:teprac_emil",
+   "wfutobang:teprac_atnegam",
+   "wfutobang:teprac_egnaro",
+   "wfutobang:teprac_knip",
+   "wfutobang:teprac_elprup",
+   "wfutobang:teprac_der",
+   "wfutobang:teprac_wolley",
+   "wfutobang:teprac_etihw"
+  ]
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:teprac_eulb"
+ }
+}

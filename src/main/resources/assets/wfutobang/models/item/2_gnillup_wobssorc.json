@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:wobssorc",
+ "textures": {
+  "layer0": "wfutobang:item/2_gnillup_wobssorc"
+ }
+}

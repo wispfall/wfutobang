@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "G": "wfutobang:enotswolg",
+  "R": "wfutobang:enotsder"
+ },
+ "pattern": [
+  " R ",
+  "RGR",
+  " R "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:pmal_enotsder"
+ }
+}

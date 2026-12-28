@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:sevael",
+ "textures": {
+  "all": "wfutobang:block/sevael_aicaca"
+ }
+}

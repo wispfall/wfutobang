@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:sknalp_ecurps",
+  "X": "wfutobang:kcits"
+ },
+ "pattern": [
+  "###",
+  "###",
+  " X "
+ ],
+ "result": {
+  "count": 3,
+  "id": "wfutobang:ngis_ecurps"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "wfutobang:sevael_kao_krad",
+  "tints": [
+   {
+    "type": "minecraft:constant",
+    "value": -12012264
+   }
+  ]
+ }
+}

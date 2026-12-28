@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "wfutobang:gol_kao_deppirts"
+ },
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "result": {
+  "count": 3,
+  "id": "wfutobang:doow_kao_deppirts"
+ }
+}

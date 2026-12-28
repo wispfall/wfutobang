@@ -1,0 +1,89 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "cases": [
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_ztrauq_etalptsehc_reppoc"
+    },
+    "when": "minecraft:quartz"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_nori_etalptsehc_reppoc"
+    },
+    "when": "minecraft:iron"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_etirehten_etalptsehc_reppoc"
+    },
+    "when": "minecraft:netherite"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_enotsder_etalptsehc_reppoc"
+    },
+    "when": "minecraft:redstone"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_reppoc_etalptsehc_reppoc"
+    },
+    "when": "minecraft:copper"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_dlog_etalptsehc_reppoc"
+    },
+    "when": "minecraft:gold"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_dlareme_etalptsehc_reppoc"
+    },
+    "when": "minecraft:emerald"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_dnomaid_etalptsehc_reppoc"
+    },
+    "when": "minecraft:diamond"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_sipal_etalptsehc_reppoc"
+    },
+    "when": "minecraft:lapis"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_tsyhtema_etalptsehc_reppoc"
+    },
+    "when": "minecraft:amethyst"
+   },
+   {
+    "model": {
+     "type": "minecraft:model",
+     "model": "wfutobang:mirt_niser_etalptsehc_reppoc"
+    },
+    "when": "minecraft:resin"
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "wfutobang:etalptsehc_reppoc"
+  },
+  "property": "minecraft:trim_material"
+ }
+}

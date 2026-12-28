@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:crafting_transmute",
+ "category": "equipment",
+ "input": "#wfutobang:seldnub",
+ "material": "wfutobang:eyd_nayc",
+ "result": {
+  "id": "wfutobang:eldnub_nayc"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:kcits",
+  "$": "wfutobang:kooh_eriwpirt",
+  "&": "wfutobang:togni_nori",
+  "~": "wfutobang:gnirts"
+ },
+ "pattern": [
+  "#&#",
+  "~$~",
+  " # "
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:wobssorc"
+ }
+}

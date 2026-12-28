@@ -1,0 +1,95 @@
+{
+ "parent": "wfutobang:kcolb",
+ "textures": {
+  "stem": "wfutobang:block/mottob_mets_faelpird_llams",
+  "particle": "wfutobang:block/mets_faelpird_gib"
+ },
+ "elements": [
+  {
+   "from": [
+    4.5,
+    0,
+    8
+   ],
+   "to": [
+    11.5,
+    16,
+    8
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "y",
+    "angle": 45,
+    "rescale": false
+   },
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      5,
+      0,
+      12,
+      16
+     ],
+     "texture": "#stem"
+    },
+    "south": {
+     "uv": [
+      5,
+      0,
+      12,
+      16
+     ],
+     "texture": "#stem"
+    }
+   }
+  },
+  {
+   "from": [
+    4.5,
+    0,
+    8
+   ],
+   "to": [
+    11.5,
+    16,
+    8
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "y",
+    "angle": -45,
+    "rescale": false
+   },
+   "shade": false,
+   "faces": {
+    "north": {
+     "uv": [
+      5,
+      0,
+      12,
+      16
+     ],
+     "texture": "#stem"
+    },
+    "south": {
+     "uv": [
+      5,
+      0,
+      12,
+      16
+     ],
+     "texture": "#stem"
+    }
+   }
+  }
+ ]
+}

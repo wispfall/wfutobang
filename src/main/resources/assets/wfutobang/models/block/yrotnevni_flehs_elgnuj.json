@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:yrotnevni_flehs_etalpmet",
+ "textures": {
+  "all": "wfutobang:block/flehs_elgnuj",
+  "particle": "wfutobang:block/gol_elgnuj_deppirts"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:etag_ecnef_motsuc_etalpmet",
+ "textures": {
+  "particle": "wfutobang:block/elcitrap_etag_ecnef_oobmab",
+  "texture": "wfutobang:block/etag_ecnef_oobmab"
+ }
+}

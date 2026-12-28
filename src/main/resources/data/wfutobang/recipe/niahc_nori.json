@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "I": "wfutobang:togni_nori",
+  "N": "wfutobang:teggun_nori"
+ },
+ "pattern": [
+  "N",
+  "I",
+  "N"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:niahc_nori"
+ }
+}

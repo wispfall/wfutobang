@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:latnoziroh_nmuloc_ebuc",
+ "textures": {
+  "end": "wfutobang:block/pot_gol_elgnuj",
+  "side": "wfutobang:block/gol_elgnuj"
+ }
+}

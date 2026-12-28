@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:block/mossolbeye_nepo",
+  "layer1": "wfutobang:block/evissime_mossolbeye_nepo"
+ }
+}

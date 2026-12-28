@@ -1,0 +1,25 @@
+{
+ "type": "wfutobang:evitagen",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "wfutobang:dlrowrevo",
+  "biome_source": {
+   "type": "minecraft:checkerboard",
+   "scale": 8,
+   "biomes": [
+    "wfutobang:snialp",
+    "wfutobang:snialp_rewolfnus",
+    "wfutobang:tserof",
+    "wfutobang:tserof_hcrib",
+    "wfutobang:tserof_rewolf",
+    "wfutobang:tresed",
+    "wfutobang:agiat",
+    "wfutobang:elgnuj",
+    "wfutobang:annavas",
+    "wfutobang:pmaws",
+    "wfutobang:sdnaldab",
+    "wfutobang:sllih_tpewsdniw"
+   ]
+  }
+ }
+}

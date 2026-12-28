@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:ydob_flehs_etalpmet",
+ "textures": {
+  "all": "wfutobang:block/flehs_aicaca",
+  "particle": "wfutobang:block/gol_aicaca_deppirts"
+ }
+}

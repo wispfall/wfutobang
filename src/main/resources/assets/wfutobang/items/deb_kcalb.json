@@ -1,0 +1,10 @@
+{
+ "model": {
+  "type": "minecraft:special",
+  "base": "wfutobang:deb_kcalb",
+  "model": {
+   "type": "minecraft:bed",
+   "texture": "minecraft:black"
+  }
+ }
+}

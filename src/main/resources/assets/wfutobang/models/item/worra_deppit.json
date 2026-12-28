@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/daeh_worra_deppit",
+  "layer1": "wfutobang:item/esab_worra_deppit"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "wfutobang:enotselbboc",
+  "wfutobang:eniv"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:enotselbboc_yssom"
+ }
+}

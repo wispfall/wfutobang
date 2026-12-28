@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "redstone",
+ "ingredients": [
+  "wfutobang:kcolb_enotsder"
+ ],
+ "result": {
+  "count": 9,
+  "id": "wfutobang:enotsder"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "on_false": {
+   "type": "minecraft:model",
+   "model": "wfutobang:nroh_taog"
+  },
+  "on_true": {
+   "type": "minecraft:model",
+   "model": "wfutobang:nroh_taog_gnitoot"
+  },
+  "property": "minecraft:using_item"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:5_tnemgarf_csid",
+  "wfutobang:5_tnemgarf_csid",
+  "wfutobang:5_tnemgarf_csid",
+  "wfutobang:5_tnemgarf_csid",
+  "wfutobang:5_tnemgarf_csid",
+  "wfutobang:5_tnemgarf_csid",
+  "wfutobang:5_tnemgarf_csid",
+  "wfutobang:5_tnemgarf_csid",
+  "wfutobang:5_tnemgarf_csid"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:5_csid_cisum"
+ }
+}

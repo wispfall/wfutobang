@@ -1,0 +1,15 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:block/retsulc_tsyhtema"
+ },
+ "display": {
+  "head": {
+   "translation": [
+    0,
+    14,
+    -5
+   ]
+  }
+ }
+}

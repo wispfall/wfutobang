@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:csid_cisum_etalpmet",
+ "textures": {
+  "layer0": "wfutobang:item/tiaw_csid_cisum"
+ }
+}

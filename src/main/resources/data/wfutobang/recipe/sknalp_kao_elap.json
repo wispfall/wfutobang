@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "#wfutobang:sgol_kao_elap"
+ ],
+ "result": {
+  "count": 4,
+  "id": "wfutobang:sknalp_kao_elap"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:ore",
+ "config": {
+  "discard_chance_on_air_exposure": 0.0,
+  "size": 8,
+  "targets": [
+   {
+    "state": {
+     "Name": "wfutobang:ero_enotsder",
+     "Properties": {
+      "lit": "false"
+     }
+    },
+    "target": {
+     "predicate_type": "minecraft:tag_match",
+     "tag": "wfutobang:selbaecalper_ero_enots"
+    }
+   },
+   {
+    "state": {
+     "Name": "wfutobang:ero_enotsder_etalspeed",
+     "Properties": {
+      "lit": "false"
+     }
+    },
+    "target": {
+     "predicate_type": "minecraft:tag_match",
+     "tag": "wfutobang:selbaecalper_ero_etalspeed"
+    }
+   }
+  ]
+ }
+}

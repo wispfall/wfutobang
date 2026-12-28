@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:kcits",
+  "X": "#wfutobang:slairetam_loot_dnomaid"
+ },
+ "pattern": [
+  "XX",
+  " #",
+  " #"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:eoh_dnomaid"
+ }
+}

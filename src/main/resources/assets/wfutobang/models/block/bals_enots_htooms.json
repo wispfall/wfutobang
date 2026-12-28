@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:bals",
+ "textures": {
+  "bottom": "wfutobang:block/enots_htooms",
+  "side": "wfutobang:block/edis_bals_enots_htooms",
+  "top": "wfutobang:block/enots_htooms"
+ }
+}

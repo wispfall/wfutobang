@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:tsud_enotswolg",
+  "X": "wfutobang:worra"
+ },
+ "pattern": [
+  " # ",
+  "#X#",
+  " # "
+ ],
+ "result": {
+  "count": 2,
+  "id": "wfutobang:worra_lartceps"
+ }
+}

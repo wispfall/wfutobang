@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "key": {
+  "P": "wfutobang:notsip",
+  "S": "wfutobang:llab_emils"
+ },
+ "pattern": [
+  "S",
+  "P"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:notsip_ykcits"
+ }
+}

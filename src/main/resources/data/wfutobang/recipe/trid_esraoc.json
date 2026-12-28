@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "D": "wfutobang:trid",
+  "G": "wfutobang:levarg"
+ },
+ "pattern": [
+  "DG",
+  "GD"
+ ],
+ "result": {
+  "count": 4,
+  "id": "wfutobang:trid_esraoc"
+ }
+}

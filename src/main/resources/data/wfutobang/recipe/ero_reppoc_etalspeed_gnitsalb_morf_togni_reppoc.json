@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "cookingtime": 100,
+ "experience": 0.7,
+ "ingredient": "wfutobang:ero_reppoc_etalspeed",
+ "result": {
+  "id": "wfutobang:togni_reppoc"
+ }
+}

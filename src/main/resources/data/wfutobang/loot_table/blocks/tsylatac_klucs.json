@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "wfutobang:blocks/tsylatac_klucs",
+ "pools": [
+  {
+   "rolls": 1,
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "wfutobang:tsylatac_klucs"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:teprac",
+ "textures": {
+  "wool": "wfutobang:block/teprac_ssom_elap"
+ }
+}

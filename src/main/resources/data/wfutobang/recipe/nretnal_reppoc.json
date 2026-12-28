@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": "wfutobang:hcrot_reppoc",
+  "X": "wfutobang:teggun_reppoc"
+ },
+ "pattern": [
+  "XXX",
+  "X#X",
+  "XXX"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:nretnal_reppoc"
+ }
+}

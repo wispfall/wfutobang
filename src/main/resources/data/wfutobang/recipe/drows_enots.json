@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "#": "wfutobang:kcits",
+  "X": "#wfutobang:slairetam_loot_enots"
+ },
+ "pattern": [
+  "X",
+  "X",
+  "#"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:drows_enots"
+ }
+}

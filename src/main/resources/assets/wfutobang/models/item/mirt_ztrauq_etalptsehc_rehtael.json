@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/etalptsehc_rehtael",
+  "layer1": "wfutobang:item/yalrevo_etalptsehc_rehtael",
+  "layer2": "minecraft:trims/items/chestplate_trim_quartz"
+ }
+}

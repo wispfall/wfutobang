@@ -1,0 +1,11 @@
+{
+ "parent": "wfutobang:gge_reffins",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_dekcarc_ton_gge_reffins",
+  "east": "wfutobang:block/tsae_dekcarc_ton_gge_reffins",
+  "north": "wfutobang:block/htron_dekcarc_ton_gge_reffins",
+  "south": "wfutobang:block/htuos_dekcarc_ton_gge_reffins",
+  "top": "wfutobang:block/pot_dekcarc_ton_gge_reffins",
+  "west": "wfutobang:block/tsew_dekcarc_ton_gge_reffins"
+ }
+}

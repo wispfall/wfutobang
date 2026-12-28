@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:repap",
+  "wfutobang:repap",
+  "wfutobang:repap",
+  "wfutobang:rehtael"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:koob"
+ }
+}

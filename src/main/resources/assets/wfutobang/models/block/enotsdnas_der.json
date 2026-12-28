@@ -1,0 +1,8 @@
+{
+ "parent": "wfutobang:pot_mottob_ebuc",
+ "textures": {
+  "bottom": "wfutobang:block/mottob_enotsdnas_der",
+  "side": "wfutobang:block/enotsdnas_der",
+  "top": "wfutobang:block/pot_enotsdnas_der"
+ }
+}

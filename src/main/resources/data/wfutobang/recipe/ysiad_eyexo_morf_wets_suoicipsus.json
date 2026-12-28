@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:lwob",
+  "wfutobang:moorhsum_nworb",
+  "wfutobang:moorhsum_der",
+  "wfutobang:ysiad_eyexo"
+ ],
+ "result": {
+  "components": {
+   "minecraft:suspicious_stew_effects": [
+    {
+     "duration": 140,
+     "id": "minecraft:regeneration"
+    }
+   ]
+  },
+  "count": 1,
+  "id": "wfutobang:wets_suoicipsus"
+ }
+}

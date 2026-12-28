@@ -1,0 +1,6 @@
+{
+ "parent": "wfutobang:wobssorc",
+ "textures": {
+  "layer0": "wfutobang:item/krowerif_wobssorc"
+ }
+}

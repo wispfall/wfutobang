@@ -1,0 +1,202 @@
+{
+ "carvers": [
+  "minecraft:cave",
+  "minecraft:cave_extra_underground",
+  "minecraft:canyon"
+ ],
+ "downfall": 0.6,
+ "effects": {
+  "fog_color": 4138752,
+  "mood_sound": {
+   "block_search_extent": 8,
+   "offset": 2.0,
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000
+  },
+  "music": [
+   {
+    "data": {
+     "max_delay": 24000,
+     "min_delay": 12000,
+     "replace_current_music": false,
+     "sound": "minecraft:music.overworld.forest"
+    },
+    "weight": 1
+   }
+  ],
+  "music_volume": 1.0,
+  "sky_color": 8739328,
+  "water_color": 12618011,
+  "water_fog_color": 16448204
+ },
+ "features": [
+  [],
+  [
+   "wfutobang:dnuorgrednu_aval_ekal",
+   "wfutobang:ecafrus_aval_ekal"
+  ],
+  [
+   "wfutobang:edoeg_tsyhtema"
+  ],
+  [
+   "wfutobang:moor_retsnom",
+   "wfutobang:peed_moor_retsnom"
+  ],
+  [],
+  [],
+  [
+   "wfutobang:trid_ero",
+   "wfutobang:levarg_ero",
+   "wfutobang:reppu_etinarg_ero",
+   "wfutobang:rewol_etinarg_ero",
+   "wfutobang:reppu_etiroid_ero",
+   "wfutobang:rewol_etiroid_ero",
+   "wfutobang:reppu_etisedna_ero",
+   "wfutobang:rewol_etisedna_ero",
+   "wfutobang:ffut_ero",
+   "wfutobang:reppu_laoc_ero",
+   "wfutobang:rewol_laoc_ero",
+   "wfutobang:reppu_nori_ero",
+   "wfutobang:elddim_nori_ero",
+   "wfutobang:llams_nori_ero",
+   "wfutobang:dlog_ero",
+   "wfutobang:rewol_dlog_ero",
+   "wfutobang:enotsder_ero",
+   "wfutobang:rewol_enotsder_ero",
+   "wfutobang:dnomaid_ero",
+   "wfutobang:muidem_dnomaid_ero",
+   "wfutobang:egral_dnomaid_ero",
+   "wfutobang:deirub_dnomaid_ero",
+   "wfutobang:sipal_ero",
+   "wfutobang:deirub_sipal_ero",
+   "wfutobang:reppoc_ero",
+   "wfutobang:amgam_retawrednu",
+   "wfutobang:dnas_ksid",
+   "wfutobang:yalc_ksid",
+   "wfutobang:levarg_ksid"
+  ],
+  [],
+  [
+   "wfutobang:retaw_gnirps",
+   "wfutobang:aval_gnirps"
+  ],
+  [
+   "wfutobang:nehcil_wolg",
+   "wfutobang:srewolf_tserof",
+   "wfutobang:tserof_hcrib_srewolfdliw",
+   "wfutobang:hcrib_seert",
+   "wfutobang:hsub_hctap",
+   "wfutobang:tluafed_rewolf",
+   "wfutobang:tserof_ssarg_hctap",
+   "wfutobang:lamron_moorhsum_nworb",
+   "wfutobang:lamron_moorhsum_der",
+   "wfutobang:nikpmup_hctap",
+   "wfutobang:enac_ragus_hctap",
+   "wfutobang:retaw_raen_hsub_ylferif_hctap"
+  ],
+  [
+   "wfutobang:reyal_pot_ezeerf"
+  ]
+ ],
+ "has_precipitation": true,
+ "spawn_costs": {},
+ "spawners": {
+  "ambient": [
+   {
+    "type": "minecraft:bat",
+    "maxCount": 8,
+    "minCount": 8,
+    "weight": 10
+   }
+  ],
+  "axolotls": [],
+  "creature": [
+   {
+    "type": "minecraft:sheep",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 12
+   },
+   {
+    "type": "minecraft:pig",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 10
+   },
+   {
+    "type": "minecraft:chicken",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 10
+   },
+   {
+    "type": "minecraft:cow",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 8
+   }
+  ],
+  "misc": [],
+  "monster": [
+   {
+    "type": "minecraft:spider",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 100
+   },
+   {
+    "type": "minecraft:zombie",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 95
+   },
+   {
+    "type": "minecraft:zombie_villager",
+    "maxCount": 1,
+    "minCount": 1,
+    "weight": 5
+   },
+   {
+    "type": "minecraft:skeleton",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 100
+   },
+   {
+    "type": "minecraft:creeper",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 100
+   },
+   {
+    "type": "minecraft:slime",
+    "maxCount": 4,
+    "minCount": 4,
+    "weight": 100
+   },
+   {
+    "type": "minecraft:enderman",
+    "maxCount": 4,
+    "minCount": 1,
+    "weight": 10
+   },
+   {
+    "type": "minecraft:witch",
+    "maxCount": 1,
+    "minCount": 1,
+    "weight": 5
+   }
+  ],
+  "underground_water_creature": [
+   {
+    "type": "minecraft:glow_squid",
+    "maxCount": 6,
+    "minCount": 4,
+    "weight": 10
+   }
+  ],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "temperature": 0.6
+}

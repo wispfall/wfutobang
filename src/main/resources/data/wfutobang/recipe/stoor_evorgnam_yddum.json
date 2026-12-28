@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "wfutobang:dum",
+  "wfutobang:stoor_evorgnam"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:stoor_evorgnam_yddum"
+ }
+}

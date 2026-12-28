@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "wfutobang:attocarret",
+  "X": "wfutobang:eyd_der"
+ },
+ "pattern": [
+  "###",
+  "#X#",
+  "###"
+ ],
+ "result": {
+  "count": 8,
+  "id": "wfutobang:attocarret_der"
+ }
+}

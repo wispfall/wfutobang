@@ -1,0 +1,7 @@
+{
+ "parent": "wfutobang:detareneg",
+ "textures": {
+  "layer0": "wfutobang:item/stoob_nori",
+  "layer1": "minecraft:trims/items/boots_trim_emerald"
+ }
+}

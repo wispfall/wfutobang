@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:rewolf_sutcac"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:eyd_knip"
+ }
+}

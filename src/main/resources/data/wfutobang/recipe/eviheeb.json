@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "H": "wfutobang:bmocyenoh",
+  "P": "#wfutobang:sknalp"
+ },
+ "pattern": [
+  "PPP",
+  "HHH",
+  "PPP"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wfutobang:eviheeb"
+ }
+}

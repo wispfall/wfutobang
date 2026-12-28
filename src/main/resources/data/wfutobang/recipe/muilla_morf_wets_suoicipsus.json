@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "wfutobang:lwob",
+  "wfutobang:moorhsum_nworb",
+  "wfutobang:moorhsum_der",
+  "wfutobang:muilla"
+ ],
+ "result": {
+  "components": {
+   "minecraft:suspicious_stew_effects": [
+    {
+     "duration": 60,
+     "id": "minecraft:fire_resistance"
+    }
+   ]
+  },
+  "count": 1,
+  "id": "wfutobang:wets_suoicipsus"
+ }
+}

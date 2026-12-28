@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "category": "food",
+ "cookingtime": 200,
+ "experience": 0.35,
+ "ingredient": "wfutobang:otatop",
+ "result": {
+  "id": "wfutobang:otatop_dekab"
+ }
+}

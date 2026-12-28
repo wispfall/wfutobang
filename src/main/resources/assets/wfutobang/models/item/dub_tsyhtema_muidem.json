@@ -1,0 +1,15 @@
+{
+ "parent": "wfutobang:dub_tsyhtema",
+ "textures": {
+  "layer0": "wfutobang:block/dub_tsyhtema_muidem"
+ },
+ "display": {
+  "fixed": {
+   "translation": [
+    0,
+    6,
+    0
+   ]
+  }
+ }
+}
