@@ -1132,14 +1132,14 @@ public final class ReversedContent {
                 ? BlockBehaviour.Properties.of().strength(speed, 3600000.0F)
                 : BlockBehaviour.Properties.of().strength(speed, Math.max(speed, 0.5F) * 4.0F);
         ToIntFunction<BlockState> light = s -> st.getLightEmission();
-        p.sound(twin.getSoundType(st)).lightLevel(light);
+        p.sound(st.getSoundType()).lightLevel(light);
         if (!st.canOcclude()) {
             p.noOcclusion();
         }
-        if (twin.getCollisionShape(st, EmptyBlockGetter.INSTANCE, BlockPos.ZERO, CollisionContext.empty()).isEmpty()) {
+        if (st.getCollisionShape(EmptyBlockGetter.INSTANCE, BlockPos.ZERO, CollisionContext.empty()).isEmpty()) {
             p.noCollision();
         }
-        if (twin.isRandomlyTicking(st)) {
+        if (st.isRandomlyTicking()) {
             p.randomTicks();
         }
         if (st.canBeReplaced()) {
@@ -1354,7 +1354,7 @@ public final class ReversedContent {
         @Override public InteractionResult useOn(UseOnContext ctx) { return vanilla.useOn(ctx); }
         @Override public InteractionResult use(Level level, Player player, InteractionHand hand) { return vanilla.use(level, player, hand); }
         @Override public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity entity) { return vanilla.finishUsingItem(stack, level, entity); }
-        @Override public void releaseUsing(ItemStack stack, Level level, LivingEntity entity, int time) { vanilla.releaseUsing(stack, level, entity, time); }
+        @Override public boolean releaseUsing(ItemStack stack, Level level, LivingEntity entity, int time) { return vanilla.releaseUsing(stack, level, entity, time); }
         @Override public int getUseDuration(ItemStack stack, LivingEntity entity) { return vanilla.getUseDuration(stack, entity); }
         @Override public ItemUseAnimation getUseAnimation(ItemStack stack) { return vanilla.getUseAnimation(stack); }
         @Override public boolean useOnRelease(ItemStack stack) { return vanilla.useOnRelease(stack); }
