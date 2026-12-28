@@ -1123,7 +1123,7 @@ public final class ReversedContent {
             args[pts.length - 1] = props;
             try {
                 Block block = (Block) c.newInstance(args);
-                admitToBlockEntity(block);
+                admitToBlockEntity(block, twin);
                 return block;
             } catch (ReflectiveOperationException | RuntimeException e) {
                 // 继续尝试下一个构造器
@@ -1134,10 +1134,11 @@ public final class ReversedContent {
 
     /**
      * 带方块实体的原版类（箱子/告示牌/旗帜/音符盒/熔炉/信标/炼药锅……）：原版的方块实体类型只认原版方块，
-     * 遇到倒转方块会抛 "Invalid block entity"。这里让方块自己生成一个实体，把倒转方块补进该类型的有效名单。
+     * 遇到倒转方块会抛 "Invalid block entity"。这里用原版同名方块的状态让它生成一个实体（否则实体会先校验失败），
+     * 读出实体类型，再把倒转方块补进该类型的有效名单。
      */
     @SuppressWarnings({"unchecked", "rawtypes"})
-    private static void admitToBlockEntity(Block block) {
+    private static void admitToBlockEntity(Block block, Block twin) {
         if (!(block instanceof BaseEntityBlock)) {
             return;
         }
@@ -1155,7 +1156,7 @@ public final class ReversedContent {
                 return;
             }
             m.setAccessible(true);
-            BlockEntity be = (BlockEntity) m.invoke(block, BlockPos.ZERO, block.defaultBlockState());
+            BlockEntity be = (BlockEntity) m.invoke(block, BlockPos.ZERO, twin.defaultBlockState());
             if (be == null) {
                 return;
             }
