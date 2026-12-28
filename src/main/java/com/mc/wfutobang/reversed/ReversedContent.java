@@ -1066,6 +1066,7 @@ public final class ReversedContent {
         BLOCKS.register(modEventBus);
         ITEMS.register(modEventBus);
         TABS.register(modEventBus);
+        modEventBus.addListener(this::onColorHandlers);
         NeoForge.EVENT_BUS.addListener(this::onRightClick);
     }
 
@@ -1413,6 +1414,41 @@ public final class ReversedContent {
         @Override public void inventoryTick(ItemStack stack, ServerLevel level, Entity entity, EquipmentSlot slot) { vanilla.inventoryTick(stack, level, entity, slot); }
         @Override public boolean isCorrectToolForDrops(ItemStack stack, BlockState state) { return vanilla.isCorrectToolForDrops(stack, state); }
         @Override public float getAttackDamageBonus(Entity target, float damage, DamageSource source) { return vanilla.getAttackDamageBonus(target, damage, source); }
+    }
+
+    // ======================= 渲染层 =======================
+
+    /**
+     * 方块用不透明/裁切/半透明渲染是按方块实例查表的（ItemBlockRenderTypes.TYPE_BY_BLOCK），只登记了原版方块；
+     * 不在表里的倒转花草、树苗、树叶、玻璃会被当成不透明块，十字贴图看着像没扣干净。
+     * 这里在客户端资源加载事件里把每个倒转方块按原版同名方块的渲染层登记进去（反射调用，服务端不受影响）。
+     */
+    @SuppressWarnings("unchecked")
+    private void onColorHandlers(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent.Block event) {
+        try {
+            Class<?> rtc = Class.forName("net.minecraft.client.renderer.ItemBlockRenderTypes");
+            Field f = rtc.getDeclaredField("TYPE_BY_BLOCK");
+            f.setAccessible(true);
+            Map<Object, Object> table = (Map<Object, Object>) f.get(null);
+            Method lookup = rtc.getMethod("getChunkRenderType", BlockState.class);
+            int n = 0;
+            for (String[] row : DATA) {
+                if (!"b".equals(row[3]) && !"B".equals(row[3])) {
+                    continue;
+                }
+                Block twin = BuiltInRegistries.BLOCK.getValue(vanillaId(row[0]));
+                if (twin == Blocks.AIR) {
+                    continue;
+                }
+                Object layer = lookup.invoke(null, twin.defaultBlockState());
+                if (layer != null) {
+                    table.put(BLOCK_MAP.get(row[0]).get(), layer);
+                    n++;
+                }
+            }
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            // 登记失败：保持默认渲染，仅影响观感
+        }
     }
 
     // ======================= 负界核心 =======================
