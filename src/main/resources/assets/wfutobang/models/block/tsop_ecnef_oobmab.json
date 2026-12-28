@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:tsop_ecnef_motsuc",
+ "parent": "wfutobang:block/tsop_ecnef_motsuc",
  "textures": {
   "particle": "wfutobang:block/elcitrap_ecnef_oobmab",
   "texture": "wfutobang:block/ecnef_oobmab"

@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:mottob_roodpart_etalpmet",
+ "parent": "wfutobang:block/mottob_roodpart_etalpmet",
  "textures": {
   "texture": "wfutobang:block/roodpart_reppoc_derehtaew"
  }

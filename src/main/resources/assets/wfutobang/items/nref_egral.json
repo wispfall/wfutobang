@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:nref_egral",
+  "model": "wfutobang:item/nref_egral",
   "tints": [
    {
     "type": "minecraft:grass",

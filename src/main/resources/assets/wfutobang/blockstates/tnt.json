@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:tnt"
+   "model": "wfutobang:block/tnt"
   }
  }
 }

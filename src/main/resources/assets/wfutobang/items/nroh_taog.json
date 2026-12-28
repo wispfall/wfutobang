@@ -3,11 +3,11 @@
   "type": "minecraft:condition",
   "on_false": {
    "type": "minecraft:model",
-   "model": "wfutobang:nroh_taog"
+   "model": "wfutobang:item/nroh_taog"
   },
   "on_true": {
    "type": "minecraft:model",
-   "model": "wfutobang:nroh_taog_gnitoot"
+   "model": "wfutobang:item/nroh_taog_gnitoot"
   },
   "property": "minecraft:using_item"
  }

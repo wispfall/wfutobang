@@ -5,84 +5,84 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_ztrauq_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_ztrauq_sgniggel_reppoc"
     },
     "when": "minecraft:quartz"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_nori_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_nori_sgniggel_reppoc"
     },
     "when": "minecraft:iron"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_etirehten_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_etirehten_sgniggel_reppoc"
     },
     "when": "minecraft:netherite"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_enotsder_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_enotsder_sgniggel_reppoc"
     },
     "when": "minecraft:redstone"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_reppoc_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_reppoc_sgniggel_reppoc"
     },
     "when": "minecraft:copper"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlog_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_dlog_sgniggel_reppoc"
     },
     "when": "minecraft:gold"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlareme_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_dlareme_sgniggel_reppoc"
     },
     "when": "minecraft:emerald"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dnomaid_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_dnomaid_sgniggel_reppoc"
     },
     "when": "minecraft:diamond"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_sipal_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_sipal_sgniggel_reppoc"
     },
     "when": "minecraft:lapis"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_tsyhtema_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_tsyhtema_sgniggel_reppoc"
     },
     "when": "minecraft:amethyst"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_niser_sgniggel_reppoc"
+     "model": "wfutobang:item/mirt_niser_sgniggel_reppoc"
     },
     "when": "minecraft:resin"
    }
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:sgniggel_reppoc"
+   "model": "wfutobang:item/sgniggel_reppoc"
   },
   "property": "minecraft:trim_material"
  }

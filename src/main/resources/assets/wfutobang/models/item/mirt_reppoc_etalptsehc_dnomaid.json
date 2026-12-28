@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:detareneg",
+ "parent": "wfutobang:item/detareneg",
  "textures": {
   "layer0": "wfutobang:item/etalptsehc_dnomaid",
   "layer1": "minecraft:trims/items/chestplate_trim_copper"

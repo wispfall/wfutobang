@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:no_revel"
+   "model": "wfutobang:block/no_revel"
   }
  }
 }

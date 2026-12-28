@@ -5,84 +5,84 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_ztrauq_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_ztrauq_etalptsehc_nori"
     },
     "when": "minecraft:quartz"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_nori_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_nori_etalptsehc_nori"
     },
     "when": "minecraft:iron"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_etirehten_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_etirehten_etalptsehc_nori"
     },
     "when": "minecraft:netherite"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_enotsder_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_enotsder_etalptsehc_nori"
     },
     "when": "minecraft:redstone"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_reppoc_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_reppoc_etalptsehc_nori"
     },
     "when": "minecraft:copper"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlog_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_dlog_etalptsehc_nori"
     },
     "when": "minecraft:gold"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlareme_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_dlareme_etalptsehc_nori"
     },
     "when": "minecraft:emerald"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dnomaid_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_dnomaid_etalptsehc_nori"
     },
     "when": "minecraft:diamond"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_sipal_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_sipal_etalptsehc_nori"
     },
     "when": "minecraft:lapis"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_tsyhtema_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_tsyhtema_etalptsehc_nori"
     },
     "when": "minecraft:amethyst"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_niser_etalptsehc_nori"
+     "model": "wfutobang:item/mirt_niser_etalptsehc_nori"
     },
     "when": "minecraft:resin"
    }
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:etalptsehc_nori"
+   "model": "wfutobang:item/etalptsehc_nori"
   },
   "property": "minecraft:trim_material"
  }

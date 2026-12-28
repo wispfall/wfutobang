@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:bals_kao"
+   "model": "wfutobang:block/bals_kao"
   }
  }
 }

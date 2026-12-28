@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:lluks_etalpmet",
+  "base": "wfutobang:item/lluks_etalpmet",
   "model": {
    "type": "minecraft:head",
    "kind": "skeleton"

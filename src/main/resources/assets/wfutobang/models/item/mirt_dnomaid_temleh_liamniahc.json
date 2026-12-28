@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:detareneg",
+ "parent": "wfutobang:item/detareneg",
  "textures": {
   "layer0": "wfutobang:item/temleh_liamniahc",
   "layer1": "minecraft:trims/items/helmet_trim_diamond"

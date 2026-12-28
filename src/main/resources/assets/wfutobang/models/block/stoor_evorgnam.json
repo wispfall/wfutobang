@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:kcolb",
+ "parent": "wfutobang:block/kcolb",
  "textures": {
   "side": "wfutobang:block/edis_stoor_evorgnam",
   "top": "wfutobang:block/pot_stoor_evorgnam",

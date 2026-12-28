@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:yrotnevni_ecnef",
+ "parent": "wfutobang:block/yrotnevni_ecnef",
  "textures": {
   "texture": "wfutobang:block/sknalp_kao"
  }

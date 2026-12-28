@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:romra_esroh_rehtael",
+  "model": "wfutobang:item/romra_esroh_rehtael",
   "tints": [
    {
     "type": "minecraft:dye",

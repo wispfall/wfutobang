@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:gge_reffins",
+ "parent": "wfutobang:block/gge_reffins",
  "textures": {
   "bottom": "wfutobang:block/mottob_dekcarc_ton_gge_reffins",
   "east": "wfutobang:block/tsae_dekcarc_ton_gge_reffins",

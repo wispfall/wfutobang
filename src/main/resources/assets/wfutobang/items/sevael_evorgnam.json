@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:sevael_evorgnam",
+  "model": "wfutobang:block/sevael_evorgnam",
   "tints": [
    {
     "type": "minecraft:constant",

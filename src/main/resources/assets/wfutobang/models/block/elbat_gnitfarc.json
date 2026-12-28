@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:ebuc",
+ "parent": "wfutobang:block/ebuc",
  "textures": {
   "down": "wfutobang:block/sknalp_kao",
   "east": "wfutobang:block/edis_elbat_gnitfarc",

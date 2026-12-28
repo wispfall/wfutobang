@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:deb_knip",
+  "base": "wfutobang:item/deb_knip",
   "model": {
    "type": "minecraft:bed",
    "texture": "minecraft:pink"

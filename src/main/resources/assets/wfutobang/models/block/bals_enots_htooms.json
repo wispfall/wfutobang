@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:bals",
+ "parent": "wfutobang:block/bals",
  "textures": {
   "bottom": "wfutobang:block/enots_htooms",
   "side": "wfutobang:block/edis_bals_enots_htooms",

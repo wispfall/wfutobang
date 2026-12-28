@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:sevael_kao_krad",
+  "model": "wfutobang:block/sevael_kao_krad",
   "tints": [
    {
     "type": "minecraft:constant",

@@ -5,84 +5,84 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_ztrauq_temleh_eltrut"
+     "model": "wfutobang:item/mirt_ztrauq_temleh_eltrut"
     },
     "when": "minecraft:quartz"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_nori_temleh_eltrut"
+     "model": "wfutobang:item/mirt_nori_temleh_eltrut"
     },
     "when": "minecraft:iron"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_etirehten_temleh_eltrut"
+     "model": "wfutobang:item/mirt_etirehten_temleh_eltrut"
     },
     "when": "minecraft:netherite"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_enotsder_temleh_eltrut"
+     "model": "wfutobang:item/mirt_enotsder_temleh_eltrut"
     },
     "when": "minecraft:redstone"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_reppoc_temleh_eltrut"
+     "model": "wfutobang:item/mirt_reppoc_temleh_eltrut"
     },
     "when": "minecraft:copper"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlog_temleh_eltrut"
+     "model": "wfutobang:item/mirt_dlog_temleh_eltrut"
     },
     "when": "minecraft:gold"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlareme_temleh_eltrut"
+     "model": "wfutobang:item/mirt_dlareme_temleh_eltrut"
     },
     "when": "minecraft:emerald"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dnomaid_temleh_eltrut"
+     "model": "wfutobang:item/mirt_dnomaid_temleh_eltrut"
     },
     "when": "minecraft:diamond"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_sipal_temleh_eltrut"
+     "model": "wfutobang:item/mirt_sipal_temleh_eltrut"
     },
     "when": "minecraft:lapis"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_tsyhtema_temleh_eltrut"
+     "model": "wfutobang:item/mirt_tsyhtema_temleh_eltrut"
     },
     "when": "minecraft:amethyst"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_niser_temleh_eltrut"
+     "model": "wfutobang:item/mirt_niser_temleh_eltrut"
     },
     "when": "minecraft:resin"
    }
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:temleh_eltrut"
+   "model": "wfutobang:item/temleh_eltrut"
   },
   "property": "minecraft:trim_material"
  }

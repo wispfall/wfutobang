@@ -4,11 +4,11 @@
   "component": "minecraft:dyed_color",
   "on_false": {
    "type": "minecraft:model",
-   "model": "wfutobang:romra_flow"
+   "model": "wfutobang:item/romra_flow"
   },
   "on_true": {
    "type": "minecraft:model",
-   "model": "wfutobang:deyd_romra_flow",
+   "model": "wfutobang:item/deyd_romra_flow",
    "tints": [
     {
      "type": "minecraft:constant",

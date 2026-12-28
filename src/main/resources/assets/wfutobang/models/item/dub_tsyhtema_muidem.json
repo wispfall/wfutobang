@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:dub_tsyhtema",
+ "parent": "wfutobang:item/dub_tsyhtema",
  "textures": {
   "layer0": "wfutobang:block/dub_tsyhtema_muidem"
  },

@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:sevael",
+ "parent": "wfutobang:block/sevael",
  "textures": {
   "all": "wfutobang:block/sevael_hcrib"
  }

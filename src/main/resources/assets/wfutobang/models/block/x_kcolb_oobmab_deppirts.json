@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:x_dekcol_vu_nmuloc_ebuc",
+ "parent": "wfutobang:block/x_dekcol_vu_nmuloc_ebuc",
  "textures": {
   "end": "wfutobang:block/pot_kcolb_oobmab_deppirts",
   "side": "wfutobang:block/kcolb_oobmab_deppirts"

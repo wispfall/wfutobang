@@ -5,7 +5,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_ztrauq_temleh_rehtael",
+     "model": "wfutobang:item/mirt_ztrauq_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -18,7 +18,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_nori_temleh_rehtael",
+     "model": "wfutobang:item/mirt_nori_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -31,7 +31,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_etirehten_temleh_rehtael",
+     "model": "wfutobang:item/mirt_etirehten_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -44,7 +44,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_enotsder_temleh_rehtael",
+     "model": "wfutobang:item/mirt_enotsder_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -57,7 +57,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_reppoc_temleh_rehtael",
+     "model": "wfutobang:item/mirt_reppoc_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -70,7 +70,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlog_temleh_rehtael",
+     "model": "wfutobang:item/mirt_dlog_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -83,7 +83,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlareme_temleh_rehtael",
+     "model": "wfutobang:item/mirt_dlareme_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -96,7 +96,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dnomaid_temleh_rehtael",
+     "model": "wfutobang:item/mirt_dnomaid_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -109,7 +109,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_sipal_temleh_rehtael",
+     "model": "wfutobang:item/mirt_sipal_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -122,7 +122,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_tsyhtema_temleh_rehtael",
+     "model": "wfutobang:item/mirt_tsyhtema_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -135,7 +135,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_niser_temleh_rehtael",
+     "model": "wfutobang:item/mirt_niser_temleh_rehtael",
      "tints": [
       {
        "type": "minecraft:dye",
@@ -148,7 +148,7 @@
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:temleh_rehtael",
+   "model": "wfutobang:item/temleh_rehtael",
    "tints": [
     {
      "type": "minecraft:dye",

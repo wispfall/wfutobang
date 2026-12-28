@@ -5,7 +5,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:tnedirt"
+     "model": "wfutobang:item/tnedirt"
     },
     "when": [
      "gui",
@@ -19,14 +19,14 @@
    "type": "minecraft:condition",
    "on_false": {
     "type": "minecraft:special",
-    "base": "wfutobang:dnah_ni_tnedirt",
+    "base": "wfutobang:item/dnah_ni_tnedirt",
     "model": {
      "type": "minecraft:trident"
     }
    },
    "on_true": {
     "type": "minecraft:special",
-    "base": "wfutobang:gniworht_tnedirt",
+    "base": "wfutobang:item/gniworht_tnedirt",
     "model": {
      "type": "minecraft:trident"
     }

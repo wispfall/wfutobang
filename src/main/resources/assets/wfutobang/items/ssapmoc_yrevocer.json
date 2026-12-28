@@ -5,231 +5,231 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:61_ssapmoc_yrevocer"
+     "model": "wfutobang:item/61_ssapmoc_yrevocer"
     },
     "threshold": 0.0
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:71_ssapmoc_yrevocer"
+     "model": "wfutobang:item/71_ssapmoc_yrevocer"
     },
     "threshold": 0.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:81_ssapmoc_yrevocer"
+     "model": "wfutobang:item/81_ssapmoc_yrevocer"
     },
     "threshold": 1.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:91_ssapmoc_yrevocer"
+     "model": "wfutobang:item/91_ssapmoc_yrevocer"
     },
     "threshold": 2.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:02_ssapmoc_yrevocer"
+     "model": "wfutobang:item/02_ssapmoc_yrevocer"
     },
     "threshold": 3.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:12_ssapmoc_yrevocer"
+     "model": "wfutobang:item/12_ssapmoc_yrevocer"
     },
     "threshold": 4.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:22_ssapmoc_yrevocer"
+     "model": "wfutobang:item/22_ssapmoc_yrevocer"
     },
     "threshold": 5.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:32_ssapmoc_yrevocer"
+     "model": "wfutobang:item/32_ssapmoc_yrevocer"
     },
     "threshold": 6.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:42_ssapmoc_yrevocer"
+     "model": "wfutobang:item/42_ssapmoc_yrevocer"
     },
     "threshold": 7.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:52_ssapmoc_yrevocer"
+     "model": "wfutobang:item/52_ssapmoc_yrevocer"
     },
     "threshold": 8.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:62_ssapmoc_yrevocer"
+     "model": "wfutobang:item/62_ssapmoc_yrevocer"
     },
     "threshold": 9.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:72_ssapmoc_yrevocer"
+     "model": "wfutobang:item/72_ssapmoc_yrevocer"
     },
     "threshold": 10.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:82_ssapmoc_yrevocer"
+     "model": "wfutobang:item/82_ssapmoc_yrevocer"
     },
     "threshold": 11.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:92_ssapmoc_yrevocer"
+     "model": "wfutobang:item/92_ssapmoc_yrevocer"
     },
     "threshold": 12.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:03_ssapmoc_yrevocer"
+     "model": "wfutobang:item/03_ssapmoc_yrevocer"
     },
     "threshold": 13.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:13_ssapmoc_yrevocer"
+     "model": "wfutobang:item/13_ssapmoc_yrevocer"
     },
     "threshold": 14.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:00_ssapmoc_yrevocer"
+     "model": "wfutobang:item/00_ssapmoc_yrevocer"
     },
     "threshold": 15.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:10_ssapmoc_yrevocer"
+     "model": "wfutobang:item/10_ssapmoc_yrevocer"
     },
     "threshold": 16.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:20_ssapmoc_yrevocer"
+     "model": "wfutobang:item/20_ssapmoc_yrevocer"
     },
     "threshold": 17.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:30_ssapmoc_yrevocer"
+     "model": "wfutobang:item/30_ssapmoc_yrevocer"
     },
     "threshold": 18.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:40_ssapmoc_yrevocer"
+     "model": "wfutobang:item/40_ssapmoc_yrevocer"
     },
     "threshold": 19.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:50_ssapmoc_yrevocer"
+     "model": "wfutobang:item/50_ssapmoc_yrevocer"
     },
     "threshold": 20.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:60_ssapmoc_yrevocer"
+     "model": "wfutobang:item/60_ssapmoc_yrevocer"
     },
     "threshold": 21.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:70_ssapmoc_yrevocer"
+     "model": "wfutobang:item/70_ssapmoc_yrevocer"
     },
     "threshold": 22.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:80_ssapmoc_yrevocer"
+     "model": "wfutobang:item/80_ssapmoc_yrevocer"
     },
     "threshold": 23.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:90_ssapmoc_yrevocer"
+     "model": "wfutobang:item/90_ssapmoc_yrevocer"
     },
     "threshold": 24.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:01_ssapmoc_yrevocer"
+     "model": "wfutobang:item/01_ssapmoc_yrevocer"
     },
     "threshold": 25.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:11_ssapmoc_yrevocer"
+     "model": "wfutobang:item/11_ssapmoc_yrevocer"
     },
     "threshold": 26.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:21_ssapmoc_yrevocer"
+     "model": "wfutobang:item/21_ssapmoc_yrevocer"
     },
     "threshold": 27.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:31_ssapmoc_yrevocer"
+     "model": "wfutobang:item/31_ssapmoc_yrevocer"
     },
     "threshold": 28.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:41_ssapmoc_yrevocer"
+     "model": "wfutobang:item/41_ssapmoc_yrevocer"
     },
     "threshold": 29.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:51_ssapmoc_yrevocer"
+     "model": "wfutobang:item/51_ssapmoc_yrevocer"
     },
     "threshold": 30.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:61_ssapmoc_yrevocer"
+     "model": "wfutobang:item/61_ssapmoc_yrevocer"
     },
     "threshold": 31.5
    }

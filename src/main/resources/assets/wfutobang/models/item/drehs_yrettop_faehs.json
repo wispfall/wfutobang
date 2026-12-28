@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:detareneg",
+ "parent": "wfutobang:item/detareneg",
  "textures": {
   "layer0": "wfutobang:item/drehs_yrettop_faehs"
  }

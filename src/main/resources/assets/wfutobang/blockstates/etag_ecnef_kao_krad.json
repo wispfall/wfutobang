@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:etag_ecnef_kao_krad"
+   "model": "wfutobang:block/etag_ecnef_kao_krad"
   }
  }
 }

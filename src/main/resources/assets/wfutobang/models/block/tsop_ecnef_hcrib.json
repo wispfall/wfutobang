@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:tsop_ecnef",
+ "parent": "wfutobang:block/tsop_ecnef",
  "textures": {
   "texture": "wfutobang:block/sknalp_hcrib"
  }

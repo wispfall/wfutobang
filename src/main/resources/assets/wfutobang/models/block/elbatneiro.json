@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:mottob_htiw_elbatneiro",
+ "parent": "wfutobang:block/mottob_htiw_elbatneiro",
  "textures": {
   "bottom": "#top"
  }

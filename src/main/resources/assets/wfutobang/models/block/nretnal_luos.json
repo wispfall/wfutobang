@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:nretnal_etalpmet",
+ "parent": "wfutobang:block/nretnal_etalpmet",
  "textures": {
   "lantern": "wfutobang:block/nretnal_luos"
  }

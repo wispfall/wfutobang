@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:bals_enots_htooms"
+   "model": "wfutobang:block/bals_enots_htooms"
   }
  }
 }

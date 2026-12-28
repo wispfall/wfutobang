@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:naf_laroc",
+ "parent": "wfutobang:block/naf_laroc",
  "textures": {
   "fan": "wfutobang:block/naf_laroc_erif"
  }

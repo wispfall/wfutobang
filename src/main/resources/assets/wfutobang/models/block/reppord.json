@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:elbatneiro",
+ "parent": "wfutobang:block/elbatneiro",
  "textures": {
   "front": "wfutobang:block/tnorf_reppord",
   "side": "wfutobang:block/edis_ecanruf",

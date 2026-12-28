@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:teprac_egnaro"
+   "model": "wfutobang:block/teprac_egnaro"
   }
  }
 }

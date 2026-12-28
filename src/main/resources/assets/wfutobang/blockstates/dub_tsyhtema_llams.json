@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:dub_tsyhtema_llams"
+   "model": "wfutobang:block/dub_tsyhtema_llams"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:noitop_gniregnil",
+  "model": "wfutobang:item/noitop_gniregnil",
   "tints": [
    {
     "type": "minecraft:potion",

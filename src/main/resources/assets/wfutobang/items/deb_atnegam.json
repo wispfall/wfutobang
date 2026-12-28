@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:deb_atnegam",
+  "base": "wfutobang:item/deb_atnegam",
   "model": {
    "type": "minecraft:bed",
    "texture": "minecraft:magenta"

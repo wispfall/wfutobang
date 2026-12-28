@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:nottub",
+ "parent": "wfutobang:block/nottub",
  "textures": {
   "texture": "wfutobang:block/sknalp_aicaca"
  }

@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:latnoziroh_nmuloc_ebuc",
+ "parent": "wfutobang:block/latnoziroh_nmuloc_ebuc",
  "textures": {
   "end": "wfutobang:block/pot_gol_kao",
   "side": "wfutobang:block/gol_kao"

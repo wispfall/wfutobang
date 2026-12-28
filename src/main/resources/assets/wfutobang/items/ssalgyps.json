@@ -5,7 +5,7 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:ssalgyps"
+     "model": "wfutobang:item/ssalgyps"
     },
     "when": [
      "gui",
@@ -17,7 +17,7 @@
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:dnah_ni_ssalgyps"
+   "model": "wfutobang:item/dnah_ni_ssalgyps"
   },
   "property": "minecraft:display_context"
  }

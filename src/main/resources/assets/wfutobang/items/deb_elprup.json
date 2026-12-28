@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:deb_elprup",
+  "base": "wfutobang:item/deb_elprup",
   "model": {
    "type": "minecraft:bed",
    "texture": "minecraft:purple"

@@ -5,7 +5,7 @@
    {
     "model": {
      "type": "minecraft:special",
-     "base": "wfutobang:tsehc",
+     "base": "wfutobang:item/tsehc",
      "model": {
       "type": "minecraft:chest",
       "texture": "minecraft:christmas"
@@ -20,7 +20,7 @@
   ],
   "fallback": {
    "type": "minecraft:special",
-   "base": "wfutobang:tsehc",
+   "base": "wfutobang:item/tsehc",
    "model": {
     "type": "minecraft:chest",
     "texture": "minecraft:normal"

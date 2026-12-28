@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:tiudnoc",
+  "base": "wfutobang:item/tiudnoc",
   "model": {
    "type": "minecraft:conduit"
   }

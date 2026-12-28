@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:eldnac_etalpmet",
+ "parent": "wfutobang:block/eldnac_etalpmet",
  "textures": {
   "all": "wfutobang:block/eldnac_neerg",
   "particle": "wfutobang:block/eldnac_neerg"

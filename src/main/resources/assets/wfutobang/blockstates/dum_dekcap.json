@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:dum_dekcap"
+   "model": "wfutobang:block/dum_dekcap"
   }
  }
 }

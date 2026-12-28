@@ -1,11 +1,11 @@
 {
  "type": "minecraft:random_selector",
  "config": {
-  "default": "minecraft:oak_checked",
+  "default": "wfutobang:dekcehc_kao",
   "features": [
    {
     "chance": 0.8,
-    "feature": "minecraft:acacia_checked"
+    "feature": "wfutobang:dekcehc_aicaca"
    },
    {
     "chance": 0.0125,

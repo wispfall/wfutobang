@@ -3,14 +3,14 @@
   "type": "minecraft:condition",
   "on_false": {
    "type": "minecraft:special",
-   "base": "wfutobang:dleihs",
+   "base": "wfutobang:item/dleihs",
    "model": {
     "type": "minecraft:shield"
    }
   },
   "on_true": {
    "type": "minecraft:special",
-   "base": "wfutobang:gnikcolb_dleihs",
+   "base": "wfutobang:item/gnikcolb_dleihs",
    "model": {
     "type": "minecraft:shield"
    }

@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:mottob_roodpart_ecurps"
+   "model": "wfutobang:block/mottob_roodpart_ecurps"
   }
  }
 }

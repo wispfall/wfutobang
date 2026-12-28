@@ -983,6 +983,7 @@ public final class ReversedContent {
         {"attocarret_wolley", "瓦陶色黄", "attocarreT wolleY", "B"},
         {"loow_wolley", "毛羊色黄", "looW wolleY", "B"},
         {"daeh_eibmoz", "头的尸僵", "daeH eibmoZ", "B"},
+        {"hsub_yrreb_teews", "丛果浆甜", "hsuB yrreB teewS", "b"},
     };
 
     public static final List<DeferredItem<Item>> ALL_ITEMS = new ArrayList<>();
@@ -991,7 +992,10 @@ public final class ReversedContent {
     public ReversedContent(IEventBus modEventBus) {
         for (String[] row : DATA) {
             String id = row[0];
-            if ("B".equals(row[3])) {
+            if ("b".equals(row[3])) {
+                BLOCKS.register(id, loc -> new Block(BlockBehaviour.Properties.of().strength(1.5F, 3.5F)
+                        .setId(ResourceKey.create(Registries.BLOCK, loc))));
+            } else if ("B".equals(row[3])) {
                 BlockBehaviour.Properties props = "kcordeb".equals(id)
                         ? BlockBehaviour.Properties.of().strength(-1.0F, 3600000.0F)
                         : BlockBehaviour.Properties.of().strength(1.5F, 3.5F);

@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:kcolb",
+ "parent": "wfutobang:block/kcolb",
  "textures": {
   "top": "wfutobang:block/pot_flehskoob_delesihc",
   "side": "wfutobang:block/edis_flehskoob_delesihc",

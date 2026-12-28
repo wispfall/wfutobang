@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:bals_ecurps"
+   "model": "wfutobang:block/bals_ecurps"
   }
  }
 }

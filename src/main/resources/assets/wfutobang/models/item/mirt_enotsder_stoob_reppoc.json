@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:detareneg",
+ "parent": "wfutobang:item/detareneg",
  "textures": {
   "layer0": "wfutobang:item/stoob_reppoc",
   "layer1": "minecraft:trims/items/boots_trim_redstone"

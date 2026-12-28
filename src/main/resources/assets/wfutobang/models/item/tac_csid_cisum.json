@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:csid_cisum_etalpmet",
+ "parent": "wfutobang:item/csid_cisum_etalpmet",
  "textures": {
   "layer0": "wfutobang:item/tac_csid_cisum"
  }

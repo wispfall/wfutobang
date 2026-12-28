@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:ebuc",
+ "parent": "wfutobang:block/ebuc",
  "textures": {
   "particle": "#all",
   "down": "#all",

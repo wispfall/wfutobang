@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:deb_nayc",
+  "base": "wfutobang:item/deb_nayc",
   "model": {
    "type": "minecraft:bed",
    "texture": "minecraft:cyan"

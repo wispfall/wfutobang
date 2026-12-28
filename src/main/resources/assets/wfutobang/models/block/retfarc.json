@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:kcolb",
+ "parent": "wfutobang:block/kcolb",
  "textures": {
   "bottom": "wfutobang:block/mottob_retfarc",
   "top": "wfutobang:block/pot_retfarc",

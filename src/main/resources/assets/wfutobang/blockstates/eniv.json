@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:eniv"
+   "model": "wfutobang:block/eniv"
   }
  }
 }

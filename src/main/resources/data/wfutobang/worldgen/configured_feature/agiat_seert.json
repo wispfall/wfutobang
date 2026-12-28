@@ -1,11 +1,11 @@
 {
  "type": "minecraft:random_selector",
  "config": {
-  "default": "minecraft:spruce_checked",
+  "default": "wfutobang:dekcehc_ecurps",
   "features": [
    {
     "chance": 0.33333334,
-    "feature": "minecraft:pine_checked"
+    "feature": "wfutobang:dekcehc_enip"
    },
    {
     "chance": 0.0125,

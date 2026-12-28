@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:nretnal_aes"
+   "model": "wfutobang:block/nretnal_aes"
   }
  }
 }

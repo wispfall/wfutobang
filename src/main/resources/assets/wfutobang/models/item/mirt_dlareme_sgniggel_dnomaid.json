@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:detareneg",
+ "parent": "wfutobang:item/detareneg",
  "textures": {
   "layer0": "wfutobang:item/sgniggel_dnomaid",
   "layer1": "minecraft:trims/items/leggings_trim_emerald"

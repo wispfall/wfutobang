@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:kcolb_dlog"
+   "model": "wfutobang:block/kcolb_dlog"
   }
  }
 }

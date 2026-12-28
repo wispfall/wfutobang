@@ -6,14 +6,14 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:yenoh_tsen_eeb"
+     "model": "wfutobang:block/yenoh_tsen_eeb"
     },
     "when": "5"
    }
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:ytpme_tsen_eeb"
+   "model": "wfutobang:block/ytpme_tsen_eeb"
   },
   "property": "minecraft:block_state"
  }

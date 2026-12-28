@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:enac_ragus"
+   "model": "wfutobang:block/enac_ragus"
   }
  }
 }

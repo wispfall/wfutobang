@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:flehs_ecurps"
+   "model": "wfutobang:block/flehs_ecurps"
   }
  }
 }

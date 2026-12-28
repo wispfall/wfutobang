@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:1_rettil_fael_etalpmet",
+ "parent": "wfutobang:block/1_rettil_fael_etalpmet",
  "textures": {
   "texture": "wfutobang:block/rettil_fael"
  }

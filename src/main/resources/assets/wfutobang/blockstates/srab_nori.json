@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:sdne_tsop_srab_nori"
+   "model": "wfutobang:block/sdne_tsop_srab_nori"
   }
  }
 }

@@ -5,28 +5,28 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:0_gnihsurb_hsurb"
+     "model": "wfutobang:item/0_gnihsurb_hsurb"
     },
     "threshold": 0.25
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:1_gnihsurb_hsurb"
+     "model": "wfutobang:item/1_gnihsurb_hsurb"
     },
     "threshold": 0.5
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:2_gnihsurb_hsurb"
+     "model": "wfutobang:item/2_gnihsurb_hsurb"
     },
     "threshold": 0.75
    }
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:hsurb"
+   "model": "wfutobang:item/hsurb"
   },
   "period": 10.0,
   "property": "minecraft:use_cycle",

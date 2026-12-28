@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:dnalmraf_etalpmet",
+ "parent": "wfutobang:block/dnalmraf_etalpmet",
  "textures": {
   "dirt": "wfutobang:block/trid",
   "top": "wfutobang:block/dnalmraf"

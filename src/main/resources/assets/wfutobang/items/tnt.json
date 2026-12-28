@@ -1,6 +1,6 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:tnt"
+  "model": "wfutobang:block/tnt"
  }
 }

@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:kcolb_ssarg",
+  "model": "wfutobang:block/kcolb_ssarg",
   "tints": [
    {
     "type": "minecraft:grass",

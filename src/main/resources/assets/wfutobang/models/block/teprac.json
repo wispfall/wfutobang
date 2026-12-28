@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:kcolb_niht",
+ "parent": "wfutobang:block/kcolb_niht",
  "textures": {
   "particle": "#wool"
  },

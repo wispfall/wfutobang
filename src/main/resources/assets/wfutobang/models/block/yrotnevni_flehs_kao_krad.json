@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:yrotnevni_flehs_etalpmet",
+ "parent": "wfutobang:block/yrotnevni_flehs_etalpmet",
  "textures": {
   "all": "wfutobang:block/flehs_kao_krad",
   "particle": "wfutobang:block/gol_kao_krad_deppirts"

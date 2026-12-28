@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:sevael_hcrib",
+  "model": "wfutobang:block/sevael_hcrib",
   "tints": [
    {
     "type": "minecraft:constant",

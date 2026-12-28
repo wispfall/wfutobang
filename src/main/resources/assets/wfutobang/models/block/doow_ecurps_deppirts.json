@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:nmuloc_ebuc",
+ "parent": "wfutobang:block/nmuloc_ebuc",
  "textures": {
   "end": "wfutobang:block/gol_ecurps_deppirts",
   "side": "wfutobang:block/gol_ecurps_deppirts"

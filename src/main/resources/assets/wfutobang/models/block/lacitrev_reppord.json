@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:lacitrev_elbatneiro",
+ "parent": "wfutobang:block/lacitrev_elbatneiro",
  "textures": {
   "front": "wfutobang:block/lacitrev_tnorf_reppord",
   "side": "wfutobang:block/pot_ecanruf"

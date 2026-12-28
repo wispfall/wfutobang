@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:teprac_ssom"
+   "model": "wfutobang:block/teprac_ssom"
   }
  }
 }

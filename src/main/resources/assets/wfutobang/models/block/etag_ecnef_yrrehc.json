@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:etag_ecnef_etalpmet",
+ "parent": "wfutobang:block/etag_ecnef_etalpmet",
  "textures": {
   "texture": "wfutobang:block/sknalp_yrrehc"
  }

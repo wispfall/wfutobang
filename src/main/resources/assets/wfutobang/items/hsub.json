@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:hsub",
+  "model": "wfutobang:item/hsub",
   "tints": [
    {
     "type": "minecraft:grass",

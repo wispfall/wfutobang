@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:dor_gninthgil_etalpmet",
+ "parent": "wfutobang:block/dor_gninthgil_etalpmet",
  "textures": {
   "texture": "wfutobang:block/dor_gninthgil"
  }

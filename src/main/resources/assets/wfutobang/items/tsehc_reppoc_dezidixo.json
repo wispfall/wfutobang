@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:tsehc_reppoc_dezidixo",
+  "base": "wfutobang:item/tsehc_reppoc_dezidixo",
   "model": {
    "type": "minecraft:chest",
    "texture": "minecraft:copper_oxidized"

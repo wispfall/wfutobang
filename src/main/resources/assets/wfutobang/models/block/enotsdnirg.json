@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:kcolb",
+ "parent": "wfutobang:block/kcolb",
  "textures": {
   "pivot": "wfutobang:block/tovip_enotsdnirg",
   "round": "wfutobang:block/dnuor_enotsdnirg",

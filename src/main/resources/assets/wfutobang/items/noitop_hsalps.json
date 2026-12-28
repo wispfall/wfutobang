@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:noitop_hsalps",
+  "model": "wfutobang:item/noitop_hsalps",
   "tints": [
    {
     "type": "minecraft:potion",

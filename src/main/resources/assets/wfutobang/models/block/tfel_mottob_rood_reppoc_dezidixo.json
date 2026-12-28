@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:tfel_mottob_rood",
+ "parent": "wfutobang:block/tfel_mottob_rood",
  "textures": {
   "bottom": "wfutobang:block/mottob_rood_reppoc_dezidixo",
   "top": "wfutobang:block/pot_rood_reppoc_dezidixo"

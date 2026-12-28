@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:mossolb_erops"
+   "model": "wfutobang:block/mossolb_erops"
   }
  }
 }

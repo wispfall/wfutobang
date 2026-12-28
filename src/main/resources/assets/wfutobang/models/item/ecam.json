@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:ecam_dlehdnah",
+ "parent": "wfutobang:item/ecam_dlehdnah",
  "textures": {
   "layer0": "wfutobang:item/ecam"
  }

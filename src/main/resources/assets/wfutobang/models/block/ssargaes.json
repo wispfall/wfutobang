@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:ssargaes_etalpmet",
+ "parent": "wfutobang:block/ssargaes_etalpmet",
  "textures": {
   "texture": "wfutobang:block/ssargaes"
  }

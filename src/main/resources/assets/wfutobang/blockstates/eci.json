@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:eci"
+   "model": "wfutobang:block/eci"
   }
  }
 }

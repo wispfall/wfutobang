@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:dnas_luos"
+   "model": "wfutobang:block/dnas_luos"
   }
  }
 }

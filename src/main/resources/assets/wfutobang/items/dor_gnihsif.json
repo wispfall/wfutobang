@@ -3,11 +3,11 @@
   "type": "minecraft:condition",
   "on_false": {
    "type": "minecraft:model",
-   "model": "wfutobang:dor_gnihsif"
+   "model": "wfutobang:item/dor_gnihsif"
   },
   "on_true": {
    "type": "minecraft:model",
-   "model": "wfutobang:tsac_dor_gnihsif"
+   "model": "wfutobang:item/tsac_dor_gnihsif"
   },
   "property": "minecraft:fishing_rod/cast"
  }

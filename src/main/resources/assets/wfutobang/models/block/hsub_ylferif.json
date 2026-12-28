@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:evissime_ssorc",
+ "parent": "wfutobang:block/evissime_ssorc",
  "textures": {
   "cross": "wfutobang:block/hsub_ylferif",
   "cross_emissive": "wfutobang:block/evissime_hsub_ylferif"

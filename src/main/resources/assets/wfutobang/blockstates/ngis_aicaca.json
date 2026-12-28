@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:ngis_aicaca"
+   "model": "wfutobang:block/ngis_aicaca"
   }
  }
 }

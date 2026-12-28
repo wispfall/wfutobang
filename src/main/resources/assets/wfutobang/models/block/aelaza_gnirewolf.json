@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:aelaza_etalpmet",
+ "parent": "wfutobang:block/aelaza_etalpmet",
  "textures": {
   "side": "wfutobang:block/edis_aelaza_gnirewolf",
   "top": "wfutobang:block/pot_aelaza_gnirewolf"

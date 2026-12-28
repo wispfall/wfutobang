@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:rosnes_klucs",
+ "parent": "wfutobang:block/rosnes_klucs",
  "textures": {
   "tendrils": "wfutobang:block/evitcani_lirdnet_rosnes_klucs"
  }

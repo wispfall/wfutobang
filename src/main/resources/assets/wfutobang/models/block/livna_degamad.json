@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:livna_etalpmet",
+ "parent": "wfutobang:block/livna_etalpmet",
  "textures": {
   "top": "wfutobang:block/pot_livna_degamad"
  }

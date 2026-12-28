@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:ffo_erifpmac"
+   "model": "wfutobang:block/ffo_erifpmac"
   }
  }
 }

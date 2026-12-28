@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:porc",
+ "parent": "wfutobang:block/porc",
  "textures": {
   "crop": "wfutobang:block/0egats_taehw"
  }

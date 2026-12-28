@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:evitca_rosnes_klucs"
+   "model": "wfutobang:block/evitca_rosnes_klucs"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:lla_ebuc",
+ "parent": "wfutobang:block/lla_ebuc",
  "textures": {
   "all": "wfutobang:block/loow_egnaro"
  }

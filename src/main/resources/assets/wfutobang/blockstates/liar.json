@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:en_desiar_liar"
+   "model": "wfutobang:block/en_desiar_liar"
   }
  }
 }

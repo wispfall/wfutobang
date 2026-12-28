@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:ssarg_llat",
+  "model": "wfutobang:item/ssarg_llat",
   "tints": [
    {
     "type": "minecraft:grass",

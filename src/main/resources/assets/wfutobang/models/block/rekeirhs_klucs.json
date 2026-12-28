@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:rekeirhs_klucs_etalpmet",
+ "parent": "wfutobang:block/rekeirhs_klucs_etalpmet",
  "textures": {
   "bottom": "wfutobang:block/mottob_rekeirhs_klucs",
   "inner_top": "wfutobang:block/pot_renni_rekeirhs_klucs",

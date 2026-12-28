@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:derorrim_tsew_htron_ebuc",
+ "parent": "wfutobang:block/derorrim_tsew_htron_ebuc",
  "textures": {
   "particle": "#all",
   "down": "#all",

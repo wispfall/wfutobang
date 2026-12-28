@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:ydob_flehs_etalpmet",
+ "parent": "wfutobang:block/ydob_flehs_etalpmet",
  "textures": {
   "all": "wfutobang:block/flehs_kao_elap",
   "particle": "wfutobang:block/gol_kao_elap_deppirts"

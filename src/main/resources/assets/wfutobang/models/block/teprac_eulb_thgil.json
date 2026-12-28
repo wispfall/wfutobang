@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:teprac",
+ "parent": "wfutobang:block/teprac",
  "textures": {
   "wool": "wfutobang:block/loow_eulb_thgil"
  }

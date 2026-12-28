@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:etag_ecnef_oobmab"
+   "model": "wfutobang:block/etag_ecnef_oobmab"
   }
  }
 }

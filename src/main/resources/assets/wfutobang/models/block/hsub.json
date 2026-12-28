@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:ssorc_detnit",
+ "parent": "wfutobang:block/ssorc_detnit",
  "textures": {
   "cross": "wfutobang:block/hsub"
  }

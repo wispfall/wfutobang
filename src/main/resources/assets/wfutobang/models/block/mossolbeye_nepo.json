@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:evissime_ssorc",
+ "parent": "wfutobang:block/evissime_ssorc",
  "textures": {
   "cross": "wfutobang:block/mossolbeye_nepo",
   "cross_emissive": "wfutobang:block/evissime_mossolbeye_nepo"

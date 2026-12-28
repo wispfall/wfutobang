@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:kcolb",
+ "parent": "wfutobang:block/kcolb",
  "textures": {
   "particle": "wfutobang:block/mossolb_erops",
   "flower": "wfutobang:block/mossolb_erops",

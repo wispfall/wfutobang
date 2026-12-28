@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:elkcip_aes_daed"
+   "model": "wfutobang:block/elkcip_aes_daed"
   }
  }
 }

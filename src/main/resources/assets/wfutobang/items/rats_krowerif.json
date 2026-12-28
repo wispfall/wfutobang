@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:model",
-  "model": "wfutobang:rats_krowerif",
+  "model": "wfutobang:item/rats_krowerif",
   "tints": [
    {
     "type": "minecraft:constant",

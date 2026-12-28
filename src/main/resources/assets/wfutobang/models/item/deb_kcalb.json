@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:deb_etalpmet",
+ "parent": "wfutobang:item/deb_etalpmet",
  "textures": {
   "particle": "wfutobang:block/loow_kcalb"
  }

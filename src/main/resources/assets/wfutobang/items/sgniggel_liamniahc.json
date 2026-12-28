@@ -5,84 +5,84 @@
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_ztrauq_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_ztrauq_sgniggel_liamniahc"
     },
     "when": "minecraft:quartz"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_nori_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_nori_sgniggel_liamniahc"
     },
     "when": "minecraft:iron"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_etirehten_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_etirehten_sgniggel_liamniahc"
     },
     "when": "minecraft:netherite"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_enotsder_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_enotsder_sgniggel_liamniahc"
     },
     "when": "minecraft:redstone"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_reppoc_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_reppoc_sgniggel_liamniahc"
     },
     "when": "minecraft:copper"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlog_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_dlog_sgniggel_liamniahc"
     },
     "when": "minecraft:gold"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dlareme_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_dlareme_sgniggel_liamniahc"
     },
     "when": "minecraft:emerald"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_dnomaid_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_dnomaid_sgniggel_liamniahc"
     },
     "when": "minecraft:diamond"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_sipal_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_sipal_sgniggel_liamniahc"
     },
     "when": "minecraft:lapis"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_tsyhtema_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_tsyhtema_sgniggel_liamniahc"
     },
     "when": "minecraft:amethyst"
    },
    {
     "model": {
      "type": "minecraft:model",
-     "model": "wfutobang:mirt_niser_sgniggel_liamniahc"
+     "model": "wfutobang:item/mirt_niser_sgniggel_liamniahc"
     },
     "when": "minecraft:resin"
    }
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:sgniggel_liamniahc"
+   "model": "wfutobang:item/sgniggel_liamniahc"
   },
   "property": "minecraft:trim_material"
  }

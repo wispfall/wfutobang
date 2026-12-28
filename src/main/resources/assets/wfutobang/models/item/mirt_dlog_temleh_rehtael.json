@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:detareneg",
+ "parent": "wfutobang:item/detareneg",
  "textures": {
   "layer0": "wfutobang:item/temleh_rehtael",
   "layer1": "wfutobang:item/yalrevo_temleh_rehtael",

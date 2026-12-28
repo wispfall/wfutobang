@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:kcolb",
+ "parent": "wfutobang:block/kcolb",
  "textures": {
   "stem": "wfutobang:block/mottob_mets_faelpird_llams",
   "particle": "wfutobang:block/mets_faelpird_gib"

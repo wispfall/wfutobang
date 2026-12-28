@@ -7,21 +7,21 @@
      "type": "minecraft:condition",
      "on_false": {
       "type": "minecraft:model",
-      "model": "wfutobang:eldnub_etihw"
+      "model": "wfutobang:item/eldnub_etihw"
      },
      "on_true": {
       "type": "minecraft:composite",
       "models": [
        {
         "type": "minecraft:model",
-        "model": "wfutobang:kcab_nepo_eldnub_etihw"
+        "model": "wfutobang:item/kcab_nepo_eldnub_etihw"
        },
        {
         "type": "minecraft:bundle/selected_item"
        },
        {
         "type": "minecraft:model",
-        "model": "wfutobang:tnorf_nepo_eldnub_etihw"
+        "model": "wfutobang:item/tnorf_nepo_eldnub_etihw"
        }
       ]
      },
@@ -32,7 +32,7 @@
   ],
   "fallback": {
    "type": "minecraft:model",
-   "model": "wfutobang:eldnub_etihw"
+   "model": "wfutobang:item/eldnub_etihw"
   },
   "property": "minecraft:display_context"
  }

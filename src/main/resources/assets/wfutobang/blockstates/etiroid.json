@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:etiroid"
+   "model": "wfutobang:block/etiroid"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:pu_etalp_erusserp",
+ "parent": "wfutobang:block/pu_etalp_erusserp",
  "textures": {
   "texture": "wfutobang:block/sknalp_ecurps"
  }

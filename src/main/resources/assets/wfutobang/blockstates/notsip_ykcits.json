@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:notsip_ykcits"
+   "model": "wfutobang:block/notsip_ykcits"
   }
  }
 }

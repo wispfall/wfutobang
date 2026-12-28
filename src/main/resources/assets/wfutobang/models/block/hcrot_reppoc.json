@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:hcrot_etalpmet",
+ "parent": "wfutobang:block/hcrot_etalpmet",
  "textures": {
   "torch": "wfutobang:block/hcrot_reppoc"
  }

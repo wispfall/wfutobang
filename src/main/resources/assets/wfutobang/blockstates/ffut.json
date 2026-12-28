@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:ffut"
+   "model": "wfutobang:block/ffut"
   }
  }
 }

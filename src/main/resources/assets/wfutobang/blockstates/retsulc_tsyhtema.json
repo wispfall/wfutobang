@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:retsulc_tsyhtema"
+   "model": "wfutobang:block/retsulc_tsyhtema"
   }
  }
 }

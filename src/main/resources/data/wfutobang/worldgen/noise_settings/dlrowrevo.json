@@ -1161,7 +1161,7 @@
                  "then_run": {
                   "type": "minecraft:block",
                   "result_state": {
-                   "Name": "wfutobang:wons_redwop"
+                   "Name": "minecraft:powder_snow"
                   }
                  }
                 }
@@ -1255,7 +1255,7 @@
                  "then_run": {
                   "type": "minecraft:block",
                   "result_state": {
-                   "Name": "wfutobang:wons_redwop"
+                   "Name": "minecraft:powder_snow"
                   }
                  }
                 }
@@ -1972,7 +1972,7 @@
                  "then_run": {
                   "type": "minecraft:block",
                   "result_state": {
-                   "Name": "wfutobang:wons_redwop"
+                   "Name": "minecraft:powder_snow"
                   }
                  }
                 }
@@ -2040,7 +2040,7 @@
                  "then_run": {
                   "type": "minecraft:block",
                   "result_state": {
-                   "Name": "wfutobang:wons_redwop"
+                   "Name": "minecraft:powder_snow"
                   }
                  }
                 }

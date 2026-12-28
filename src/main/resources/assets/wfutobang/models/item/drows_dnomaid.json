@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:dlehdnah",
+ "parent": "wfutobang:item/dlehdnah",
  "textures": {
   "layer0": "wfutobang:item/drows_dnomaid"
  }

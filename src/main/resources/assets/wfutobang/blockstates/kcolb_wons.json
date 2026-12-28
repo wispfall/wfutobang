@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:kcolb_wons"
+   "model": "wfutobang:block/kcolb_wons"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:kcolb",
+ "parent": "wfutobang:block/kcolb",
  "textures": {
   "particle": "wfutobang:block/mottob_rettucenots",
   "bottom": "wfutobang:block/mottob_rettucenots",

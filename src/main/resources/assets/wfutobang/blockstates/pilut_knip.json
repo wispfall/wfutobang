@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:pilut_knip"
+   "model": "wfutobang:block/pilut_knip"
   }
  }
 }

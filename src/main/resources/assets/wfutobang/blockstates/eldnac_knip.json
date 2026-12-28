@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:eldnac_eno_eldnac_knip"
+   "model": "wfutobang:block/eldnac_eno_eldnac_knip"
   }
  }
 }

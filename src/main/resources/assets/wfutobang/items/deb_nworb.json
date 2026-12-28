@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:deb_nworb",
+  "base": "wfutobang:item/deb_nworb",
   "model": {
    "type": "minecraft:bed",
    "texture": "minecraft:brown"

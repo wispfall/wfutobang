@@ -1,7 +1,7 @@
 {
  "variants": {
   "": {
-   "model": "wfutobang:deb"
+   "model": "wfutobang:block/deb"
   }
  }
 }

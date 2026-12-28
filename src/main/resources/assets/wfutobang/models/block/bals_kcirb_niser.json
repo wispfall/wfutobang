@@ -1,5 +1,5 @@
 {
- "parent": "wfutobang:bals",
+ "parent": "wfutobang:block/bals",
  "textures": {
   "bottom": "wfutobang:block/skcirb_niser",
   "side": "wfutobang:block/skcirb_niser",

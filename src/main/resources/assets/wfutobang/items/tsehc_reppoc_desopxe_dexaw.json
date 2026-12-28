@@ -1,7 +1,7 @@
 {
  "model": {
   "type": "minecraft:special",
-  "base": "wfutobang:tsehc_reppoc_desopxe",
+  "base": "wfutobang:item/tsehc_reppoc_desopxe",
   "model": {
    "type": "minecraft:chest",
    "texture": "minecraft:copper_exposed"
