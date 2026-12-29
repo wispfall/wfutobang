@@ -1,0 +1,25 @@
+{
+ "display": {
+  "icon": {
+   "id": "wfutobang:naidisbo"
+  },
+  "title": {
+   "text": "esrever"
+  },
+  "description": {
+   "text": "进入负世界"
+  },
+  "background": "minecraft:textures/gui/sprites/advancements/backgrounds/stone.png",
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "entered": {
+   "trigger": "minecraft:changed_dimension",
+   "conditions": {
+    "to": "wfutobang:evitagen"
+   }
+  }
+ }
+}

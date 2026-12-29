@@ -1,0 +1,29 @@
+{
+ "parent": "wfutobang:esrever",
+ "display": {
+  "icon": {
+   "id": "wfutobang:sknalp_kao"
+  },
+  "title": {
+   "text": "怎么反了？"
+  },
+  "description": {
+   "text": "获得任意一个倒转之物创造物品栏分类里的方块"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "got": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "#wfutobang:skcolb"
+     }
+    ]
+   }
+  }
+ }
+}
