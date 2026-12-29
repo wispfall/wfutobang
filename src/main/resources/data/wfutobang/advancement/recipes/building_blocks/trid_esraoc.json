@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_gravel": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:gravel",
+       "wfutobang:levarg"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:trid_esraoc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_gravel"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:trid_esraoc"
+  ]
+ }
+}

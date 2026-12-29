@@ -1,0 +1,49 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_gray_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:gray_dye",
+       "wfutobang:eyd_yarg"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:eyd_etihw_yarg_morf_eyd_yarg_thgil"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  },
+  "has_white_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:white_dye",
+       "wfutobang:eyd_etihw"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_gray_dye",
+   "has_white_dye"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:eyd_etihw_yarg_morf_eyd_yarg_thgil"
+  ]
+ }
+}

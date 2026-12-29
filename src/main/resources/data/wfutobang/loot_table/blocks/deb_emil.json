@@ -1,16 +1,30 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/deb_emil",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
+     "conditions": [
+      {
+       "block": "minecraft:lime_bed",
+       "condition": "minecraft:block_state_property",
+       "properties": {
+        "part": "head"
+       }
+      }
+     ],
      "name": "wfutobang:deb_emil"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/deb_emil"
 }

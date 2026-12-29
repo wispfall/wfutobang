@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:tsehc",
-  "wfutobang:taob_kao_elap"
+  [
+   "wfutobang:tsehc",
+   "minecraft:chest"
+  ],
+  [
+   "wfutobang:taob_kao_elap",
+   "minecraft:pale_oak_boat"
+  ]
  ],
  "result": {
   "count": 1,

@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 0.1,
- "ingredient": "wfutobang:kcarrehten",
+ "ingredient": [
+  "wfutobang:kcarrehten",
+  "minecraft:netherrack"
+ ],
  "result": {
   "id": "wfutobang:kcirb_rehten"
  }

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_light_blue_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:light_blue_dye",
+       "wfutobang:eyd_eulb_thgil"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:eldnub_eulb_thgil"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_light_blue_dye"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:eldnub_eulb_thgil"
+  ]
+ }
+}

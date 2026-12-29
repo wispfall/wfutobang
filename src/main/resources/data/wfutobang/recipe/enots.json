@@ -3,7 +3,10 @@
  "category": "blocks",
  "cookingtime": 200,
  "experience": 0.1,
- "ingredient": "wfutobang:enotselbboc",
+ "ingredient": [
+  "wfutobang:enotselbboc",
+  "minecraft:cobblestone"
+ ],
  "result": {
   "id": "wfutobang:enots"
  }

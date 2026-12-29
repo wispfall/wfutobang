@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 0.7,
- "ingredient": "wfutobang:reppoc_war",
+ "ingredient": [
+  "wfutobang:reppoc_war",
+  "minecraft:raw_copper"
+ ],
  "result": {
   "id": "wfutobang:togni_reppoc"
  }

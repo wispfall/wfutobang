@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_stripped_logs": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:stripped_birch_log",
+       "wfutobang:gol_hcrib_deppirts"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:ngis_gnignah_hcrib"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_stripped_logs"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:ngis_gnignah_hcrib"
+  ]
+ }
+}

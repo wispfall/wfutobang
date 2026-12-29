@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_open_eyeblossom": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:open_eyeblossom",
+       "wfutobang:mossolbeye_nepo"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:mossolbeye_nepo_morf_eyd_egnaro"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_open_eyeblossom"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:mossolbeye_nepo_morf_eyd_egnaro"
+  ]
+ }
+}

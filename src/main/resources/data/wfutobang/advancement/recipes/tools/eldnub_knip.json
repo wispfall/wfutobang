@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_pink_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:pink_dye",
+       "wfutobang:eyd_knip"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:eldnub_knip"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_pink_dye"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:eldnub_knip"
+  ]
+ }
+}

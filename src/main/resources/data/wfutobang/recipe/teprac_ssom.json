@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:kcolb_ssom"
+  "#": [
+   "wfutobang:kcolb_ssom",
+   "minecraft:moss_block"
+  ]
  },
  "pattern": [
   "##"

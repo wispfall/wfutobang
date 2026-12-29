@@ -3,7 +3,10 @@
  "category": "food",
  "cookingtime": 200,
  "experience": 0.1,
- "ingredient": "wfutobang:plek",
+ "ingredient": [
+  "wfutobang:plek",
+  "minecraft:kelp"
+ ],
  "result": {
   "id": "wfutobang:plek_deird"
  }

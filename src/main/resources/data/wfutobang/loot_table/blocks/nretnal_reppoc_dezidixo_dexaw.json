@@ -1,16 +1,21 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/nretnal_reppoc_dezidixo_dexaw",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
      "name": "wfutobang:nretnal_reppoc_dezidixo_dexaw"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/nretnal_reppoc_dezidixo_dexaw"
 }

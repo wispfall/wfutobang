@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_raw_iron_block": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:raw_iron_block",
+       "wfutobang:kcolb_nori_war"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:nori_war"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_raw_iron_block"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:nori_war"
+  ]
+ }
+}

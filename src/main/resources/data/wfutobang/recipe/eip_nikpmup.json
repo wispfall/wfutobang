@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:nikpmup",
-  "wfutobang:ragus",
-  "#wfutobang:sgge"
+  [
+   "wfutobang:nikpmup",
+   "minecraft:pumpkin"
+  ],
+  [
+   "wfutobang:ragus",
+   "minecraft:sugar"
+  ],
+  [
+   "#wfutobang:sgge",
+   "#minecraft:eggs"
+  ]
  ],
  "result": {
   "count": 1,

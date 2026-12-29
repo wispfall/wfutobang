@@ -2,23 +2,41 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  "wfutobang:eyd_nworb",
+  [
+   "wfutobang:eyd_nworb",
+   "minecraft:brown_dye"
+  ],
   [
    "wfutobang:loow_kcalb",
+   "minecraft:black_wool",
    "wfutobang:loow_eulb",
+   "minecraft:blue_wool",
    "wfutobang:loow_nayc",
+   "minecraft:cyan_wool",
    "wfutobang:loow_yarg",
+   "minecraft:gray_wool",
    "wfutobang:loow_neerg",
+   "minecraft:green_wool",
    "wfutobang:loow_eulb_thgil",
+   "minecraft:light_blue_wool",
    "wfutobang:loow_yarg_thgil",
+   "minecraft:light_gray_wool",
    "wfutobang:loow_emil",
+   "minecraft:lime_wool",
    "wfutobang:loow_atnegam",
+   "minecraft:magenta_wool",
    "wfutobang:loow_egnaro",
+   "minecraft:orange_wool",
    "wfutobang:loow_knip",
+   "minecraft:pink_wool",
    "wfutobang:loow_elprup",
+   "minecraft:purple_wool",
    "wfutobang:loow_der",
+   "minecraft:red_wool",
    "wfutobang:loow_wolley",
-   "wfutobang:loow_etihw"
+   "minecraft:yellow_wool",
+   "wfutobang:loow_etihw",
+   "minecraft:white_wool"
   ]
  ],
  "result": {

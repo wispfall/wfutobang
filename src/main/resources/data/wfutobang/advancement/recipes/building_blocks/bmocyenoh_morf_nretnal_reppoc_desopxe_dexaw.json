@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_exposed_copper_lantern": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:exposed_copper_lantern",
+       "wfutobang:nretnal_reppoc_desopxe"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:bmocyenoh_morf_nretnal_reppoc_desopxe_dexaw"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_exposed_copper_lantern"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:bmocyenoh_morf_nretnal_reppoc_desopxe_dexaw"
+  ]
+ }
+}

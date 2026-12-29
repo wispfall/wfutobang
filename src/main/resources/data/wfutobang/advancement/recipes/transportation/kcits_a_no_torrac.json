@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_carrot": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:carrot",
+       "wfutobang:torrac"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:kcits_a_no_torrac"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_carrot"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:kcits_a_no_torrac"
+  ]
+ }
+}

@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:kcolb_yah"
+  [
+   "wfutobang:kcolb_yah",
+   "minecraft:hay_block"
+  ]
  ],
  "result": {
   "count": 9,

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_cocoa": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:cocoa_beans",
+       "wfutobang:snaeb_aococ"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:eikooc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_cocoa"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:eikooc"
+  ]
+ }
+}

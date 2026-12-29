@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:togni_nori"
+  "#": [
+   "wfutobang:togni_nori",
+   "minecraft:iron_ingot"
+  ]
  },
  "pattern": [
   "# #",

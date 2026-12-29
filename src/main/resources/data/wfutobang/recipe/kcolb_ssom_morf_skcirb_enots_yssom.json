@@ -3,7 +3,10 @@
  "category": "building",
  "ingredients": [
   "minecraft:stone_bricks",
-  "wfutobang:kcolb_ssom"
+  [
+   "wfutobang:kcolb_ssom",
+   "minecraft:moss_block"
+  ]
  ],
  "result": {
   "count": 1,

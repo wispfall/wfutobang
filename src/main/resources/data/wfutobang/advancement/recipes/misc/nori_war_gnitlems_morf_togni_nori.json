@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_raw_iron": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:raw_iron",
+       "wfutobang:nori_war"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:nori_war_gnitlems_morf_togni_nori"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_raw_iron"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:nori_war_gnitlems_morf_togni_nori"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_obsidian": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:crying_obsidian",
+       "wfutobang:naidisbo_gniyrc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:rohcna_nwapser"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_obsidian"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:rohcna_nwapser"
+  ]
+ }
+}

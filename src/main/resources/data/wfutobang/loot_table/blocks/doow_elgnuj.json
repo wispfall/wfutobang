@@ -1,16 +1,21 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/doow_elgnuj",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
      "name": "wfutobang:doow_elgnuj"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/doow_elgnuj"
 }

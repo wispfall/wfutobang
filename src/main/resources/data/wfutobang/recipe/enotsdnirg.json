@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "#wfutobang:sknalp",
-  "-": "wfutobang:bals_enots",
-  "I": "wfutobang:kcits"
+  "#": [
+   "#wfutobang:sknalp",
+   "#minecraft:planks"
+  ],
+  "-": [
+   "wfutobang:bals_enots",
+   "minecraft:stone_slab"
+  ],
+  "I": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ]
  },
  "pattern": [
   "I-I",

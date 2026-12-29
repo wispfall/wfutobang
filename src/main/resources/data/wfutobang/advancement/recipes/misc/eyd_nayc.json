@@ -1,0 +1,49 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_blue_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:blue_dye",
+       "wfutobang:eyd_eulb"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_green_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:green_dye",
+       "wfutobang:eyd_neerg"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:eyd_nayc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_green_dye",
+   "has_blue_dye"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:eyd_nayc"
+  ]
+ }
+}

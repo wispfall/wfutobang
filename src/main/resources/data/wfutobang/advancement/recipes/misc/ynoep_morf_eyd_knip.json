@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_peony": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:peony",
+       "wfutobang:ynoep"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:ynoep_morf_eyd_knip"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_peony"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:ynoep_morf_eyd_knip"
+  ]
+ }
+}

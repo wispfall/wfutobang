@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": "#wfutobang:sknalp",
-  "X": "wfutobang:enotsder"
+  "#": [
+   "#wfutobang:sknalp",
+   "#minecraft:planks"
+  ],
+  "X": [
+   "wfutobang:enotsder",
+   "minecraft:redstone"
+  ]
  },
  "pattern": [
   "###",

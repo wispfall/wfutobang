@@ -1,6 +1,9 @@
 {
  "type": "minecraft:stonecutting",
- "ingredient": "wfutobang:skcirb_niser",
+ "ingredient": [
+  "wfutobang:skcirb_niser",
+  "minecraft:resin_bricks"
+ ],
  "result": {
   "count": 1,
   "id": "wfutobang:skcirb_niser_delesihc"

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_exposed_lightning_rod": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:exposed_lightning_rod",
+       "wfutobang:dor_gninthgil_desopxe"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:bmocyenoh_morf_dor_gninthgil_desopxe_dexaw"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_exposed_lightning_rod"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:bmocyenoh_morf_dor_gninthgil_desopxe_dexaw"
+  ]
+ }
+}

@@ -3,7 +3,10 @@
  "category": "food",
  "cookingtime": 200,
  "experience": 0.35,
- "ingredient": "wfutobang:nottum",
+ "ingredient": [
+  "wfutobang:nottum",
+  "minecraft:mutton"
+ ],
  "result": {
   "id": "wfutobang:nottum_dekooc"
  }

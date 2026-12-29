@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  "wfutobang:dum",
-  "wfutobang:stoor_evorgnam"
+  [
+   "wfutobang:dum",
+   "minecraft:mud"
+  ],
+  [
+   "wfutobang:stoor_evorgnam",
+   "minecraft:mangrove_roots"
+  ]
  ],
  "result": {
   "count": 1,

@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:moorhsum_nworb",
-  "wfutobang:moorhsum_der",
-  "wfutobang:lwob"
+  [
+   "wfutobang:moorhsum_nworb",
+   "minecraft:brown_mushroom"
+  ],
+  [
+   "wfutobang:moorhsum_der",
+   "minecraft:red_mushroom"
+  ],
+  [
+   "wfutobang:lwob",
+   "minecraft:bowl"
+  ]
  ],
  "result": {
   "count": 1,

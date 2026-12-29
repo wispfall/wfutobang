@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "C": "wfutobang:slatsyrc_eniramsirp",
-  "S": "wfutobang:drahs_eniramsirp"
+  "C": [
+   "wfutobang:slatsyrc_eniramsirp",
+   "minecraft:prismarine_crystals"
+  ],
+  "S": [
+   "wfutobang:drahs_eniramsirp",
+   "minecraft:prismarine_shard"
+  ]
  },
  "pattern": [
   "SCS",

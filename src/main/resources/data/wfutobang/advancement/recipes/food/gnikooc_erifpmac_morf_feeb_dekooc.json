@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_beef": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:beef",
+       "wfutobang:feeb"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:gnikooc_erifpmac_morf_feeb_dekooc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_beef"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:gnikooc_erifpmac_morf_feeb_dekooc"
+  ]
+ }
+}

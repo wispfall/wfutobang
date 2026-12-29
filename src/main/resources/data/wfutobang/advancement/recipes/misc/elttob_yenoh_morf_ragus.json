@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_honey_bottle": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:honey_bottle",
+       "wfutobang:elttob_yenoh"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:elttob_yenoh_morf_ragus"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_honey_bottle"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:elttob_yenoh_morf_ragus"
+  ]
+ }
+}

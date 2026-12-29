@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:tsehc_deppart"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  },
+  "has_tripwire_hook": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:tripwire_hook",
+       "wfutobang:kooh_eriwpirt"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_tripwire_hook"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:tsehc_deppart"
+  ]
+ }
+}

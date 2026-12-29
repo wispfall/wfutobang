@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:ecanruf",
-  "wfutobang:tracenim"
+  [
+   "wfutobang:ecanruf",
+   "minecraft:furnace"
+  ],
+  [
+   "wfutobang:tracenim",
+   "minecraft:minecart"
+  ]
  ],
  "result": {
   "count": 1,

@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "D": "wfutobang:trid",
-  "G": "wfutobang:levarg"
+  "D": [
+   "wfutobang:trid",
+   "minecraft:dirt"
+  ],
+  "G": [
+   "wfutobang:levarg",
+   "minecraft:gravel"
+  ]
  },
  "pattern": [
   "DG",

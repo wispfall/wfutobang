@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "I": "wfutobang:oobmab",
-  "~": "wfutobang:gnirts"
+  "I": [
+   "wfutobang:oobmab",
+   "minecraft:bamboo"
+  ],
+  "~": [
+   "wfutobang:gnirts",
+   "minecraft:string"
+  ]
  },
  "pattern": [
   "I~I",

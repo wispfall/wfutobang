@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": "wfutobang:hcrot_enotsder",
-  "I": "wfutobang:enots",
-  "X": "wfutobang:enotsder"
+  "#": [
+   "wfutobang:hcrot_enotsder",
+   "minecraft:redstone_torch"
+  ],
+  "I": [
+   "wfutobang:enots",
+   "minecraft:stone"
+  ],
+  "X": [
+   "wfutobang:enotsder",
+   "minecraft:redstone"
+  ]
  },
  "pattern": [
   "#X#",

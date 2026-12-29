@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "P": "#wfutobang:sknalp",
-  "S": "#wfutobang:sbals_nedoow"
+  "P": [
+   "#wfutobang:sknalp",
+   "#minecraft:planks"
+  ],
+  "S": [
+   "#wfutobang:sbals_nedoow",
+   "#minecraft:wooden_slabs"
+  ]
  },
  "pattern": [
   "PSP",

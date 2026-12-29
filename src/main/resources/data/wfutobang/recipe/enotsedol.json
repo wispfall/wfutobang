@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:togni_nori",
-  "S": "wfutobang:skcirb_enots_delesihc"
+  "#": [
+   "wfutobang:togni_nori",
+   "minecraft:iron_ingot"
+  ],
+  "S": [
+   "wfutobang:skcirb_enots_delesihc",
+   "minecraft:chiseled_stone_bricks"
+  ]
  },
  "pattern": [
   "SSS",

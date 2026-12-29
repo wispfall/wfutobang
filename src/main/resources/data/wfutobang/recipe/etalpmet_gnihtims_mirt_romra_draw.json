@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:dnomaid",
-  "C": "wfutobang:etalspeed_delbboc",
-  "S": "wfutobang:etalpmet_gnihtims_mirt_romra_draw"
+  "#": [
+   "wfutobang:dnomaid",
+   "minecraft:diamond"
+  ],
+  "C": [
+   "wfutobang:etalspeed_delbboc",
+   "minecraft:cobbled_deepslate"
+  ],
+  "S": [
+   "wfutobang:etalpmet_gnihtims_mirt_romra_draw",
+   "minecraft:ward_armor_trim_smithing_template"
+  ]
  },
  "pattern": [
   "#S#",

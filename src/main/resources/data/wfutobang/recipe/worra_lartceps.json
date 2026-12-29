@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": "wfutobang:tsud_enotswolg",
-  "X": "wfutobang:worra"
+  "#": [
+   "wfutobang:tsud_enotswolg",
+   "minecraft:glowstone_dust"
+  ],
+  "X": [
+   "wfutobang:worra",
+   "minecraft:arrow"
+  ]
  },
  "pattern": [
   " # ",

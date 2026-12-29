@@ -1,0 +1,49 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_pink_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:pink_dye",
+       "wfutobang:eyd_knip"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_purple_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:purple_dye",
+       "wfutobang:eyd_elprup"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:knip_dna_elprup_morf_eyd_atnegam"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_pink_dye",
+   "has_purple_dye"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:knip_dna_elprup_morf_eyd_atnegam"
+  ]
+ }
+}

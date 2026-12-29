@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:tsehc",
-  "wfutobang:taob_yrrehc"
+  [
+   "wfutobang:tsehc",
+   "minecraft:chest"
+  ],
+  [
+   "wfutobang:taob_yrrehc",
+   "minecraft:cherry_boat"
+  ]
  ],
  "result": {
   "count": 1,

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_deepslate_diamond_ore": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:deepslate_diamond_ore",
+       "wfutobang:ero_dnomaid_etalspeed"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:ero_dnomaid_etalspeed_gnitsalb_morf_dnomaid"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_deepslate_diamond_ore"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:ero_dnomaid_etalspeed_gnitsalb_morf_dnomaid"
+  ]
+ }
+}

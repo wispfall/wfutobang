@@ -3,7 +3,10 @@
  "category": "food",
  "cookingtime": 200,
  "experience": 0.35,
- "ingredient": "wfutobang:nekcihc",
+ "ingredient": [
+  "wfutobang:nekcihc",
+  "minecraft:chicken"
+ ],
  "result": {
   "id": "wfutobang:nekcihc_dekooc"
  }

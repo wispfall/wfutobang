@@ -1,6 +1,9 @@
 {
  "type": "minecraft:stonecutting",
- "ingredient": "wfutobang:enots",
+ "ingredient": [
+  "wfutobang:enots",
+  "minecraft:stone"
+ ],
  "result": {
   "count": 1,
   "id": "wfutobang:skcirb_enots_delesihc"

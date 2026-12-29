@@ -2,10 +2,22 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": "wfutobang:togni_nori",
-  "C": "wfutobang:elbat_gnitfarc",
-  "D": "wfutobang:reppord",
-  "R": "wfutobang:enotsder"
+  "#": [
+   "wfutobang:togni_nori",
+   "minecraft:iron_ingot"
+  ],
+  "C": [
+   "wfutobang:elbat_gnitfarc",
+   "minecraft:crafting_table"
+  ],
+  "D": [
+   "wfutobang:reppord",
+   "minecraft:dropper"
+  ],
+  "R": [
+   "wfutobang:enotsder",
+   "minecraft:redstone"
+  ]
  },
  "pattern": [
   "###",

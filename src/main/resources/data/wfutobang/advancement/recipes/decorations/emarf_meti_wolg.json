@@ -1,0 +1,49 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_glow_ink_sac": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:glow_ink_sac",
+       "wfutobang:cas_kni_wolg"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_item_frame": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:item_frame",
+       "wfutobang:emarf_meti"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:emarf_meti_wolg"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_item_frame",
+   "has_glow_ink_sac"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:emarf_meti_wolg"
+  ]
+ }
+}

@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": "wfutobang:nori_war"
+  "#": [
+   "wfutobang:nori_war",
+   "minecraft:raw_iron"
+  ]
  },
  "pattern": [
   "###",

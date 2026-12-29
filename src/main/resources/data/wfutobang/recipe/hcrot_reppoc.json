@@ -2,11 +2,19 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:kcits",
-  "C": "wfutobang:teggun_reppoc",
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
+  "C": [
+   "wfutobang:teggun_reppoc",
+   "minecraft:copper_nugget"
+  ],
   "X": [
    "wfutobang:laoc",
-   "wfutobang:laocrahc"
+   "minecraft:coal",
+   "wfutobang:laocrahc",
+   "minecraft:charcoal"
   ]
  },
  "pattern": [

@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": "wfutobang:eroc_yvaeh",
-  "I": "wfutobang:dor_ezeerb"
+  "#": [
+   "wfutobang:eroc_yvaeh",
+   "minecraft:heavy_core"
+  ],
+  "I": [
+   "wfutobang:dor_ezeerb",
+   "minecraft:breeze_rod"
+  ]
  },
  "pattern": [
   " # ",

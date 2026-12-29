@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:rewolfnus"
+  [
+   "wfutobang:rewolfnus",
+   "minecraft:sunflower"
+  ]
  ],
  "result": {
   "count": 2,

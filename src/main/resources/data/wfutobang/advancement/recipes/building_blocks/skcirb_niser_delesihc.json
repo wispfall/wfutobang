@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_resin_brick_slab": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:resin_brick_slab",
+       "wfutobang:bals_kcirb_niser"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:skcirb_niser_delesihc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_resin_brick_slab"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:skcirb_niser_delesihc"
+  ]
+ }
+}

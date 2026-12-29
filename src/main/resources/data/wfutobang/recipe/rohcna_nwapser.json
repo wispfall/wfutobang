@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "G": "wfutobang:enotswolg",
-  "O": "wfutobang:naidisbo_gniyrc"
+  "G": [
+   "wfutobang:enotswolg",
+   "minecraft:glowstone"
+  ],
+  "O": [
+   "wfutobang:naidisbo_gniyrc",
+   "minecraft:crying_obsidian"
+  ]
  },
  "pattern": [
   "OOO",

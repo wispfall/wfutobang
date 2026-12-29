@@ -3,7 +3,10 @@
  "category": "blocks",
  "cookingtime": 200,
  "experience": 0.1,
- "ingredient": "#wfutobang:ssalg_ot_stlems",
+ "ingredient": [
+  "#wfutobang:ssalg_ot_stlems",
+  "#minecraft:smelts_to_glass"
+ ],
  "result": {
   "id": "wfutobang:ssalg"
  }

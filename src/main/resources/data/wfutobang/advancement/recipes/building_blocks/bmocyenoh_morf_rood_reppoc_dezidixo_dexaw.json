@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_oxidized_copper_door": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:oxidized_copper_door",
+       "wfutobang:rood_reppoc_dezidixo"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:bmocyenoh_morf_rood_reppoc_dezidixo_dexaw"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_oxidized_copper_door"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:bmocyenoh_morf_rood_reppoc_dezidixo_dexaw"
+  ]
+ }
+}

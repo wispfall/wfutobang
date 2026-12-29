@@ -2,10 +2,15 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:kcits",
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
   "X": [
    "wfutobang:laoc",
-   "wfutobang:laocrahc"
+   "minecraft:coal",
+   "wfutobang:laocrahc",
+   "minecraft:charcoal"
   ]
  },
  "pattern": [

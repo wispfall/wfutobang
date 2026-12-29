@@ -1,16 +1,30 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/rood_aicaca",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
+     "conditions": [
+      {
+       "block": "minecraft:acacia_door",
+       "condition": "minecraft:block_state_property",
+       "properties": {
+        "half": "lower"
+       }
+      }
+     ],
      "name": "wfutobang:rood_aicaca"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/rood_aicaca"
 }

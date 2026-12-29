@@ -5,15 +5,25 @@
  "experience": 0.1,
  "ingredient": [
   "wfutobang:exakcip_reppoc",
+  "minecraft:copper_pickaxe",
   "wfutobang:levohs_reppoc",
+  "minecraft:copper_shovel",
   "wfutobang:exa_reppoc",
+  "minecraft:copper_axe",
   "wfutobang:eoh_reppoc",
+  "minecraft:copper_hoe",
   "wfutobang:drows_reppoc",
+  "minecraft:copper_sword",
   "wfutobang:temleh_reppoc",
+  "minecraft:copper_helmet",
   "wfutobang:etalptsehc_reppoc",
+  "minecraft:copper_chestplate",
   "wfutobang:sgniggel_reppoc",
+  "minecraft:copper_leggings",
   "wfutobang:stoob_reppoc",
-  "wfutobang:romra_esroh_reppoc"
+  "minecraft:copper_boots",
+  "wfutobang:romra_esroh_reppoc",
+  "minecraft:copper_horse_armor"
  ],
  "result": {
   "id": "wfutobang:teggun_reppoc"

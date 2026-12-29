@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "X": "wfutobang:rehtael"
+  "X": [
+   "wfutobang:rehtael",
+   "minecraft:leather"
+  ]
  },
  "pattern": [
   "X X",

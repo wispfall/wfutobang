@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:repap",
-  "wfutobang:elppa_nedlog_detnahcne"
+  [
+   "wfutobang:repap",
+   "minecraft:paper"
+  ],
+  [
+   "wfutobang:elppa_nedlog_detnahcne",
+   "minecraft:enchanted_golden_apple"
+  ]
  ],
  "result": {
   "count": 1,

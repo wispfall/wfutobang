@@ -3,7 +3,10 @@
  "category": "blocks",
  "cookingtime": 200,
  "experience": 0.15,
- "ingredient": "wfutobang:egnops_tew",
+ "ingredient": [
+  "wfutobang:egnops_tew",
+  "minecraft:wet_sponge"
+ ],
  "result": {
   "id": "wfutobang:egnops"
  }

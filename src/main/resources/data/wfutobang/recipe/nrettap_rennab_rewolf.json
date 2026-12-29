@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:repap",
-  "wfutobang:ysiad_eyexo"
+  [
+   "wfutobang:repap",
+   "minecraft:paper"
+  ],
+  [
+   "wfutobang:ysiad_eyexo",
+   "minecraft:oxeye_daisy"
+  ]
  ],
  "result": {
   "count": 1,

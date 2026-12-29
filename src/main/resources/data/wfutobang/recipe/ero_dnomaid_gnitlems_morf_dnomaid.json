@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 1.0,
- "ingredient": "wfutobang:ero_dnomaid",
+ "ingredient": [
+  "wfutobang:ero_dnomaid",
+  "minecraft:diamond_ore"
+ ],
  "result": {
   "id": "wfutobang:dnomaid"
  }

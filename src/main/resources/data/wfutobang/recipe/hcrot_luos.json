@@ -2,11 +2,19 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:kcits",
-  "S": "#wfutobang:skcolb_esab_erif_luos",
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
+  "S": [
+   "#wfutobang:skcolb_esab_erif_luos",
+   "#minecraft:soul_fire_base_blocks"
+  ],
   "X": [
    "wfutobang:laoc",
-   "wfutobang:laocrahc"
+   "minecraft:coal",
+   "wfutobang:laocrahc",
+   "minecraft:charcoal"
   ]
  },
  "pattern": [

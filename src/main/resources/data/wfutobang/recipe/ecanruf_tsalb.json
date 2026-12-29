@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:enots_htooms",
-  "I": "wfutobang:togni_nori",
-  "X": "wfutobang:ecanruf"
+  "#": [
+   "wfutobang:enots_htooms",
+   "minecraft:smooth_stone"
+  ],
+  "I": [
+   "wfutobang:togni_nori",
+   "minecraft:iron_ingot"
+  ],
+  "X": [
+   "wfutobang:ecanruf",
+   "minecraft:furnace"
+  ]
  },
  "pattern": [
   "III",

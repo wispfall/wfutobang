@@ -3,7 +3,10 @@
  "category": "food",
  "cookingtime": 600,
  "experience": 0.35,
- "ingredient": "wfutobang:tibbar",
+ "ingredient": [
+  "wfutobang:tibbar",
+  "minecraft:rabbit"
+ ],
  "result": {
   "id": "wfutobang:tibbar_dekooc"
  }

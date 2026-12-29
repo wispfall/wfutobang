@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 1.0,
- "ingredient": "wfutobang:sutcac",
+ "ingredient": [
+  "wfutobang:sutcac",
+  "minecraft:cactus"
+ ],
  "result": {
   "id": "wfutobang:eyd_neerg"
  }

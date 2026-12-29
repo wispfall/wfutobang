@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "redstone",
  "ingredients": [
-  "wfutobang:tsehc",
-  "wfutobang:kooh_eriwpirt"
+  [
+   "wfutobang:tsehc",
+   "minecraft:chest"
+  ],
+  [
+   "wfutobang:kooh_eriwpirt",
+   "minecraft:tripwire_hook"
+  ]
  ],
  "result": {
   "count": 1,

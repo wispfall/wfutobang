@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_log": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "#minecraft:cherry_logs",
+       "#wfutobang:sgol_yrrehc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:sknalp_yrrehc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_log"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:sknalp_yrrehc"
+  ]
+ }
+}

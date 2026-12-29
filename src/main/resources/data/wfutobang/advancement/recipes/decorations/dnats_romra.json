@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_stone_slab": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:smooth_stone_slab",
+       "wfutobang:bals_enots_htooms"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:dnats_romra"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_stone_slab"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:dnats_romra"
+  ]
+ }
+}

@@ -2,10 +2,22 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": "wfutobang:kcits",
-  "$": "wfutobang:kooh_eriwpirt",
-  "&": "wfutobang:togni_nori",
-  "~": "wfutobang:gnirts"
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
+  "$": [
+   "wfutobang:kooh_eriwpirt",
+   "minecraft:tripwire_hook"
+  ],
+  "&": [
+   "wfutobang:togni_nori",
+   "minecraft:iron_ingot"
+  ],
+  "~": [
+   "wfutobang:gnirts",
+   "minecraft:string"
+  ]
  },
  "pattern": [
   "#&#",

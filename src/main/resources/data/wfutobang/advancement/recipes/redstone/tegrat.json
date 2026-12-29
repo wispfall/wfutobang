@@ -1,0 +1,49 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_hay_block": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:hay_block",
+       "wfutobang:kcolb_yah"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_redstone": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:redstone",
+       "wfutobang:enotsder"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:tegrat"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_redstone",
+   "has_hay_block"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:tegrat"
+  ]
+ }
+}

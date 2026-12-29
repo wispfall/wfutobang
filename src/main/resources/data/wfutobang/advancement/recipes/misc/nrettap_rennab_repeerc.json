@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_creeper_head": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:creeper_head",
+       "wfutobang:daeh_repeerc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:nrettap_rennab_repeerc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_creeper_head"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:nrettap_rennab_repeerc"
+  ]
+ }
+}

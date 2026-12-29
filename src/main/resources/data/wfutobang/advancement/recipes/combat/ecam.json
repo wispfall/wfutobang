@@ -1,0 +1,49 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_breeze_rod": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:breeze_rod",
+       "wfutobang:dor_ezeerb"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_heavy_core": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:heavy_core",
+       "wfutobang:eroc_yvaeh"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:ecam"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_breeze_rod",
+   "has_heavy_core"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:ecam"
+  ]
+ }
+}

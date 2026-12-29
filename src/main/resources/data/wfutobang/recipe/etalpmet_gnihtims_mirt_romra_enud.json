@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:dnomaid",
-  "C": "wfutobang:enotsdnas",
-  "S": "wfutobang:etalpmet_gnihtims_mirt_romra_enud"
+  "#": [
+   "wfutobang:dnomaid",
+   "minecraft:diamond"
+  ],
+  "C": [
+   "wfutobang:enotsdnas",
+   "minecraft:sandstone"
+  ],
+  "S": [
+   "wfutobang:etalpmet_gnihtims_mirt_romra_enud",
+   "minecraft:dune_armor_trim_smithing_template"
+  ]
  },
  "pattern": [
   "#S#",

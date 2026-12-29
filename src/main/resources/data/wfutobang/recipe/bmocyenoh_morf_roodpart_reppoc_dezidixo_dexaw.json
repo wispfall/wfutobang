@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  "wfutobang:roodpart_reppoc_dezidixo",
-  "wfutobang:bmocyenoh"
+  [
+   "wfutobang:roodpart_reppoc_dezidixo",
+   "minecraft:oxidized_copper_trapdoor"
+  ],
+  [
+   "wfutobang:bmocyenoh",
+   "minecraft:honeycomb"
+  ]
  ],
  "result": {
   "count": 1,

@@ -3,7 +3,10 @@
  "category": "blocks",
  "cookingtime": 200,
  "experience": 0.1,
- "ingredient": "wfutobang:enots",
+ "ingredient": [
+  "wfutobang:enots",
+  "minecraft:stone"
+ ],
  "result": {
   "id": "wfutobang:enots_htooms"
  }

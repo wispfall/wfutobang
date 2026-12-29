@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": "wfutobang:kcits",
-  "W": "wfutobang:sknalp_elgnuj"
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
+  "W": [
+   "wfutobang:sknalp_elgnuj",
+   "minecraft:jungle_planks"
+  ]
  },
  "pattern": [
   "#W#",

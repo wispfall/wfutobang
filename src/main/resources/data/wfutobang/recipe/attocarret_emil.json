@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": "wfutobang:attocarret",
-  "X": "wfutobang:eyd_emil"
+  "#": [
+   "wfutobang:attocarret",
+   "minecraft:terracotta"
+  ],
+  "X": [
+   "wfutobang:eyd_emil",
+   "minecraft:lime_dye"
+  ]
  },
  "pattern": [
   "###",

@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:repap",
-  "wfutobang:eniv"
+  [
+   "wfutobang:repap",
+   "minecraft:paper"
+  ],
+  [
+   "wfutobang:eniv",
+   "minecraft:vine"
+  ]
  ],
  "result": {
   "count": 1,

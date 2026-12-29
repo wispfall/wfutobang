@@ -4,9 +4,14 @@
  "key": {
   "#": [
    "wfutobang:dnas",
-   "wfutobang:dnas_der"
+   "minecraft:sand",
+   "wfutobang:dnas_der",
+   "minecraft:red_sand"
   ],
-  "X": "wfutobang:redwopnug"
+  "X": [
+   "wfutobang:redwopnug",
+   "minecraft:gunpowder"
+  ]
  },
  "pattern": [
   "X#X",

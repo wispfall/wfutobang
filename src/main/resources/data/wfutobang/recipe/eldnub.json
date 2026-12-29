@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": "wfutobang:rehtael",
-  "-": "wfutobang:gnirts"
+  "#": [
+   "wfutobang:rehtael",
+   "minecraft:leather"
+  ],
+  "-": [
+   "wfutobang:gnirts",
+   "minecraft:string"
+  ]
  },
  "pattern": [
   "-",

@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "#wfutobang:sknalp",
-  "@": "wfutobang:togni_nori"
+  "#": [
+   "#wfutobang:sknalp",
+   "#minecraft:planks"
+  ],
+  "@": [
+   "wfutobang:togni_nori",
+   "minecraft:iron_ingot"
+  ]
  },
  "pattern": [
   "@@",

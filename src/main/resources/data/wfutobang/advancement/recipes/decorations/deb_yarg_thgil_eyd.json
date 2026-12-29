@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_needed_dye": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:light_gray_dye",
+       "wfutobang:eyd_yarg_thgil"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:deb_yarg_thgil_eyd"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_needed_dye"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:deb_yarg_thgil_eyd"
+  ]
+ }
+}

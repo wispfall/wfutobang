@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:retsopmoc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  },
+  "has_wood_slab": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "#minecraft:wooden_slabs",
+       "#wfutobang:sbals_nedoow"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_wood_slab"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:retsopmoc"
+  ]
+ }
+}

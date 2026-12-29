@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:kcits",
-  "W": "wfutobang:sknalp_hcrib"
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
+  "W": [
+   "wfutobang:sknalp_hcrib",
+   "minecraft:birch_planks"
+  ]
  },
  "pattern": [
   "W#W",

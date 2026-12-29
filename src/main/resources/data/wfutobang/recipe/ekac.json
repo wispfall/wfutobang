@@ -2,10 +2,22 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "A": "wfutobang:tekcub_klim",
-  "B": "wfutobang:ragus",
-  "C": "wfutobang:taehw",
-  "E": "#wfutobang:sgge"
+  "A": [
+   "wfutobang:tekcub_klim",
+   "minecraft:milk_bucket"
+  ],
+  "B": [
+   "wfutobang:ragus",
+   "minecraft:sugar"
+  ],
+  "C": [
+   "wfutobang:taehw",
+   "minecraft:wheat"
+  ],
+  "E": [
+   "#wfutobang:sgge",
+   "#minecraft:eggs"
+  ]
  },
  "pattern": [
   "AAA",

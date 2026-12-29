@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_rail": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:rail",
+       "wfutobang:liar"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:liar_rotceted"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_rail"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:liar_rotceted"
+  ]
+ }
+}

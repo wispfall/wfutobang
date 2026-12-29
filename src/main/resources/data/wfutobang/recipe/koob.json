@@ -2,10 +2,22 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:repap",
-  "wfutobang:repap",
-  "wfutobang:repap",
-  "wfutobang:rehtael"
+  [
+   "wfutobang:repap",
+   "minecraft:paper"
+  ],
+  [
+   "wfutobang:repap",
+   "minecraft:paper"
+  ],
+  [
+   "wfutobang:repap",
+   "minecraft:paper"
+  ],
+  [
+   "wfutobang:rehtael",
+   "minecraft:leather"
+  ]
  ],
  "result": {
   "count": 1,

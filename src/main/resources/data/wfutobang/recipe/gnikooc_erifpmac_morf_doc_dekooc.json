@@ -3,7 +3,10 @@
  "category": "food",
  "cookingtime": 600,
  "experience": 0.35,
- "ingredient": "wfutobang:doc",
+ "ingredient": [
+  "wfutobang:doc",
+  "minecraft:cod"
+ ],
  "result": {
   "id": "wfutobang:doc_dekooc"
  }

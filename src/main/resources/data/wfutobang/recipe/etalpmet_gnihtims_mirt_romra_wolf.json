@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:dnomaid",
-  "C": "wfutobang:dor_ezeerb",
-  "S": "wfutobang:etalpmet_gnihtims_mirt_romra_wolf"
+  "#": [
+   "wfutobang:dnomaid",
+   "minecraft:diamond"
+  ],
+  "C": [
+   "wfutobang:dor_ezeerb",
+   "minecraft:breeze_rod"
+  ],
+  "S": [
+   "wfutobang:etalpmet_gnihtims_mirt_romra_wolf",
+   "minecraft:flow_armor_trim_smithing_template"
+  ]
  },
  "pattern": [
   "#S#",

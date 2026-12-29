@@ -1,0 +1,217 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_chainmail_boots": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:chainmail_boots",
+       "wfutobang:stoob_liamniahc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_chainmail_chestplate": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:chainmail_chestplate",
+       "wfutobang:etalptsehc_liamniahc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_chainmail_helmet": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:chainmail_helmet",
+       "wfutobang:temleh_liamniahc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_chainmail_leggings": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:chainmail_leggings",
+       "wfutobang:sgniggel_liamniahc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_axe": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_axe",
+       "wfutobang:exa_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_boots": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_boots",
+       "wfutobang:stoob_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_chestplate": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_chestplate",
+       "wfutobang:etalptsehc_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_helmet": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_helmet",
+       "wfutobang:temleh_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_hoe": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_hoe",
+       "wfutobang:eoh_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_horse_armor": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_horse_armor",
+       "wfutobang:romra_esroh_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_leggings": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_leggings",
+       "wfutobang:sgniggel_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_pickaxe": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_pickaxe",
+       "wfutobang:exakcip_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_shovel": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_shovel",
+       "wfutobang:levohs_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_iron_sword": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:iron_sword",
+       "wfutobang:drows_nori"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:gnitlems_morf_teggun_nori"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_iron_pickaxe",
+   "has_iron_shovel",
+   "has_iron_axe",
+   "has_iron_hoe",
+   "has_iron_sword",
+   "has_iron_helmet",
+   "has_iron_chestplate",
+   "has_iron_leggings",
+   "has_iron_boots",
+   "has_iron_horse_armor",
+   "has_chainmail_helmet",
+   "has_chainmail_chestplate",
+   "has_chainmail_leggings",
+   "has_chainmail_boots"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:gnitlems_morf_teggun_nori"
+  ]
+ }
+}

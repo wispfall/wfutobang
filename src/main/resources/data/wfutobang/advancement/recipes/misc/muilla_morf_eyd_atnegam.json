@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_allium": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:allium",
+       "wfutobang:muilla"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:muilla_morf_eyd_atnegam"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_allium"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:muilla_morf_eyd_atnegam"
+  ]
+ }
+}

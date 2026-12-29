@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  "wfutobang:rood_reppoc",
-  "wfutobang:bmocyenoh"
+  [
+   "wfutobang:rood_reppoc",
+   "minecraft:copper_door"
+  ],
+  [
+   "wfutobang:bmocyenoh",
+   "minecraft:honeycomb"
+  ]
  ],
  "result": {
   "count": 1,

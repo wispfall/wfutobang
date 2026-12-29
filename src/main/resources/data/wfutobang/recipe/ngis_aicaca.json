@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:sknalp_aicaca",
-  "X": "wfutobang:kcits"
+  "#": [
+   "wfutobang:sknalp_aicaca",
+   "minecraft:acacia_planks"
+  ],
+  "X": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ]
  },
  "pattern": [
   "###",

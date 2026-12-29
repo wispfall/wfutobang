@@ -1,16 +1,25 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/daeh_repeerc",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
    "entries": [
     {
      "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:copy_components",
+       "include": [
+        "minecraft:custom_name"
+       ],
+       "source": "block_entity"
+      }
+     ],
      "name": "wfutobang:daeh_repeerc"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/daeh_repeerc"
 }

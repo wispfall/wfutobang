@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:eniv_morf_enotselbboc_yssom"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  },
+  "has_vine": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:vine",
+       "wfutobang:eniv"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_vine"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:eniv_morf_enotselbboc_yssom"
+  ]
+ }
+}

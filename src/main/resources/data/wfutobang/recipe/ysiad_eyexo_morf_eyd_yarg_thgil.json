@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:ysiad_eyexo"
+  [
+   "wfutobang:ysiad_eyexo",
+   "minecraft:oxeye_daisy"
+  ]
  ],
  "result": {
   "count": 1,

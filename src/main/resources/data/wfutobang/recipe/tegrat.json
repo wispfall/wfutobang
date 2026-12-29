@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "H": "wfutobang:kcolb_yah",
-  "R": "wfutobang:enotsder"
+  "H": [
+   "wfutobang:kcolb_yah",
+   "minecraft:hay_block"
+  ],
+  "R": [
+   "wfutobang:enotsder",
+   "minecraft:redstone"
+  ]
  },
  "pattern": [
   " R ",

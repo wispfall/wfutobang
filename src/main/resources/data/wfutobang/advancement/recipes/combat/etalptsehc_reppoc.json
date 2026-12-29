@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_copper_ingot": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_ingot",
+       "wfutobang:togni_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:etalptsehc_reppoc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_copper_ingot"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:etalptsehc_reppoc"
+  ]
+ }
+}

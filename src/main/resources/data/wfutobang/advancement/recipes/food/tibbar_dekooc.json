@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_rabbit": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:rabbit",
+       "wfutobang:tibbar"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:tibbar_dekooc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_rabbit"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:tibbar_dekooc"
+  ]
+ }
+}

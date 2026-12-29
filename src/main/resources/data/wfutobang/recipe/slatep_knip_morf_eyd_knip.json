@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:slatep_knip"
+  [
+   "wfutobang:slatep_knip",
+   "minecraft:pink_petals"
+  ]
  ],
  "result": {
   "count": 1,

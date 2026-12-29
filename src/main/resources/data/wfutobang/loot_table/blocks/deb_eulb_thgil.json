@@ -1,16 +1,30 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/deb_eulb_thgil",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
+     "conditions": [
+      {
+       "block": "minecraft:light_blue_bed",
+       "condition": "minecraft:block_state_property",
+       "properties": {
+        "part": "head"
+       }
+      }
+     ],
      "name": "wfutobang:deb_eulb_thgil"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/deb_eulb_thgil"
 }

@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": "wfutobang:kcits",
-  "X": "wfutobang:tnilf",
-  "Y": "wfutobang:rehtaef"
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
+  "X": [
+   "wfutobang:tnilf",
+   "minecraft:flint"
+  ],
+  "Y": [
+   "wfutobang:rehtaef",
+   "minecraft:feather"
+  ]
  },
  "pattern": [
   "X",

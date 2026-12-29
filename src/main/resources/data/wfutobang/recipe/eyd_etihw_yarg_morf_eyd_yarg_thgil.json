@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:eyd_yarg",
-  "wfutobang:eyd_etihw"
+  [
+   "wfutobang:eyd_yarg",
+   "minecraft:gray_dye"
+  ],
+  [
+   "wfutobang:eyd_etihw",
+   "minecraft:white_dye"
+  ]
  ],
  "result": {
   "count": 2,

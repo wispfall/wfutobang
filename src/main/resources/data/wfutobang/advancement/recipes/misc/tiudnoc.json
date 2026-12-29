@@ -1,0 +1,49 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_nautilus_core": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:heart_of_the_sea",
+       "wfutobang:aes_eht_fo_traeh"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_nautilus_shell": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:nautilus_shell",
+       "wfutobang:llehs_sulituan"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:tiudnoc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_nautilus_core",
+   "has_nautilus_shell"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:tiudnoc"
+  ]
+ }
+}

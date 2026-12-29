@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "G": "wfutobang:enotswolg",
-  "R": "wfutobang:enotsder"
+  "G": [
+   "wfutobang:enotswolg",
+   "minecraft:glowstone"
+  ],
+  "R": [
+   "wfutobang:enotsder",
+   "minecraft:redstone"
+  ]
  },
  "pattern": [
   " R ",

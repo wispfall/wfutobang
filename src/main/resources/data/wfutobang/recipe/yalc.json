@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": "wfutobang:llab_yalc"
+  "#": [
+   "wfutobang:llab_yalc",
+   "minecraft:clay_ball"
+  ]
  },
  "pattern": [
   "##",

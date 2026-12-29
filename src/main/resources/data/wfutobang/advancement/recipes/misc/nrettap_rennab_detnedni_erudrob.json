@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:nrettap_rennab_detnedni_erudrob"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  },
+  "has_vines": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:vine",
+       "wfutobang:eniv"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_vines"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:nrettap_rennab_detnedni_erudrob"
+  ]
+ }
+}

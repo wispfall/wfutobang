@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "#wfutobang:sgol",
-  "X": "wfutobang:ecanruf"
+  "#": [
+   "#wfutobang:sgol",
+   "#minecraft:logs"
+  ],
+  "X": [
+   "wfutobang:ecanruf",
+   "minecraft:furnace"
+  ]
  },
  "pattern": [
   " # ",

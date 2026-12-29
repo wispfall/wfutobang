@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_ice": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:ice",
+       "wfutobang:eci"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:eci_dekcap"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_ice"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:eci_dekcap"
+  ]
+ }
+}

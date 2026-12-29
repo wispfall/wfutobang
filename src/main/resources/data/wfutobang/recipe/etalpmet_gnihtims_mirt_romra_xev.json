@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:dnomaid",
-  "C": "wfutobang:enotselbboc",
-  "S": "wfutobang:etalpmet_gnihtims_mirt_romra_xev"
+  "#": [
+   "wfutobang:dnomaid",
+   "minecraft:diamond"
+  ],
+  "C": [
+   "wfutobang:enotselbboc",
+   "minecraft:cobblestone"
+  ],
+  "S": [
+   "wfutobang:etalpmet_gnihtims_mirt_romra_xev",
+   "minecraft:vex_armor_trim_smithing_template"
+  ]
  },
  "pattern": [
   "#S#",

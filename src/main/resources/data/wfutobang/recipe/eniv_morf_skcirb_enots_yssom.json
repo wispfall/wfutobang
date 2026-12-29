@@ -3,7 +3,10 @@
  "category": "building",
  "ingredients": [
   "minecraft:stone_bricks",
-  "wfutobang:eniv"
+  [
+   "wfutobang:eniv",
+   "minecraft:vine"
+  ]
  ],
  "result": {
   "count": 1,

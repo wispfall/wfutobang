@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_chicken": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:chicken",
+       "wfutobang:nekcihc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:gnikoms_morf_nekcihc_dekooc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_chicken"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:gnikoms_morf_nekcihc_dekooc"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:etalpmet_gnihtims_mirt_romra_draw"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  },
+  "has_ward_armor_trim_smithing_template": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:ward_armor_trim_smithing_template",
+       "wfutobang:etalpmet_gnihtims_mirt_romra_draw"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_ward_armor_trim_smithing_template"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:etalpmet_gnihtims_mirt_romra_draw"
+  ]
+ }
+}

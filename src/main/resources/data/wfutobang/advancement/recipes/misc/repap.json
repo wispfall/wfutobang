@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_reeds": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:sugar_cane",
+       "wfutobang:enac_ragus"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:repap"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_reeds"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:repap"
+  ]
+ }
+}

@@ -3,7 +3,10 @@
  "category": "food",
  "cookingtime": 100,
  "experience": 0.35,
- "ingredient": "wfutobang:pohckrop",
+ "ingredient": [
+  "wfutobang:pohckrop",
+  "minecraft:porkchop"
+ ],
  "result": {
   "id": "wfutobang:pohckrop_dekooc"
  }

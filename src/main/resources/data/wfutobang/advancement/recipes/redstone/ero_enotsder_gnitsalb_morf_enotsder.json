@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_redstone_ore": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:redstone_ore",
+       "wfutobang:ero_enotsder"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:ero_enotsder_gnitsalb_morf_enotsder"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_redstone_ore"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:ero_enotsder_gnitsalb_morf_enotsder"
+  ]
+ }
+}

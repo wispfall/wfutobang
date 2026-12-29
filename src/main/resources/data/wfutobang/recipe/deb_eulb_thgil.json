@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:loow_eulb_thgil",
-  "X": "#wfutobang:sknalp"
+  "#": [
+   "wfutobang:loow_eulb_thgil",
+   "minecraft:light_blue_wool"
+  ],
+  "X": [
+   "#wfutobang:sknalp",
+   "#minecraft:planks"
+  ]
  },
  "pattern": [
   "###",

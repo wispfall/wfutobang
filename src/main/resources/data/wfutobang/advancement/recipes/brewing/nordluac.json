@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:nordluac"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  },
+  "has_water_bucket": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:water_bucket",
+       "wfutobang:tekcub_retaw"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_water_bucket"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:nordluac"
+  ]
+ }
+}

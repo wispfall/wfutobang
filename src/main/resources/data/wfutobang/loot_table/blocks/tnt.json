@@ -1,16 +1,30 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/tnt",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
+     "conditions": [
+      {
+       "block": "minecraft:tnt",
+       "condition": "minecraft:block_state_property",
+       "properties": {
+        "unstable": "false"
+       }
+      }
+     ],
      "name": "wfutobang:tnt"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/tnt"
 }

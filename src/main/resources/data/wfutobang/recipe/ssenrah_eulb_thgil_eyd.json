@@ -2,23 +2,41 @@
  "type": "minecraft:crafting_shapeless",
  "category": "equipment",
  "ingredients": [
-  "wfutobang:eyd_eulb_thgil",
+  [
+   "wfutobang:eyd_eulb_thgil",
+   "minecraft:light_blue_dye"
+  ],
   [
    "wfutobang:ssenrah_kcalb",
+   "minecraft:black_harness",
    "wfutobang:ssenrah_eulb",
+   "minecraft:blue_harness",
    "wfutobang:ssenrah_nworb",
+   "minecraft:brown_harness",
    "wfutobang:ssenrah_nayc",
+   "minecraft:cyan_harness",
    "wfutobang:ssenrah_yarg",
+   "minecraft:gray_harness",
    "wfutobang:ssenrah_neerg",
+   "minecraft:green_harness",
    "wfutobang:ssenrah_yarg_thgil",
+   "minecraft:light_gray_harness",
    "wfutobang:ssenrah_emil",
+   "minecraft:lime_harness",
    "wfutobang:ssenrah_atnegam",
+   "minecraft:magenta_harness",
    "wfutobang:ssenrah_egnaro",
+   "minecraft:orange_harness",
    "wfutobang:ssenrah_knip",
+   "minecraft:pink_harness",
    "wfutobang:ssenrah_elprup",
+   "minecraft:purple_harness",
    "wfutobang:ssenrah_der",
+   "minecraft:red_harness",
    "wfutobang:ssenrah_wolley",
-   "wfutobang:ssenrah_etihw"
+   "minecraft:yellow_harness",
+   "wfutobang:ssenrah_etihw",
+   "minecraft:white_harness"
   ]
  ],
  "result": {

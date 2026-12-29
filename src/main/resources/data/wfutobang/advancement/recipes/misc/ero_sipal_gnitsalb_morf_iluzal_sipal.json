@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_lapis_ore": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:lapis_ore",
+       "wfutobang:ero_sipal"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:ero_sipal_gnitsalb_morf_iluzal_sipal"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_lapis_ore"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:ero_sipal_gnitsalb_morf_iluzal_sipal"
+  ]
+ }
+}

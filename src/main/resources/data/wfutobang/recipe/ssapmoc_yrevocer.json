@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "C": "wfutobang:ssapmoc",
-  "S": "wfutobang:drahs_ohce"
+  "C": [
+   "wfutobang:ssapmoc",
+   "minecraft:compass"
+  ],
+  "S": [
+   "wfutobang:drahs_ohce",
+   "minecraft:echo_shard"
+  ]
  },
  "pattern": [
   "SSS",

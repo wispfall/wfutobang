@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": "wfutobang:kcits",
-  "X": "#wfutobang:slairetam_loot_nori"
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
+  "X": [
+   "#wfutobang:slairetam_loot_nori",
+   "#minecraft:iron_tool_materials"
+  ]
  },
  "pattern": [
   "XXX",

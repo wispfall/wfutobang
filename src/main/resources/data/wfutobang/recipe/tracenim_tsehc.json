@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:tsehc",
-  "wfutobang:tracenim"
+  [
+   "wfutobang:tsehc",
+   "minecraft:chest"
+  ],
+  [
+   "wfutobang:tracenim",
+   "minecraft:minecart"
+  ]
  ],
  "result": {
   "count": 1,

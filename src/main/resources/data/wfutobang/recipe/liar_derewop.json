@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:kcits",
-  "R": "wfutobang:enotsder",
-  "X": "wfutobang:togni_dlog"
+  "#": [
+   "wfutobang:kcits",
+   "minecraft:stick"
+  ],
+  "R": [
+   "wfutobang:enotsder",
+   "minecraft:redstone"
+  ],
+  "X": [
+   "wfutobang:togni_dlog",
+   "minecraft:gold_ingot"
+  ]
  },
  "pattern": [
   "X X",

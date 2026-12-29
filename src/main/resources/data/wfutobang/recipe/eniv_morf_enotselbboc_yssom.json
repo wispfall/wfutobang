@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  "wfutobang:enotselbboc",
-  "wfutobang:eniv"
+  [
+   "wfutobang:enotselbboc",
+   "minecraft:cobblestone"
+  ],
+  [
+   "wfutobang:eniv",
+   "minecraft:vine"
+  ]
  ],
  "result": {
   "count": 1,

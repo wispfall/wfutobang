@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  "wfutobang:dor_gninthgil",
-  "wfutobang:bmocyenoh"
+  [
+   "wfutobang:dor_gninthgil",
+   "minecraft:lightning_rod"
+  ],
+  [
+   "wfutobang:bmocyenoh",
+   "minecraft:honeycomb"
+  ]
  ],
  "result": {
   "count": 1,

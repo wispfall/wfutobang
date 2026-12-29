@@ -1,0 +1,161 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_copper_axe": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_axe",
+       "wfutobang:exa_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_boots": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_boots",
+       "wfutobang:stoob_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_chestplate": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_chestplate",
+       "wfutobang:etalptsehc_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_helmet": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_helmet",
+       "wfutobang:temleh_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_hoe": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_hoe",
+       "wfutobang:eoh_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_horse_armor": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_horse_armor",
+       "wfutobang:romra_esroh_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_leggings": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_leggings",
+       "wfutobang:sgniggel_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_pickaxe": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_pickaxe",
+       "wfutobang:exakcip_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_shovel": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_shovel",
+       "wfutobang:levohs_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_copper_sword": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:copper_sword",
+       "wfutobang:drows_reppoc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:gnitsalb_morf_teggun_reppoc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_copper_pickaxe",
+   "has_copper_shovel",
+   "has_copper_axe",
+   "has_copper_hoe",
+   "has_copper_sword",
+   "has_copper_helmet",
+   "has_copper_chestplate",
+   "has_copper_leggings",
+   "has_copper_boots",
+   "has_copper_horse_armor"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:gnitsalb_morf_teggun_reppoc"
+  ]
+ }
+}

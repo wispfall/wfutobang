@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_disc_fragment_5": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:disc_fragment_5",
+       "wfutobang:5_tnemgarf_csid"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:5_csid_cisum"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_disc_fragment_5"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:5_csid_cisum"
+  ]
+ }
+}

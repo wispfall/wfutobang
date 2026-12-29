@@ -2,23 +2,41 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:eyd_atnegam",
+  [
+   "wfutobang:eyd_atnegam",
+   "minecraft:magenta_dye"
+  ],
   [
    "wfutobang:deb_kcalb",
+   "minecraft:black_bed",
    "wfutobang:deb_eulb",
+   "minecraft:blue_bed",
    "wfutobang:deb_nworb",
+   "minecraft:brown_bed",
    "wfutobang:deb_nayc",
+   "minecraft:cyan_bed",
    "wfutobang:deb_yarg",
+   "minecraft:gray_bed",
    "wfutobang:deb_neerg",
+   "minecraft:green_bed",
    "wfutobang:deb_eulb_thgil",
+   "minecraft:light_blue_bed",
    "wfutobang:deb_yarg_thgil",
+   "minecraft:light_gray_bed",
    "wfutobang:deb_emil",
+   "minecraft:lime_bed",
    "wfutobang:deb_egnaro",
+   "minecraft:orange_bed",
    "wfutobang:deb_knip",
+   "minecraft:pink_bed",
    "wfutobang:deb_elprup",
+   "minecraft:purple_bed",
    "wfutobang:deb_der",
+   "minecraft:red_bed",
    "wfutobang:deb_wolley",
-   "wfutobang:deb_etihw"
+   "minecraft:yellow_bed",
+   "wfutobang:deb_etihw",
+   "minecraft:white_bed"
   ]
  ],
  "result": {

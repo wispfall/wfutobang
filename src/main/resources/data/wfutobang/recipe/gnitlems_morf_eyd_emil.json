@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 0.1,
- "ingredient": "wfutobang:elkcip_aes",
+ "ingredient": [
+  "wfutobang:elkcip_aes",
+  "minecraft:sea_pickle"
+ ],
  "result": {
   "id": "wfutobang:eyd_emil"
  }

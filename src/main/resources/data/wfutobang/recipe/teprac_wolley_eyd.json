@@ -2,23 +2,41 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:eyd_wolley",
+  [
+   "wfutobang:eyd_wolley",
+   "minecraft:yellow_dye"
+  ],
   [
    "wfutobang:teprac_kcalb",
+   "minecraft:black_carpet",
    "wfutobang:teprac_eulb",
+   "minecraft:blue_carpet",
    "wfutobang:teprac_nworb",
+   "minecraft:brown_carpet",
    "wfutobang:teprac_nayc",
+   "minecraft:cyan_carpet",
    "wfutobang:teprac_yarg",
+   "minecraft:gray_carpet",
    "wfutobang:teprac_neerg",
+   "minecraft:green_carpet",
    "wfutobang:teprac_eulb_thgil",
+   "minecraft:light_blue_carpet",
    "wfutobang:teprac_yarg_thgil",
+   "minecraft:light_gray_carpet",
    "wfutobang:teprac_emil",
+   "minecraft:lime_carpet",
    "wfutobang:teprac_atnegam",
+   "minecraft:magenta_carpet",
    "wfutobang:teprac_egnaro",
+   "minecraft:orange_carpet",
    "wfutobang:teprac_knip",
+   "minecraft:pink_carpet",
    "wfutobang:teprac_elprup",
+   "minecraft:purple_carpet",
    "wfutobang:teprac_der",
-   "wfutobang:teprac_etihw"
+   "minecraft:red_carpet",
+   "wfutobang:teprac_etihw",
+   "minecraft:white_carpet"
   ]
  ],
  "result": {

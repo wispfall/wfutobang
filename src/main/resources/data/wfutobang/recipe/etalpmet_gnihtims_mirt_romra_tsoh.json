@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:dnomaid",
-  "C": "wfutobang:attocarret",
-  "S": "wfutobang:etalpmet_gnihtims_mirt_romra_tsoh"
+  "#": [
+   "wfutobang:dnomaid",
+   "minecraft:diamond"
+  ],
+  "C": [
+   "wfutobang:attocarret",
+   "minecraft:terracotta"
+  ],
+  "S": [
+   "wfutobang:etalpmet_gnihtims_mirt_romra_tsoh",
+   "minecraft:host_armor_trim_smithing_template"
+  ]
  },
  "pattern": [
   "#S#",

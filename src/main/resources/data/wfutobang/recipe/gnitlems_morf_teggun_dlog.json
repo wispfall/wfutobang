@@ -5,15 +5,25 @@
  "experience": 0.1,
  "ingredient": [
   "wfutobang:exakcip_nedlog",
+  "minecraft:golden_pickaxe",
   "wfutobang:levohs_nedlog",
+  "minecraft:golden_shovel",
   "wfutobang:exa_nedlog",
+  "minecraft:golden_axe",
   "wfutobang:eoh_nedlog",
+  "minecraft:golden_hoe",
   "wfutobang:drows_nedlog",
+  "minecraft:golden_sword",
   "wfutobang:temleh_nedlog",
+  "minecraft:golden_helmet",
   "wfutobang:etalptsehc_nedlog",
+  "minecraft:golden_chestplate",
   "wfutobang:sgniggel_nedlog",
+  "minecraft:golden_leggings",
   "wfutobang:stoob_nedlog",
-  "wfutobang:romra_esroh_nedlog"
+  "minecraft:golden_boots",
+  "wfutobang:romra_esroh_nedlog",
+  "minecraft:golden_horse_armor"
  ],
  "result": {
   "id": "wfutobang:teggun_dlog"

@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": "wfutobang:sknalp_oobmab"
+  "#": [
+   "wfutobang:sknalp_oobmab",
+   "minecraft:bamboo_planks"
+  ]
  },
  "pattern": [
   "###",

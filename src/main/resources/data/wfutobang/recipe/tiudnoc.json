@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:llehs_sulituan",
-  "X": "wfutobang:aes_eht_fo_traeh"
+  "#": [
+   "wfutobang:llehs_sulituan",
+   "minecraft:nautilus_shell"
+  ],
+  "X": [
+   "wfutobang:aes_eht_fo_traeh",
+   "minecraft:heart_of_the_sea"
+  ]
  },
  "pattern": [
   "###",

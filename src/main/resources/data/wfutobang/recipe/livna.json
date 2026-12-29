@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "I": "wfutobang:kcolb_nori",
-  "i": "wfutobang:togni_nori"
+  "I": [
+   "wfutobang:kcolb_nori",
+   "minecraft:iron_block"
+  ],
+  "i": [
+   "wfutobang:togni_nori",
+   "minecraft:iron_ingot"
+  ]
  },
  "pattern": [
   "III",

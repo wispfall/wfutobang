@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:gol_kao_krad_deppirts",
-  "X": "wfutobang:niahc_nori"
+  "#": [
+   "wfutobang:gol_kao_krad_deppirts",
+   "minecraft:stripped_dark_oak_log"
+  ],
+  "X": [
+   "wfutobang:niahc_nori",
+   "minecraft:iron_chain"
+  ]
  },
  "pattern": [
   "X X",

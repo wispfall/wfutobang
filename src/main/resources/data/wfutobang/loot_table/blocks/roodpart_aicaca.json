@@ -1,16 +1,21 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/roodpart_aicaca",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
      "name": "wfutobang:roodpart_aicaca"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/roodpart_aicaca"
 }

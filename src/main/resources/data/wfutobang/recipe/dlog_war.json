@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:kcolb_dlog_war"
+  [
+   "wfutobang:kcolb_dlog_war",
+   "minecraft:raw_gold_block"
+  ]
  ],
  "result": {
   "count": 9,

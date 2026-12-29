@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:bmocyenoh_morf_nretnal_reppoc_derehtaew_dexaw"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  },
+  "has_weathered_copper_lantern": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:weathered_copper_lantern",
+       "wfutobang:nretnal_reppoc_derehtaew"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_weathered_copper_lantern"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:bmocyenoh_morf_nretnal_reppoc_derehtaew_dexaw"
+  ]
+ }
+}

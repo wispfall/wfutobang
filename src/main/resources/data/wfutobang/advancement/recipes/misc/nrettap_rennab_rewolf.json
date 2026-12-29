@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_oxeye_daisy": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:oxeye_daisy",
+       "wfutobang:ysiad_eyexo"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:nrettap_rennab_rewolf"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_oxeye_daisy"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:nrettap_rennab_rewolf"
+  ]
+ }
+}

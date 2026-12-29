@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 1.0,
- "ingredient": "wfutobang:ero_dlareme",
+ "ingredient": [
+  "wfutobang:ero_dlareme",
+  "minecraft:emerald_ore"
+ ],
  "result": {
   "id": "wfutobang:dlareme"
  }

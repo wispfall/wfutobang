@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 0.1,
- "ingredient": "wfutobang:ero_laoc_etalspeed",
+ "ingredient": [
+  "wfutobang:ero_laoc_etalspeed",
+  "minecraft:deepslate_coal_ore"
+ ],
  "result": {
   "id": "wfutobang:laoc"
  }

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_log": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "#minecraft:dark_oak_logs",
+       "#wfutobang:sgol_kao_krad"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:sknalp_kao_krad"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_log"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:sknalp_kao_krad"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_paper": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:paper",
+       "wfutobang:repap"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:elbat_yhpargotrac"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_paper"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:elbat_yhpargotrac"
+  ]
+ }
+}

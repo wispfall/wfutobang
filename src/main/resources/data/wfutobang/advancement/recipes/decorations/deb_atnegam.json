@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_magenta_wool": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:magenta_wool",
+       "wfutobang:loow_atnegam"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:deb_atnegam"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_magenta_wool"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:deb_atnegam"
+  ]
+ }
+}

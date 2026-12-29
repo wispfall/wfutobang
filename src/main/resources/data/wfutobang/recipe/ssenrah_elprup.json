@@ -2,9 +2,18 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": "wfutobang:loow_elprup",
-  "G": "wfutobang:ssalg",
-  "L": "wfutobang:rehtael"
+  "#": [
+   "wfutobang:loow_elprup",
+   "minecraft:purple_wool"
+  ],
+  "G": [
+   "wfutobang:ssalg",
+   "minecraft:glass"
+  ],
+  "L": [
+   "wfutobang:rehtael",
+   "minecraft:leather"
+  ]
  },
  "pattern": [
   "LLL",

@@ -1,16 +1,30 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/dnats_gniwerb",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:copy_components",
+       "include": [
+        "minecraft:custom_name"
+       ],
+       "source": "block_entity"
+      }
+     ],
      "name": "wfutobang:dnats_gniwerb"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/dnats_gniwerb"
 }

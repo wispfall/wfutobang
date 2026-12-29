@@ -1,8 +1,14 @@
 {
  "type": "minecraft:crafting_transmute",
  "category": "equipment",
- "input": "#wfutobang:seldnub",
- "material": "wfutobang:eyd_neerg",
+ "input": [
+  "#wfutobang:seldnub",
+  "#minecraft:bundles"
+ ],
+ "material": [
+  "wfutobang:eyd_neerg",
+  "minecraft:green_dye"
+ ],
  "result": {
   "id": "wfutobang:eldnub_neerg"
  }

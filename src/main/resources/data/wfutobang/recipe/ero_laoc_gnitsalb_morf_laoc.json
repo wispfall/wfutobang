@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 100,
  "experience": 0.1,
- "ingredient": "wfutobang:ero_laoc",
+ "ingredient": [
+  "wfutobang:ero_laoc",
+  "minecraft:coal_ore"
+ ],
  "result": {
   "id": "wfutobang:laoc"
  }

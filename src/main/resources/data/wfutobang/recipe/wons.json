@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": "wfutobang:kcolb_wons"
+  "#": [
+   "wfutobang:kcolb_wons",
+   "minecraft:snow_block"
+  ]
  },
  "pattern": [
   "###"

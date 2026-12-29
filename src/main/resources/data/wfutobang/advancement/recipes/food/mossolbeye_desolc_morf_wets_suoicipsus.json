@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_closed_eyeblossom": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:closed_eyeblossom",
+       "wfutobang:mossolbeye_desolc"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:mossolbeye_desolc_morf_wets_suoicipsus"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_closed_eyeblossom"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:mossolbeye_desolc_morf_wets_suoicipsus"
+  ]
+ }
+}

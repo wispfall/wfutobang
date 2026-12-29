@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_deepslate_copper_ore": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:deepslate_copper_ore",
+       "wfutobang:ero_reppoc_etalspeed"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:ero_reppoc_etalspeed_gnitlems_morf_togni_reppoc"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_deepslate_copper_ore"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:ero_reppoc_etalspeed_gnitlems_morf_togni_reppoc"
+  ]
+ }
+}

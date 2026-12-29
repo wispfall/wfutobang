@@ -3,7 +3,10 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 0.7,
- "ingredient": "wfutobang:ero_reppoc_etalspeed",
+ "ingredient": [
+  "wfutobang:ero_reppoc_etalspeed",
+  "minecraft:deepslate_copper_ore"
+ ],
  "result": {
   "id": "wfutobang:togni_reppoc"
  }

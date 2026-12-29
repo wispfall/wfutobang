@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  "#wfutobang:sgol_ecurps"
+  [
+   "#wfutobang:sgol_ecurps",
+   "#minecraft:spruce_logs"
+  ]
  ],
  "result": {
   "count": 4,

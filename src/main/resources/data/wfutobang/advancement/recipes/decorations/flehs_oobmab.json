@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has_stripped_bamboo_block": {
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:stripped_bamboo_block",
+       "wfutobang:kcolb_oobmab_deppirts"
+      ]
+     }
+    ]
+   },
+   "trigger": "minecraft:inventory_changed"
+  },
+  "has_the_recipe": {
+   "conditions": {
+    "recipe": "wfutobang:flehs_oobmab"
+   },
+   "trigger": "minecraft:recipe_unlocked"
+  }
+ },
+ "requirements": [
+  [
+   "has_the_recipe",
+   "has_stripped_bamboo_block"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "wfutobang:flehs_oobmab"
+  ]
+ }
+}

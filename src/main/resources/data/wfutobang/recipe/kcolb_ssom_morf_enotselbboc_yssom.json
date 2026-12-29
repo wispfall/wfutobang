@@ -2,8 +2,14 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  "wfutobang:enotselbboc",
-  "wfutobang:kcolb_ssom"
+  [
+   "wfutobang:enotselbboc",
+   "minecraft:cobblestone"
+  ],
+  [
+   "wfutobang:kcolb_ssom",
+   "minecraft:moss_block"
+  ]
  ],
  "result": {
   "count": 1,

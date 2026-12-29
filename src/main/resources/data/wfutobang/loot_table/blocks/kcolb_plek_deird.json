@@ -1,16 +1,21 @@
 {
  "type": "minecraft:block",
- "random_sequence": "wfutobang:blocks/kcolb_plek_deird",
  "pools": [
   {
-   "rolls": 1,
-   "bonus_rolls": 0,
+   "bonus_rolls": 0.0,
+   "conditions": [
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
    "entries": [
     {
      "type": "minecraft:item",
      "name": "wfutobang:kcolb_plek_deird"
     }
-   ]
+   ],
+   "rolls": 1.0
   }
- ]
+ ],
+ "random_sequence": "wfutobang:blocks/kcolb_plek_deird"
 }

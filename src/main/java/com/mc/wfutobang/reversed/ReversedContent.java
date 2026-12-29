@@ -60,6 +60,7 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.Set;
 import java.util.function.Supplier;
 import java.util.function.ToIntFunction;
@@ -1106,6 +1107,8 @@ public final class ReversedContent {
         }
         BlockBehaviour.Properties props = copyBlockProps(twin);
         props.setId(ResourceKey.create(Registries.BLOCK, loc));
+        props.overrideLootTable(Optional.of(ResourceKey.create(Registries.LOOT_TABLE,   // 显式绑定：掉落自身
+                ResourceLocation.fromNamespaceAndPath(MODID, "blocks/" + id))));
         for (Constructor<?> c : sortedCtors(twin.getClass(), BlockBehaviour.Properties.class)) {
             Class<?>[] pts = c.getParameterTypes();
             Object[] args = new Object[pts.length];

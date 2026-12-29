@@ -2,7 +2,10 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  "wfutobang:enac_ragus"
+  [
+   "wfutobang:enac_ragus",
+   "minecraft:sugar_cane"
+  ]
  ],
  "result": {
   "count": 1,
