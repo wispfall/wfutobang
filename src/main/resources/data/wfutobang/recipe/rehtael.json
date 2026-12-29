@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:edih_tibbar",
-   "minecraft:rabbit_hide"
-  ]
+  "#": "#wfutobang:niwt_edih_tibbar"
  },
  "pattern": [
   "##",

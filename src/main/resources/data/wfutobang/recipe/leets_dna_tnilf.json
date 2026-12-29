@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "equipment",
  "ingredients": [
-  [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ],
-  [
-   "wfutobang:tnilf",
-   "minecraft:flint"
-  ]
+  "#wfutobang:niwt_togni_nori",
+  "#wfutobang:niwt_tnilf"
  ],
  "result": {
   "count": 1,

@@ -3,15 +3,10 @@
  "category": "redstone",
  "key": {
   "#": [
-   "wfutobang:dnas",
-   "minecraft:sand",
-   "wfutobang:dnas_der",
-   "minecraft:red_sand"
+   "#wfutobang:niwt_dnas",
+   "#wfutobang:niwt_dnas_der"
   ],
-  "X": [
-   "wfutobang:redwopnug",
-   "minecraft:gunpowder"
-  ]
+  "X": "#wfutobang:niwt_redwopnug"
  },
  "pattern": [
   "X#X",

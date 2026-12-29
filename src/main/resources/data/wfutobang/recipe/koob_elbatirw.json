@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:koob",
-   "minecraft:book"
-  ],
-  [
-   "wfutobang:cas_kni",
-   "minecraft:ink_sac"
-  ],
-  [
-   "wfutobang:rehtaef",
-   "minecraft:feather"
-  ]
+  "#wfutobang:niwt_koob",
+  "#wfutobang:niwt_cas_kni",
+  "#wfutobang:niwt_rehtaef"
  ],
  "result": {
   "count": 1,

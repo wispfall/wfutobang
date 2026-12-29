@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:loow_yarg",
-   "minecraft:gray_wool"
-  ],
-  "X": [
-   "#wfutobang:sknalp",
-   "#minecraft:planks"
-  ]
+  "#": "#wfutobang:niwt_loow_yarg",
+  "X": "#wfutobang:sknalp"
  },
  "pattern": [
   "###",

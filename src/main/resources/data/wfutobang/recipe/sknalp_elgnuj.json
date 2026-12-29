@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  [
-   "#wfutobang:sgol_elgnuj",
-   "#minecraft:jungle_logs"
-  ]
+  "#wfutobang:sgol_elgnuj"
  ],
  "result": {
   "count": 4,

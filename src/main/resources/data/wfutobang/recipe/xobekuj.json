@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "#wfutobang:sknalp",
-   "#minecraft:planks"
-  ],
-  "X": [
-   "wfutobang:dnomaid",
-   "minecraft:diamond"
-  ]
+  "#": "#wfutobang:sknalp",
+  "X": "#wfutobang:niwt_dnomaid"
  },
  "pattern": [
   "###",

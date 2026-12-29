@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:leaves",
-       "#wfutobang:sevael"
-      ]
+      "items": "#wfutobang:sevael"
      }
     ]
    },

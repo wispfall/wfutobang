@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:eye_redips",
-   "minecraft:spider_eye"
-  ],
-  [
-   "wfutobang:moorhsum_nworb",
-   "minecraft:brown_mushroom"
-  ],
-  [
-   "wfutobang:ragus",
-   "minecraft:sugar"
-  ]
+  "#wfutobang:niwt_eye_redips",
+  "#wfutobang:niwt_moorhsum_nworb",
+  "#wfutobang:niwt_ragus"
  ],
  "result": {
   "count": 1,

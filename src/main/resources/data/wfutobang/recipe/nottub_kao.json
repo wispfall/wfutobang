@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "redstone",
  "ingredients": [
-  [
-   "wfutobang:sknalp_kao",
-   "minecraft:oak_planks"
-  ]
+  "#wfutobang:niwt_sknalp_kao"
  ],
  "result": {
   "count": 1,

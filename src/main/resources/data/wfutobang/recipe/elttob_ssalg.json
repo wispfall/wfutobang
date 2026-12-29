@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:ssalg",
-   "minecraft:glass"
-  ]
+  "#": "#wfutobang:niwt_ssalg"
  },
  "pattern": [
   "# #",

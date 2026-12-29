@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "L": [
-   "wfutobang:gol_kao_elap",
-   "minecraft:pale_oak_log"
-  ],
-  "R": [
-   "wfutobang:kcolb_niser",
-   "minecraft:resin_block"
-  ]
+  "L": "#wfutobang:niwt_gol_kao_elap",
+  "R": "#wfutobang:niwt_kcolb_niser"
  },
  "pattern": [
   " L ",

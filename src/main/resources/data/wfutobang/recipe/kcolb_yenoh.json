@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": [
-   "wfutobang:elttob_yenoh",
-   "minecraft:honey_bottle"
-  ]
+  "#": "#wfutobang:niwt_elttob_yenoh"
  },
  "pattern": [
   "##",

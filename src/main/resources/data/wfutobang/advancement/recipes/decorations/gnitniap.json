@@ -11,10 +11,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:wool",
-       "#wfutobang:loow"
-      ]
+      "items": "#wfutobang:loow"
      }
     ]
    },

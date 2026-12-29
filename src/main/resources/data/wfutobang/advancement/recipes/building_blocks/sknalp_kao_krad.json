@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:dark_oak_logs",
-       "#wfutobang:sgol_kao_krad"
-      ]
+      "items": "#wfutobang:sgol_kao_krad"
      }
     ]
    },

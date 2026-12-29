@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  [
-   "wfutobang:dum",
-   "minecraft:mud"
-  ],
-  [
-   "wfutobang:taehw",
-   "minecraft:wheat"
-  ]
+  "#wfutobang:niwt_dum",
+  "#wfutobang:niwt_taehw"
  ],
  "result": {
   "count": 1,

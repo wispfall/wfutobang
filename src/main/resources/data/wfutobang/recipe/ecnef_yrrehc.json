@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ],
-  "W": [
-   "wfutobang:sknalp_yrrehc",
-   "minecraft:cherry_planks"
-  ]
+  "#": "#wfutobang:niwt_kcits",
+  "W": "#wfutobang:niwt_sknalp_yrrehc"
  },
  "pattern": [
   "W#W",

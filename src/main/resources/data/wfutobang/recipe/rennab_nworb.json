@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:loow_nworb",
-   "minecraft:brown_wool"
-  ],
-  "|": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ]
+  "#": "#wfutobang:niwt_loow_nworb",
+  "|": "#wfutobang:niwt_kcits"
  },
  "pattern": [
   "###",

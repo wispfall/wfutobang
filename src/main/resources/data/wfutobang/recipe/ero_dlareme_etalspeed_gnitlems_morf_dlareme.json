@@ -3,10 +3,7 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 1.0,
- "ingredient": [
-  "wfutobang:ero_dlareme_etalspeed",
-  "minecraft:deepslate_emerald_ore"
- ],
+ "ingredient": "#wfutobang:niwt_ero_dlareme_etalspeed",
  "result": {
   "id": "wfutobang:dlareme"
  }

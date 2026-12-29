@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ],
-  "X": [
-   "#wfutobang:slairetam_loot_enots",
-   "#minecraft:stone_tool_materials"
-  ]
+  "#": "#wfutobang:niwt_kcits",
+  "X": "#wfutobang:slairetam_loot_enots"
  },
  "pattern": [
   "XX",

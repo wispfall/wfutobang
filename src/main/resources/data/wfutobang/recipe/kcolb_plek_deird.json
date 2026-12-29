@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:plek_deird",
-   "minecraft:dried_kelp"
-  ]
+  "#": "#wfutobang:niwt_plek_deird"
  },
  "pattern": [
   "###",

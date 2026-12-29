@@ -3,10 +3,7 @@
  "category": "food",
  "cookingtime": 100,
  "experience": 0.35,
- "ingredient": [
-  "wfutobang:feeb",
-  "minecraft:beef"
- ],
+ "ingredient": "#wfutobang:niwt_feeb",
  "result": {
   "id": "wfutobang:feeb_dekooc"
  }

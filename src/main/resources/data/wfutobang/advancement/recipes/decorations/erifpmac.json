@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:coals",
-       "#wfutobang:slaoc"
-      ]
+      "items": "#wfutobang:slaoc"
      }
     ]
    },

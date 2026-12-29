@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:hsub_esor",
-   "minecraft:rose_bush"
-  ]
+  "#wfutobang:niwt_hsub_esor"
  ],
  "result": {
   "count": 2,

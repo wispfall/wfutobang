@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:stone_bricks",
-       "#wfutobang:skcirb_enots"
-      ]
+      "items": "#wfutobang:skcirb_enots"
      }
     ]
    },

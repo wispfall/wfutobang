@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:jungle_logs",
-       "#wfutobang:sgol_elgnuj"
-      ]
+      "items": "#wfutobang:sgol_elgnuj"
      }
     ]
    },

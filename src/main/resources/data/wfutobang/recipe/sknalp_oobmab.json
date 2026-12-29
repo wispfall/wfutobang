@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  [
-   "#wfutobang:skcolb_oobmab",
-   "#minecraft:bamboo_blocks"
-  ]
+  "#wfutobang:skcolb_oobmab"
  ],
  "result": {
   "count": 2,

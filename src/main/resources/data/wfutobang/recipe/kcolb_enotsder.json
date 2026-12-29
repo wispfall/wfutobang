@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": [
-   "wfutobang:enotsder",
-   "minecraft:redstone"
-  ]
+  "#": "#wfutobang:niwt_enotsder"
  },
  "pattern": [
   "###",

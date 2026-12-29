@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:repap",
-   "minecraft:paper"
-  ],
-  [
-   "wfutobang:daeh_repeerc",
-   "minecraft:creeper_head"
-  ]
+  "#wfutobang:niwt_repap",
+  "#wfutobang:niwt_daeh_repeerc"
  ],
  "result": {
   "count": 1,

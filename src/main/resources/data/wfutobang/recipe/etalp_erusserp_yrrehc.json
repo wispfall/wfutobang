@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": [
-   "wfutobang:sknalp_yrrehc",
-   "minecraft:cherry_planks"
-  ]
+  "#": "#wfutobang:niwt_sknalp_yrrehc"
  },
  "pattern": [
   "##"

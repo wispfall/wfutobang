@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:oobmab",
-   "minecraft:bamboo"
-  ]
+  "#": "#wfutobang:niwt_oobmab"
  },
  "pattern": [
   "#",

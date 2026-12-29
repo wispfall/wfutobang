@@ -9,6 +9,15 @@
   "wfutobang:kcolb_ssom",
   "wfutobang:kcolb_ssom_elap",
   "wfutobang:dum",
-  "wfutobang:stoor_evorgnam_yddum"
+  "wfutobang:stoor_evorgnam_yddum",
+  "minecraft:grass_block",
+  "minecraft:podzol",
+  "minecraft:coarse_dirt",
+  "minecraft:mycelium",
+  "minecraft:rooted_dirt",
+  "minecraft:moss_block",
+  "minecraft:pale_moss_block",
+  "minecraft:mud",
+  "minecraft:muddy_mangrove_roots"
  ]
 }

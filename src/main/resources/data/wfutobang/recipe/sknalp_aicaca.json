@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  [
-   "#wfutobang:sgol_aicaca",
-   "#minecraft:acacia_logs"
-  ]
+  "#wfutobang:sgol_aicaca"
  ],
  "result": {
   "count": 4,

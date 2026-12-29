@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:taehw",
-   "minecraft:wheat"
-  ]
+  "#": "#wfutobang:niwt_taehw"
  },
  "pattern": [
   "###"

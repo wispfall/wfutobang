@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:teggun_dlog",
-   "minecraft:gold_nugget"
-  ],
-  "X": [
-   "wfutobang:ecils_nolem",
-   "minecraft:melon_slice"
-  ]
+  "#": "#wfutobang:niwt_teggun_dlog",
+  "X": "#wfutobang:niwt_ecils_nolem"
  },
  "pattern": [
   "###",

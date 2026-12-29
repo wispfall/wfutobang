@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:kcolb_oobmab_deppirts",
-   "minecraft:stripped_bamboo_block"
-  ]
+  "#": "#wfutobang:niwt_kcolb_oobmab_deppirts"
  },
  "pattern": [
   "###",

@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  [
-   "#wfutobang:sgol_hcrib",
-   "#minecraft:birch_logs"
-  ]
+  "#wfutobang:sgol_hcrib"
  ],
  "result": {
   "count": 4,

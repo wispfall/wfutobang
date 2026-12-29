@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:eyd_eulb",
-   "minecraft:blue_dye"
-  ],
-  [
-   "wfutobang:eyd_der",
-   "minecraft:red_dye"
-  ],
-  [
-   "wfutobang:eyd_knip",
-   "minecraft:pink_dye"
-  ]
+  "#wfutobang:niwt_eyd_eulb",
+  "#wfutobang:niwt_eyd_der",
+  "#wfutobang:niwt_eyd_knip"
  ],
  "result": {
   "count": 3,

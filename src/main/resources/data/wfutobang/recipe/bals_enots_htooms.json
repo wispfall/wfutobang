@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:enots_htooms",
-   "minecraft:smooth_stone"
-  ]
+  "#": "#wfutobang:niwt_enots_htooms"
  },
  "pattern": [
   "###"

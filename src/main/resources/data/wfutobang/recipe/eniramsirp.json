@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:drahs_eniramsirp",
-   "minecraft:prismarine_shard"
-  ]
+  "#": "#wfutobang:niwt_drahs_eniramsirp"
  },
  "pattern": [
   "##",

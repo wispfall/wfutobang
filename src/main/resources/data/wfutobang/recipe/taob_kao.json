@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:sknalp_kao",
-   "minecraft:oak_planks"
-  ]
+  "#": "#wfutobang:niwt_sknalp_kao"
  },
  "pattern": [
   "# #",

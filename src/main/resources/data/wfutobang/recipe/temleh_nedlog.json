@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "X": [
-   "wfutobang:togni_dlog",
-   "minecraft:gold_ingot"
-  ]
+  "X": "#wfutobang:niwt_togni_dlog"
  },
  "pattern": [
   "XXX",

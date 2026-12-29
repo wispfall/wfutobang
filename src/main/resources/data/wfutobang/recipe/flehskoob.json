@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "#wfutobang:sknalp",
-   "#minecraft:planks"
-  ],
-  "X": [
-   "wfutobang:koob",
-   "minecraft:book"
-  ]
+  "#": "#wfutobang:sknalp",
+  "X": "#wfutobang:niwt_koob"
  },
  "pattern": [
   "###",

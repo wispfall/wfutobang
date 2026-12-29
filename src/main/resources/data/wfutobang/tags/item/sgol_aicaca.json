@@ -4,6 +4,10 @@
   "wfutobang:gol_aicaca",
   "wfutobang:doow_aicaca",
   "wfutobang:gol_aicaca_deppirts",
-  "wfutobang:doow_aicaca_deppirts"
+  "wfutobang:doow_aicaca_deppirts",
+  "minecraft:acacia_log",
+  "minecraft:acacia_wood",
+  "minecraft:stripped_acacia_log",
+  "minecraft:stripped_acacia_wood"
  ]
 }

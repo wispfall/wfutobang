@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:tsehc",
-   "minecraft:chest"
-  ],
-  [
-   "wfutobang:tfar_oobmab",
-   "minecraft:bamboo_raft"
-  ]
+  "#wfutobang:niwt_tsehc",
+  "#wfutobang:niwt_tfar_oobmab"
  ],
  "result": {
   "count": 1,

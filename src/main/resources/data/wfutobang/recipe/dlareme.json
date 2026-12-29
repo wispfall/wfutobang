@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:kcolb_dlareme",
-   "minecraft:emerald_block"
-  ]
+  "#wfutobang:niwt_kcolb_dlareme"
  ],
  "result": {
   "count": 9,

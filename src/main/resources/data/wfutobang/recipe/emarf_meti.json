@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ],
-  "X": [
-   "wfutobang:rehtael",
-   "minecraft:leather"
-  ]
+  "#": "#wfutobang:niwt_kcits",
+  "X": "#wfutobang:niwt_rehtael"
  },
  "pattern": [
   "###",

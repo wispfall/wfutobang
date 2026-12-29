@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:kcirb",
-   "minecraft:brick"
-  ]
+  "#": "#wfutobang:niwt_kcirb"
  },
  "pattern": [
   "##",

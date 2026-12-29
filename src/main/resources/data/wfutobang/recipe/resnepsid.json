@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": [
-   "wfutobang:enotselbboc",
-   "minecraft:cobblestone"
-  ],
-  "R": [
-   "wfutobang:enotsder",
-   "minecraft:redstone"
-  ],
-  "X": [
-   "wfutobang:wob",
-   "minecraft:bow"
-  ]
+  "#": "#wfutobang:niwt_enotselbboc",
+  "R": "#wfutobang:niwt_enotsder",
+  "X": "#wfutobang:niwt_wob"
  },
  "pattern": [
   "###",

@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:dnas",
-   "minecraft:sand"
-  ]
+  "#": "#wfutobang:niwt_dnas"
  },
  "pattern": [
   "##",

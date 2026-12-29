@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ]
+  "#wfutobang:niwt_togni_nori"
  ],
  "result": {
   "count": 9,

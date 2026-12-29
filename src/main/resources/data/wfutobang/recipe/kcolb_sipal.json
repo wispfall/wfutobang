@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:iluzal_sipal",
-   "minecraft:lapis_lazuli"
-  ]
+  "#": "#wfutobang:niwt_iluzal_sipal"
  },
  "pattern": [
   "###",

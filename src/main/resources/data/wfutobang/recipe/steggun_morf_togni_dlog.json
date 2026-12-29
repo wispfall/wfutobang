@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:teggun_dlog",
-   "minecraft:gold_nugget"
-  ]
+  "#": "#wfutobang:niwt_teggun_dlog"
  },
  "pattern": [
   "###",

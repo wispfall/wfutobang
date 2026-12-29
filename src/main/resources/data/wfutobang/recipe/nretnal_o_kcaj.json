@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "A": [
-   "wfutobang:nikpmup_devrac",
-   "minecraft:carved_pumpkin"
-  ],
-  "B": [
-   "wfutobang:hcrot",
-   "minecraft:torch"
-  ]
+  "A": "#wfutobang:niwt_nikpmup_devrac",
+  "B": "#wfutobang:niwt_hcrot"
  },
  "pattern": [
   "A",

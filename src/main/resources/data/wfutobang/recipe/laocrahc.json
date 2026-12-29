@@ -3,10 +3,7 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 0.15,
- "ingredient": [
-  "#wfutobang:nrub_taht_sgol",
-  "#minecraft:logs_that_burn"
- ],
+ "ingredient": "#wfutobang:nrub_taht_sgol",
  "result": {
   "id": "wfutobang:laocrahc"
  }

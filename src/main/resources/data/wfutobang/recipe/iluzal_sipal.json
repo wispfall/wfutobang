@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:kcolb_sipal",
-   "minecraft:lapis_block"
-  ]
+  "#wfutobang:niwt_kcolb_sipal"
  ],
  "result": {
   "count": 9,

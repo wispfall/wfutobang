@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:kcolb_emils",
-   "minecraft:slime_block"
-  ]
+  "#wfutobang:niwt_kcolb_emils"
  ],
  "result": {
   "count": 9,

@@ -1,6 +1,7 @@
 {
  "replace": false,
  "values": [
-  "wfutobang:dnas_luos"
+  "wfutobang:dnas_luos",
+  "minecraft:soul_sand"
  ]
 }

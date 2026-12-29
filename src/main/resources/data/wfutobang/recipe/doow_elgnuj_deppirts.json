@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:gol_elgnuj_deppirts",
-   "minecraft:stripped_jungle_log"
-  ]
+  "#": "#wfutobang:niwt_gol_elgnuj_deppirts"
  },
  "pattern": [
   "##",

@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:bals_kcirb_enots",
-   "minecraft:stone_brick_slab"
-  ]
+  "#": "#wfutobang:niwt_bals_kcirb_enots"
  },
  "pattern": [
   "#",

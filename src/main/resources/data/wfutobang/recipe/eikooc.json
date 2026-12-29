@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:taehw",
-   "minecraft:wheat"
-  ],
-  "X": [
-   "wfutobang:snaeb_aococ",
-   "minecraft:cocoa_beans"
-  ]
+  "#": "#wfutobang:niwt_taehw",
+  "X": "#wfutobang:niwt_snaeb_aococ"
  },
  "pattern": [
   "#X#"

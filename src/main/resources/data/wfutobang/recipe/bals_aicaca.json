@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:sknalp_aicaca",
-   "minecraft:acacia_planks"
-  ]
+  "#": "#wfutobang:niwt_sknalp_aicaca"
  },
  "pattern": [
   "###"

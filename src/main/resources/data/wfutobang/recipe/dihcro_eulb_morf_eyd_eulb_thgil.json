@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:dihcro_eulb",
-   "minecraft:blue_orchid"
-  ]
+  "#wfutobang:niwt_dihcro_eulb"
  ],
  "result": {
   "count": 1,

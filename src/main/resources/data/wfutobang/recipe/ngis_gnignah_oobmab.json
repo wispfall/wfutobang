@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:kcolb_oobmab_deppirts",
-   "minecraft:stripped_bamboo_block"
-  ],
-  "X": [
-   "wfutobang:niahc_nori",
-   "minecraft:iron_chain"
-  ]
+  "#": "#wfutobang:niwt_kcolb_oobmab_deppirts",
+  "X": "#wfutobang:niwt_niahc_nori"
  },
  "pattern": [
   "X X",

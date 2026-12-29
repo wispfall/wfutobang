@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ],
-  "X": [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ]
+  "#": "#wfutobang:niwt_kcits",
+  "X": "#wfutobang:niwt_togni_nori"
  },
  "pattern": [
   "X X",

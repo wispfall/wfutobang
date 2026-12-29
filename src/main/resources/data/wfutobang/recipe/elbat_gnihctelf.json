@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "#wfutobang:sknalp",
-   "#minecraft:planks"
-  ],
-  "@": [
-   "wfutobang:tnilf",
-   "minecraft:flint"
-  ]
+  "#": "#wfutobang:sknalp",
+  "@": "#wfutobang:niwt_tnilf"
  },
  "pattern": [
   "@@",

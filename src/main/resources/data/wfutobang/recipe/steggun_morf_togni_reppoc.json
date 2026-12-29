@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:teggun_reppoc",
-   "minecraft:copper_nugget"
-  ]
+  "#": "#wfutobang:niwt_teggun_reppoc"
  },
  "pattern": [
   "###",

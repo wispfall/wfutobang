@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:dlog_war",
-   "minecraft:raw_gold"
-  ]
+  "#": "#wfutobang:niwt_dlog_war"
  },
  "pattern": [
   "###",

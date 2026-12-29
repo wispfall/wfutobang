@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ],
-  "X": [
-   "wfutobang:rehtael",
-   "minecraft:leather"
-  ]
+  "#": "#wfutobang:niwt_togni_nori",
+  "X": "#wfutobang:niwt_rehtael"
  },
  "pattern": [
   " X ",

@@ -4,6 +4,10 @@
   "wfutobang:gol_elgnuj",
   "wfutobang:doow_elgnuj",
   "wfutobang:gol_elgnuj_deppirts",
-  "wfutobang:doow_elgnuj_deppirts"
+  "wfutobang:doow_elgnuj_deppirts",
+  "minecraft:jungle_log",
+  "minecraft:jungle_wood",
+  "minecraft:stripped_jungle_log",
+  "minecraft:stripped_jungle_wood"
  ]
 }

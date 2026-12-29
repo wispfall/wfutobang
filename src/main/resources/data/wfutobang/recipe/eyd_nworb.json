@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:snaeb_aococ",
-   "minecraft:cocoa_beans"
-  ]
+  "#wfutobang:niwt_snaeb_aococ"
  ],
  "result": {
   "count": 1,

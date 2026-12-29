@@ -11,10 +11,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:wooden_slabs",
-       "#wfutobang:sbals_nedoow"
-      ]
+      "items": "#wfutobang:sbals_nedoow"
      }
     ]
    },

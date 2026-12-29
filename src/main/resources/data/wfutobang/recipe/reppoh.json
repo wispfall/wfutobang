@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "C": [
-   "wfutobang:tsehc",
-   "minecraft:chest"
-  ],
-  "I": [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ]
+  "C": "#wfutobang:niwt_tsehc",
+  "I": "#wfutobang:niwt_togni_nori"
  },
  "pattern": [
   "I I",

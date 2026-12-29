@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:teulb_eruza",
-   "minecraft:azure_bluet"
-  ]
+  "#wfutobang:niwt_teulb_eruza"
  ],
  "result": {
   "count": 1,

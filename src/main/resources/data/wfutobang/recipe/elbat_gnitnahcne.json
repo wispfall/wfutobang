@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:naidisbo",
-   "minecraft:obsidian"
-  ],
-  "B": [
-   "wfutobang:koob",
-   "minecraft:book"
-  ],
-  "D": [
-   "wfutobang:dnomaid",
-   "minecraft:diamond"
-  ]
+  "#": "#wfutobang:niwt_naidisbo",
+  "B": "#wfutobang:niwt_koob",
+  "D": "#wfutobang:niwt_dnomaid"
  },
  "pattern": [
   " B ",

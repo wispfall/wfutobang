@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:reppoh",
-   "minecraft:hopper"
-  ],
-  [
-   "wfutobang:tracenim",
-   "minecraft:minecart"
-  ]
+  "#wfutobang:niwt_reppoh",
+  "#wfutobang:niwt_tracenim"
  ],
  "result": {
   "count": 1,

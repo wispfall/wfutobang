@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:cas_kni",
-   "minecraft:ink_sac"
-  ]
+  "#wfutobang:niwt_cas_kni"
  ],
  "result": {
   "count": 1,

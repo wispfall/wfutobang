@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:dor_ezeerb",
-   "minecraft:breeze_rod"
-  ]
+  "#wfutobang:niwt_dor_ezeerb"
  ],
  "result": {
   "count": 4,

@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:pilut_etihw",
-   "minecraft:white_tulip"
-  ]
+  "#wfutobang:niwt_pilut_etihw"
  ],
  "result": {
   "count": 1,

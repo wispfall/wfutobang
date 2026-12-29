@@ -4,6 +4,10 @@
   "wfutobang:gol_ecurps",
   "wfutobang:doow_ecurps",
   "wfutobang:gol_ecurps_deppirts",
-  "wfutobang:doow_ecurps_deppirts"
+  "wfutobang:doow_ecurps_deppirts",
+  "minecraft:spruce_log",
+  "minecraft:spruce_wood",
+  "minecraft:stripped_spruce_log",
+  "minecraft:stripped_spruce_wood"
  ]
 }

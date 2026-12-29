@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:repap",
-   "minecraft:paper"
-  ],
-  "X": [
-   "wfutobang:ssapmoc",
-   "minecraft:compass"
-  ]
+  "#": "#wfutobang:niwt_repap",
+  "X": "#wfutobang:niwt_ssapmoc"
  },
  "pattern": [
   "###",

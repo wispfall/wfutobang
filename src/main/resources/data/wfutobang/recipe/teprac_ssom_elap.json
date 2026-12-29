@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:kcolb_ssom_elap",
-   "minecraft:pale_moss_block"
-  ]
+  "#": "#wfutobang:niwt_kcolb_ssom_elap"
  },
  "pattern": [
   "##"

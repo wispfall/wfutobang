@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "redstone",
  "ingredients": [
-  [
-   "wfutobang:sknalp_yrrehc",
-   "minecraft:cherry_planks"
-  ]
+  "#wfutobang:niwt_sknalp_yrrehc"
  ],
  "result": {
   "count": 1,

@@ -3,10 +3,7 @@
  "category": "blocks",
  "cookingtime": 200,
  "experience": 0.1,
- "ingredient": [
-  "#wfutobang:sevael",
-  "#minecraft:leaves"
- ],
+ "ingredient": "#wfutobang:sevael",
  "result": {
   "id": "wfutobang:rettil_fael"
  }

@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:yellav_eht_fo_ylil",
-   "minecraft:lily_of_the_valley"
-  ]
+  "#wfutobang:niwt_yellav_eht_fo_ylil"
  ],
  "result": {
   "count": 1,

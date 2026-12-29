@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "H": [
-   "wfutobang:bmocyenoh",
-   "minecraft:honeycomb"
-  ],
-  "S": [
-   "wfutobang:gnirts",
-   "minecraft:string"
-  ]
+  "H": "#wfutobang:niwt_bmocyenoh",
+  "S": "#wfutobang:niwt_gnirts"
  },
  "pattern": [
   "S",

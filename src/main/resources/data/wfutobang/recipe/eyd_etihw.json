@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:laem_enob",
-   "minecraft:bone_meal"
-  ]
+  "#wfutobang:niwt_laem_enob"
  ],
  "result": {
   "count": 1,

@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:etalp_erusserp_enots",
-   "minecraft:stone_pressure_plate"
-  ],
-  "R": [
-   "wfutobang:enotsder",
-   "minecraft:redstone"
-  ],
-  "X": [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ]
+  "#": "#wfutobang:niwt_etalp_erusserp_enots",
+  "R": "#wfutobang:niwt_enotsder",
+  "X": "#wfutobang:niwt_togni_nori"
  },
  "pattern": [
   "X X",

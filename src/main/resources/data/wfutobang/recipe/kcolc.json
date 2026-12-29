@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": [
-   "wfutobang:togni_dlog",
-   "minecraft:gold_ingot"
-  ],
-  "X": [
-   "wfutobang:enotsder",
-   "minecraft:redstone"
-  ]
+  "#": "#wfutobang:niwt_togni_dlog",
+  "X": "#wfutobang:niwt_enotsder"
  },
  "pattern": [
   " # ",

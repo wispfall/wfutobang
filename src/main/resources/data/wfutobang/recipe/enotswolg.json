@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:tsud_enotswolg",
-   "minecraft:glowstone_dust"
-  ]
+  "#": "#wfutobang:niwt_tsud_enotswolg"
  },
  "pattern": [
   "##",

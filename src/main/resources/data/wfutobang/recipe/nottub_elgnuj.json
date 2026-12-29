@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "redstone",
  "ingredients": [
-  [
-   "wfutobang:sknalp_elgnuj",
-   "minecraft:jungle_planks"
-  ]
+  "#wfutobang:niwt_sknalp_elgnuj"
  ],
  "result": {
   "count": 1,

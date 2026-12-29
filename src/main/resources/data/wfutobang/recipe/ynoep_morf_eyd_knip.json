@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:ynoep",
-   "minecraft:peony"
-  ]
+  "#wfutobang:niwt_ynoep"
  ],
  "result": {
   "count": 2,

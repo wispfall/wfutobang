@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:pmulc_niser",
-   "minecraft:resin_clump"
-  ]
+  "#": "#wfutobang:niwt_pmulc_niser"
  },
  "pattern": [
   "###",

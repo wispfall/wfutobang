@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "I": [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ],
-  "N": [
-   "wfutobang:teggun_nori",
-   "minecraft:iron_nugget"
-  ]
+  "I": "#wfutobang:niwt_togni_nori",
+  "N": "#wfutobang:niwt_teggun_nori"
  },
  "pattern": [
   "N",

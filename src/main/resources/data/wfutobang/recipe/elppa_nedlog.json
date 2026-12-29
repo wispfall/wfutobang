@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:togni_dlog",
-   "minecraft:gold_ingot"
-  ],
-  "X": [
-   "wfutobang:elppa",
-   "minecraft:apple"
-  ]
+  "#": "#wfutobang:niwt_togni_dlog",
+  "X": "#wfutobang:niwt_elppa"
  },
  "pattern": [
   "###",

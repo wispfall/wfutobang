@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "#wfutobang:slairetam_gnitfarc_enots",
-   "#minecraft:stone_crafting_materials"
-  ]
+  "#": "#wfutobang:slairetam_gnitfarc_enots"
  },
  "pattern": [
   "###",

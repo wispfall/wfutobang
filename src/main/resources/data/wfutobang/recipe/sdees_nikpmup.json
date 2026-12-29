@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:nikpmup",
-   "minecraft:pumpkin"
-  ]
+  "#wfutobang:niwt_nikpmup"
  ],
  "result": {
   "count": 4,

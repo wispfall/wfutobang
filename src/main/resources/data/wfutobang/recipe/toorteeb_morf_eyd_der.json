@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:toorteeb",
-   "minecraft:beetroot"
-  ]
+  "#wfutobang:niwt_toorteeb"
  ],
  "result": {
   "count": 1,

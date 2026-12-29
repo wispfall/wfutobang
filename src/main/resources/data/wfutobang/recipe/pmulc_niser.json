@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:kcolb_niser",
-   "minecraft:resin_block"
-  ]
+  "#wfutobang:niwt_kcolb_niser"
  ],
  "result": {
   "count": 9,

@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:dor_gnihsif",
-   "minecraft:fishing_rod"
-  ],
-  "X": [
-   "wfutobang:torrac",
-   "minecraft:carrot"
-  ]
+  "#": "#wfutobang:niwt_dor_gnihsif",
+  "X": "#wfutobang:niwt_torrac"
  },
  "pattern": [
   "# ",

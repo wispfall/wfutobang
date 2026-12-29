@@ -2,6 +2,8 @@
  "replace": false,
  "values": [
   "wfutobang:kcolb_oobmab",
-  "wfutobang:kcolb_oobmab_deppirts"
+  "wfutobang:kcolb_oobmab_deppirts",
+  "minecraft:bamboo_block",
+  "minecraft:stripped_bamboo_block"
  ]
 }

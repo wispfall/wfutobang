@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:dum_dekcap",
-   "minecraft:packed_mud"
-  ]
+  "#": "#wfutobang:niwt_dum_dekcap"
  },
  "pattern": [
   "##",

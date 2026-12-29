@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:loow_yarg_thgil",
-   "minecraft:light_gray_wool"
-  ]
+  "#": "#wfutobang:niwt_loow_yarg_thgil"
  },
  "pattern": [
   "##"

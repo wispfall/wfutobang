@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:enob",
-   "minecraft:bone"
-  ]
+  "#wfutobang:niwt_enob"
  ],
  "result": {
   "count": 3,

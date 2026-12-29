@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:stone_crafting_materials",
-       "#wfutobang:slairetam_gnitfarc_enots"
-      ]
+      "items": "#wfutobang:slairetam_gnitfarc_enots"
      }
     ]
    },

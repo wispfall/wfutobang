@@ -3,10 +3,7 @@
  "category": "misc",
  "cookingtime": 100,
  "experience": 1.0,
- "ingredient": [
-  "wfutobang:dlog_war",
-  "minecraft:raw_gold"
- ],
+ "ingredient": "#wfutobang:niwt_dlog_war",
  "result": {
   "id": "wfutobang:togni_dlog"
  }

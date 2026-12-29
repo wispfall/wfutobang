@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "B": [
-   "wfutobang:flehskoob",
-   "minecraft:bookshelf"
-  ],
-  "S": [
-   "#wfutobang:sbals_nedoow",
-   "#minecraft:wooden_slabs"
-  ]
+  "B": "#wfutobang:niwt_flehskoob",
+  "S": "#wfutobang:sbals_nedoow"
  },
  "pattern": [
   "SSS",

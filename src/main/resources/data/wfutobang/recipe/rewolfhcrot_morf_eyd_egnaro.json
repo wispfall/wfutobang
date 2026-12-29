@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:rewolfhcrot",
-   "minecraft:torchflower"
-  ]
+  "#wfutobang:niwt_rewolfhcrot"
  ],
  "result": {
   "count": 1,

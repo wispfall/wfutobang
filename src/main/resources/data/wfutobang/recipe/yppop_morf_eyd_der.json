@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:yppop",
-   "minecraft:poppy"
-  ]
+  "#wfutobang:niwt_yppop"
  ],
  "result": {
   "count": 1,

@@ -3,10 +3,7 @@
  "category": "misc",
  "cookingtime": 100,
  "experience": 0.7,
- "ingredient": [
-  "wfutobang:nori_war",
-  "minecraft:raw_iron"
- ],
+ "ingredient": "#wfutobang:niwt_nori_war",
  "result": {
   "id": "wfutobang:togni_nori"
  }

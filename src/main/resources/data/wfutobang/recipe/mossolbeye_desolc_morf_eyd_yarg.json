@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:mossolbeye_desolc",
-   "minecraft:closed_eyeblossom"
-  ]
+  "#wfutobang:niwt_mossolbeye_desolc"
  ],
  "result": {
   "count": 1,

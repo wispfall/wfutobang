@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:acacia_logs",
-       "#wfutobang:sgol_aicaca"
-      ]
+      "items": "#wfutobang:sgol_aicaca"
      }
     ]
    },

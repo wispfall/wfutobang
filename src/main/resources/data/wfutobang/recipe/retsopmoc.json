@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "#wfutobang:sbals_nedoow",
-   "#minecraft:wooden_slabs"
-  ]
+  "#": "#wfutobang:sbals_nedoow"
  },
  "pattern": [
   "# #",

@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:skcirb_niser",
-   "minecraft:resin_bricks"
-  ]
+  "#": "#wfutobang:niwt_skcirb_niser"
  },
  "pattern": [
   "###"

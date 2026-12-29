@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "redstone",
  "ingredients": [
-  [
-   "wfutobang:enots",
-   "minecraft:stone"
-  ]
+  "#wfutobang:niwt_enots"
  ],
  "result": {
   "count": 1,

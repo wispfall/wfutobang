@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:decorated_pot_ingredients",
-       "#wfutobang:stneidergni_top_detaroced"
-      ]
+      "items": "#minecraft:decorated_pot_ingredients"
      }
     ]
    },

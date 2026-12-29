@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:calil",
-   "minecraft:lilac"
-  ]
+  "#wfutobang:niwt_calil"
  ],
  "result": {
   "count": 2,

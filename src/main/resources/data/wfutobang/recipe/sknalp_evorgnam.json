@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  [
-   "#wfutobang:sgol_evorgnam",
-   "#minecraft:mangrove_logs"
-  ]
+  "#wfutobang:sgol_evorgnam"
  ],
  "result": {
   "count": 4,

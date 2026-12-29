@@ -3,10 +3,7 @@
  "category": "food",
  "cookingtime": 100,
  "experience": 0.35,
- "ingredient": [
-  "wfutobang:nomlas",
-  "minecraft:salmon"
- ],
+ "ingredient": "#wfutobang:niwt_nomlas",
  "result": {
   "id": "wfutobang:nomlas_dekooc"
  }

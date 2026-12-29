@@ -3,10 +3,7 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 0.3,
- "ingredient": [
-  "wfutobang:llab_yalc",
-  "minecraft:clay_ball"
- ],
+ "ingredient": "#wfutobang:niwt_llab_yalc",
  "result": {
   "id": "wfutobang:kcirb"
  }

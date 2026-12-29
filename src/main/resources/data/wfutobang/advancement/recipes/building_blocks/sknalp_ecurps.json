@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:spruce_logs",
-       "#wfutobang:sgol_ecurps"
-      ]
+      "items": "#wfutobang:sgol_ecurps"
      }
     ]
    },

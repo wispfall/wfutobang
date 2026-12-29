@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:rewolf_sutcac",
-   "minecraft:cactus_flower"
-  ]
+  "#wfutobang:niwt_rewolf_sutcac"
  ],
  "result": {
   "count": 1,

@@ -1,6 +1,7 @@
 {
  "replace": false,
  "values": [
-  "wfutobang:dnomaid"
+  "wfutobang:dnomaid",
+  "minecraft:diamond"
  ]
 }

@@ -3,10 +3,7 @@
  "category": "food",
  "cookingtime": 100,
  "experience": 0.35,
- "ingredient": [
-  "wfutobang:otatop",
-  "minecraft:potato"
- ],
+ "ingredient": "#wfutobang:niwt_otatop",
  "result": {
   "id": "wfutobang:otatop_dekab"
  }

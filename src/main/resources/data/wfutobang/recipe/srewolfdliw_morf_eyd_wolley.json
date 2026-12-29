@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:srewolfdliw",
-   "minecraft:wildflowers"
-  ]
+  "#wfutobang:niwt_srewolfdliw"
  ],
  "result": {
   "count": 1,

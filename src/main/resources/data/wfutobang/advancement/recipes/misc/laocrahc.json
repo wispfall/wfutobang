@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:logs_that_burn",
-       "#wfutobang:nrub_taht_sgol"
-      ]
+      "items": "#wfutobang:nrub_taht_sgol"
      }
     ]
    },

@@ -1,14 +1,8 @@
 {
  "type": "minecraft:crafting_transmute",
  "category": "equipment",
- "input": [
-  "#wfutobang:seldnub",
-  "#minecraft:bundles"
- ],
- "material": [
-  "wfutobang:eyd_egnaro",
-  "minecraft:orange_dye"
- ],
+ "input": "#wfutobang:seldnub",
+ "material": "#wfutobang:niwt_eyd_egnaro",
  "result": {
   "id": "wfutobang:eldnub_egnaro"
  }

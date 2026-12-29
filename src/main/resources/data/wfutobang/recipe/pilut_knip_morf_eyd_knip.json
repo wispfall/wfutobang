@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:pilut_knip",
-   "minecraft:pink_tulip"
-  ]
+  "#wfutobang:niwt_pilut_knip"
  ],
  "result": {
   "count": 1,

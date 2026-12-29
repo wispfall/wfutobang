@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:gnirts",
-   "minecraft:string"
-  ]
+  "#": "#wfutobang:niwt_gnirts"
  },
  "pattern": [
   "##",

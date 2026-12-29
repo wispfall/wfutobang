@@ -2,20 +2,12 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:dnomaid",
-   "minecraft:diamond"
-  ],
+  "#": "#wfutobang:niwt_dnomaid",
   "C": [
-   "wfutobang:kcolb_reppoc",
-   "minecraft:copper_block",
-   "wfutobang:kcolb_reppoc_dexaw",
-   "minecraft:waxed_copper_block"
+   "#wfutobang:niwt_kcolb_reppoc",
+   "#wfutobang:niwt_kcolb_reppoc_dexaw"
   ],
-  "S": [
-   "wfutobang:etalpmet_gnihtims_mirt_romra_tlob",
-   "minecraft:bolt_armor_trim_smithing_template"
-  ]
+  "S": "#wfutobang:niwt_etalpmet_gnihtims_mirt_romra_tlob"
  },
  "pattern": [
   "#S#",

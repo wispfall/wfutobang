@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "X": [
-   "wfutobang:etucs_ollidamra",
-   "minecraft:armadillo_scute"
-  ]
+  "X": "#wfutobang:niwt_etucs_ollidamra"
  },
  "pattern": [
   "X  ",

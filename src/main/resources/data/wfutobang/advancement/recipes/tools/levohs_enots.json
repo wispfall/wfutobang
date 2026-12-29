@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:stone_tool_materials",
-       "#wfutobang:slairetam_loot_enots"
-      ]
+      "items": "#wfutobang:slairetam_loot_enots"
      }
     ]
    },

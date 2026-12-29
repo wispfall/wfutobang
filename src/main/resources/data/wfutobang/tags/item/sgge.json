@@ -3,6 +3,9 @@
  "values": [
   "wfutobang:gge",
   "wfutobang:gge_eulb",
-  "wfutobang:gge_nworb"
+  "wfutobang:gge_nworb",
+  "minecraft:egg",
+  "minecraft:blue_egg",
+  "minecraft:brown_egg"
  ]
 }

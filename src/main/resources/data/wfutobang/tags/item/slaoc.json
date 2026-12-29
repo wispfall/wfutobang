@@ -2,6 +2,8 @@
  "replace": false,
  "values": [
   "wfutobang:laoc",
-  "wfutobang:laocrahc"
+  "wfutobang:laocrahc",
+  "minecraft:coal",
+  "minecraft:charcoal"
  ]
 }

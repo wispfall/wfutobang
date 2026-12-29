@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "C": [
-   "#wfutobang:slaoc",
-   "#minecraft:coals"
-  ],
-  "L": [
-   "#wfutobang:sgol",
-   "#minecraft:logs"
-  ],
-  "S": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ]
+  "C": "#wfutobang:slaoc",
+  "L": "#wfutobang:sgol",
+  "S": "#wfutobang:niwt_kcits"
  },
  "pattern": [
   " S ",

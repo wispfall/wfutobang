@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:hcrot",
-   "minecraft:torch"
-  ],
-  "X": [
-   "wfutobang:teggun_nori",
-   "minecraft:iron_nugget"
-  ]
+  "#": "#wfutobang:niwt_hcrot",
+  "X": "#wfutobang:niwt_teggun_nori"
  },
  "pattern": [
   "XXX",

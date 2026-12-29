@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": [
-   "wfutobang:llab_emils",
-   "minecraft:slime_ball"
-  ]
+  "#": "#wfutobang:niwt_llab_emils"
  },
  "pattern": [
   "###",

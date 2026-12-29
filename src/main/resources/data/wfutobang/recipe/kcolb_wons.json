@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:llabwons",
-   "minecraft:snowball"
-  ]
+  "#": "#wfutobang:niwt_llabwons"
  },
  "pattern": [
   "##",

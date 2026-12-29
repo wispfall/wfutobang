@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "/": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ],
-  "_": [
-   "wfutobang:bals_enots_htooms",
-   "minecraft:smooth_stone_slab"
-  ]
+  "/": "#wfutobang:niwt_kcits",
+  "_": "#wfutobang:niwt_bals_enots_htooms"
  },
  "pattern": [
   "///",

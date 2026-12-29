@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:tsehc",
-   "minecraft:chest"
-  ],
-  [
-   "wfutobang:taob_evorgnam",
-   "minecraft:mangrove_boat"
-  ]
+  "#wfutobang:niwt_tsehc",
+  "#wfutobang:niwt_taob_evorgnam"
  ],
  "result": {
   "count": 1,

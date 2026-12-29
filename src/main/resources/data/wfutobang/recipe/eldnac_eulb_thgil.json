@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:eldnac",
-   "minecraft:candle"
-  ],
-  [
-   "wfutobang:eyd_eulb_thgil",
-   "minecraft:light_blue_dye"
-  ]
+  "#wfutobang:niwt_eldnac",
+  "#wfutobang:niwt_eyd_eulb_thgil"
  ],
  "result": {
   "count": 1,

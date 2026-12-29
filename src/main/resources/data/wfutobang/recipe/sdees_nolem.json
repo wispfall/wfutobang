@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:ecils_nolem",
-   "minecraft:melon_slice"
-  ]
+  "#wfutobang:niwt_ecils_nolem"
  ],
  "result": {
   "count": 1,

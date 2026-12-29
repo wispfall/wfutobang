@@ -4,6 +4,10 @@
   "wfutobang:gol_kao_krad",
   "wfutobang:doow_kao_krad",
   "wfutobang:gol_kao_krad_deppirts",
-  "wfutobang:doow_kao_krad_deppirts"
+  "wfutobang:doow_kao_krad_deppirts",
+  "minecraft:dark_oak_log",
+  "minecraft:dark_oak_wood",
+  "minecraft:stripped_dark_oak_log",
+  "minecraft:stripped_dark_oak_wood"
  ]
 }

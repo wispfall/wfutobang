@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:togni_dlog",
-   "minecraft:gold_ingot"
-  ]
+  "#wfutobang:niwt_togni_dlog"
  ],
  "result": {
   "count": 9,

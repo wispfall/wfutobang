@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:sknalp_oobmab",
-   "minecraft:bamboo_planks"
-  ]
+  "#": "#wfutobang:niwt_sknalp_oobmab"
  },
  "pattern": [
   "###"

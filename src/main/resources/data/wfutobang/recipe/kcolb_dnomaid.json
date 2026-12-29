@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:dnomaid",
-   "minecraft:diamond"
-  ]
+  "#": "#wfutobang:niwt_dnomaid"
  },
  "pattern": [
   "###",

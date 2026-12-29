@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "#": [
-   "wfutobang:togni_reppoc",
-   "minecraft:copper_ingot"
-  ],
-  "I": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ],
-  "X": [
-   "wfutobang:rehtaef",
-   "minecraft:feather"
-  ]
+  "#": "#wfutobang:niwt_togni_reppoc",
+  "I": "#wfutobang:niwt_kcits",
+  "X": "#wfutobang:niwt_rehtaef"
  },
  "pattern": [
   "X",

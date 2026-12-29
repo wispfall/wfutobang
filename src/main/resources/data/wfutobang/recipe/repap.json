@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:enac_ragus",
-   "minecraft:sugar_cane"
-  ]
+  "#": "#wfutobang:niwt_enac_ragus"
  },
  "pattern": [
   "###"

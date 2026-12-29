@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:kcolb_reppoc_dexaw",
-   "minecraft:waxed_copper_block"
-  ]
+  "#wfutobang:niwt_kcolb_reppoc_dexaw"
  ],
  "result": {
   "count": 9,

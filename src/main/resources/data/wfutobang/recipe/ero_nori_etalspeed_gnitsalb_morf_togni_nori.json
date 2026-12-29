@@ -3,10 +3,7 @@
  "category": "misc",
  "cookingtime": 100,
  "experience": 0.7,
- "ingredient": [
-  "wfutobang:ero_nori_etalspeed",
-  "minecraft:deepslate_iron_ore"
- ],
+ "ingredient": "#wfutobang:niwt_ero_nori_etalspeed",
  "result": {
   "id": "wfutobang:togni_nori"
  }

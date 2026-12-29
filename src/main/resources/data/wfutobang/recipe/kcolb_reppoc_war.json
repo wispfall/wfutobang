@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:reppoc_war",
-   "minecraft:raw_copper"
-  ]
+  "#": "#wfutobang:niwt_reppoc_war"
  },
  "pattern": [
   "###",

@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:tnalp_rehctip",
-   "minecraft:pitcher_plant"
-  ]
+  "#wfutobang:niwt_tnalp_rehctip"
  ],
  "result": {
   "count": 2,

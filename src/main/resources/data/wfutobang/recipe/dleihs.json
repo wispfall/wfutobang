@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "W": [
-   "#wfutobang:slairetam_loot_nedoow",
-   "#minecraft:wooden_tool_materials"
-  ],
-  "o": [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ]
+  "W": "#wfutobang:slairetam_loot_nedoow",
+  "o": "#wfutobang:niwt_togni_nori"
  },
  "pattern": [
   "WoW",

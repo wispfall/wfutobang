@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:kcirb_rehten",
-   "minecraft:nether_brick"
-  ],
-  "W": [
-   "wfutobang:skcirb_rehten",
-   "minecraft:nether_bricks"
-  ]
+  "#": "#wfutobang:niwt_kcirb_rehten",
+  "W": "#wfutobang:niwt_skcirb_rehten"
  },
  "pattern": [
   "W#W",

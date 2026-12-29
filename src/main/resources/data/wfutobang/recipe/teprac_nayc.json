@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:loow_nayc",
-   "minecraft:cyan_wool"
-  ]
+  "#": "#wfutobang:niwt_loow_nayc"
  },
  "pattern": [
   "##"

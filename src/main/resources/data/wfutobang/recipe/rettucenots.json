@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:enots",
-   "minecraft:stone"
-  ],
-  "I": [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ]
+  "#": "#wfutobang:niwt_enots",
+  "I": "#wfutobang:niwt_togni_nori"
  },
  "pattern": [
   " I ",

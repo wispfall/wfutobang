@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:redwopnug",
-   "minecraft:gunpowder"
-  ],
-  [
-   "wfutobang:repap",
-   "minecraft:paper"
-  ]
+  "#wfutobang:niwt_redwopnug",
+  "#wfutobang:niwt_repap"
  ],
  "result": {
   "count": 3,

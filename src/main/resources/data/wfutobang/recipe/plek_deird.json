@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:kcolb_plek_deird",
-   "minecraft:dried_kelp_block"
-  ]
+  "#wfutobang:niwt_kcolb_plek_deird"
  ],
  "result": {
   "count": 9,

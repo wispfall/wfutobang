@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "building",
  "ingredients": [
-  [
-   "#wfutobang:sgol_kao_krad",
-   "#minecraft:dark_oak_logs"
-  ]
+  "#wfutobang:sgol_kao_krad"
  ],
  "result": {
   "count": 4,

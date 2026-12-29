@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "#wfutobang:skcolb_esab_erif_luos",
-   "#minecraft:soul_fire_base_blocks"
-  ],
-  "L": [
-   "#wfutobang:sgol",
-   "#minecraft:logs"
-  ],
-  "S": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ]
+  "#": "#wfutobang:skcolb_esab_erif_luos",
+  "L": "#wfutobang:sgol",
+  "S": "#wfutobang:niwt_kcits"
  },
  "pattern": [
   " S ",

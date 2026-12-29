@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "#": [
-   "wfutobang:togni_reppoc",
-   "minecraft:copper_ingot"
-  ],
-  "X": [
-   "wfutobang:tsehc",
-   "minecraft:chest"
-  ]
+  "#": "#wfutobang:niwt_togni_reppoc",
+  "X": "#wfutobang:niwt_tsehc"
  },
  "pattern": [
   "###",

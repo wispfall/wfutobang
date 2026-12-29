@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "misc",
  "key": {
-  "H": [
-   "wfutobang:bmocyenoh",
-   "minecraft:honeycomb"
-  ],
-  "P": [
-   "#wfutobang:sknalp",
-   "#minecraft:planks"
-  ]
+  "H": "#wfutobang:niwt_bmocyenoh",
+  "P": "#wfutobang:sknalp"
  },
  "pattern": [
   "PPP",

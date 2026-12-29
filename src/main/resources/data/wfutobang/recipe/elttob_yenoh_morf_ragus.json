@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:elttob_yenoh",
-   "minecraft:honey_bottle"
-  ]
+  "#wfutobang:niwt_elttob_yenoh"
  ],
  "result": {
   "count": 3,

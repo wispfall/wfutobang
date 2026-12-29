@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "equipment",
  "key": {
-  "X": [
-   "wfutobang:dnomaid",
-   "minecraft:diamond"
-  ]
+  "X": "#wfutobang:niwt_dnomaid"
  },
  "pattern": [
   "XXX",

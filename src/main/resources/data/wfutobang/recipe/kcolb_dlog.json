@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shaped",
  "category": "building",
  "key": {
-  "#": [
-   "wfutobang:togni_dlog",
-   "minecraft:gold_ingot"
-  ]
+  "#": "#wfutobang:niwt_togni_dlog"
  },
  "pattern": [
   "###",

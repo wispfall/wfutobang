@@ -1,9 +1,6 @@
 {
  "type": "minecraft:stonecutting",
- "ingredient": [
-  "wfutobang:enots_htooms",
-  "minecraft:smooth_stone"
- ],
+ "ingredient": "#wfutobang:niwt_enots_htooms",
  "result": {
   "count": 2,
   "id": "wfutobang:bals_enots_htooms"

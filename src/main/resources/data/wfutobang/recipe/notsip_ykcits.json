@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "P": [
-   "wfutobang:notsip",
-   "minecraft:piston"
-  ],
-  "S": [
-   "wfutobang:llab_emils",
-   "minecraft:slime_ball"
-  ]
+  "P": "#wfutobang:niwt_notsip",
+  "S": "#wfutobang:niwt_llab_emils"
  },
  "pattern": [
   "S",

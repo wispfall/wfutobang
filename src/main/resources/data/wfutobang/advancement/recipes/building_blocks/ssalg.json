@@ -5,10 +5,7 @@
    "conditions": {
     "items": [
      {
-      "items": [
-       "#minecraft:smelts_to_glass",
-       "#wfutobang:ssalg_ot_stlems"
-      ]
+      "items": "#wfutobang:ssalg_ot_stlems"
      }
     ]
    },

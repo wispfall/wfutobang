@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": [
-   "wfutobang:drahs_tsyhtema",
-   "minecraft:amethyst_shard"
-  ],
-  "X": [
-   "wfutobang:rosnes_klucs",
-   "minecraft:sculk_sensor"
-  ]
+  "#": "#wfutobang:niwt_drahs_tsyhtema",
+  "X": "#wfutobang:niwt_rosnes_klucs"
  },
  "pattern": [
   " # ",

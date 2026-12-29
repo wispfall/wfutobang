@@ -2,18 +2,9 @@
  "type": "minecraft:crafting_shaped",
  "category": "redstone",
  "key": {
-  "#": [
-   "#wfutobang:sknalp",
-   "#minecraft:planks"
-  ],
-  "I": [
-   "wfutobang:togni_nori",
-   "minecraft:iron_ingot"
-  ],
-  "S": [
-   "wfutobang:kcits",
-   "minecraft:stick"
-  ]
+  "#": "#wfutobang:sknalp",
+  "I": "#wfutobang:niwt_togni_nori",
+  "S": "#wfutobang:niwt_kcits"
  },
  "pattern": [
   "I",

@@ -2,14 +2,8 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:emarf_meti",
-   "minecraft:item_frame"
-  ],
-  [
-   "wfutobang:cas_kni_wolg",
-   "minecraft:glow_ink_sac"
-  ]
+  "#wfutobang:niwt_emarf_meti",
+  "#wfutobang:niwt_cas_kni_wolg"
  ],
  "result": {
   "count": 1,

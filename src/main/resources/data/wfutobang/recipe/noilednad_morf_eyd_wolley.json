@@ -2,10 +2,7 @@
  "type": "minecraft:crafting_shapeless",
  "category": "misc",
  "ingredients": [
-  [
-   "wfutobang:noilednad",
-   "minecraft:dandelion"
-  ]
+  "#wfutobang:niwt_noilednad"
  ],
  "result": {
   "count": 1,

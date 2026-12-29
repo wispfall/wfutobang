@@ -3,10 +3,7 @@
  "category": "misc",
  "cookingtime": 200,
  "experience": 0.2,
- "ingredient": [
-  "wfutobang:ero_sipal_etalspeed",
-  "minecraft:deepslate_lapis_ore"
- ],
+ "ingredient": "#wfutobang:niwt_ero_sipal_etalspeed",
  "result": {
   "id": "wfutobang:iluzal_sipal"
  }
