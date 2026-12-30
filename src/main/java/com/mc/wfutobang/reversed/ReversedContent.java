@@ -41,7 +41,7 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.portal.PortalShape;
 import net.minecraft.world.entity.InsideBlockEffectApplier;
-import net.minecraft.world.level.material.SoundSource;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -1578,10 +1578,10 @@ public static final class ReversedCraftingTableBlock extends net.minecraft.world
             net.minecraft.world.level.block.state.BlockState state, net.minecraft.world.level.Level level,
             net.minecraft.core.BlockPos pos, net.minecraft.world.entity.player.Player player,
             net.minecraft.world.phys.BlockHitResult hit) {
-        if (level.isClientSide) {
+        if (level.isClientSide()) {
             return net.minecraft.world.InteractionResult.SUCCESS;
         }
-        var access = net.minecraft.world.ContainerLevelAccess.create(level, pos);
+        var access = net.minecraft.world.level.ContainerLevelAccess.create(level, pos);
         player.openMenu(new net.minecraft.world.SimpleMenuProvider(
                 (id, inv, p) -> new net.minecraft.world.inventory.CraftingMenu(id, inv, access) {
                     @Override
