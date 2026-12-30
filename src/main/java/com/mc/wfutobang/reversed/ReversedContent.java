@@ -1114,6 +1114,12 @@ public final class ReversedContent {
         if (twin == Blocks.AIR) {
             return new Block(BlockBehaviour.Properties.of().strength(1.5F, 3.5F).setId(ResourceKey.create(Registries.BLOCK, loc)));
         }
+        if (twin instanceof net.minecraft.world.level.block.CraftingTableBlock) {
+            return new ReversedCraftingTableBlock(copyBlockProps(twin)
+                    .setId(ResourceKey.create(Registries.BLOCK, loc))
+                    .overrideLootTable(Optional.of(ResourceKey.create(Registries.LOOT_TABLE,
+                            ResourceLocation.fromNamespaceAndPath(MODID, "blocks/" + id)))));
+        }
         BlockBehaviour.Properties props = copyBlockProps(twin);
         props.setId(ResourceKey.create(Registries.BLOCK, loc));
         props.overrideLootTable(Optional.of(ResourceKey.create(Registries.LOOT_TABLE,   // 显式绑定：掉落自身
@@ -1559,7 +1565,36 @@ public final class ReversedContent {
         event.setCancellationResult(InteractionResult.SUCCESS);
     }
 
-    public static final class CoreItem extends Item {
+    /**
+ * 台作工：原版 CraftingMenu.stillValid 校验的是注册表里的原版工作台方块，
+ * 镜像方块 ID 不同会导致界面打开后下一 tick 被踢掉。这里重开一个 stillValid
+ * 只查距离的菜单。
+ */
+public static final class ReversedCraftingTableBlock extends net.minecraft.world.level.block.CraftingTableBlock {
+    public ReversedCraftingTableBlock(BlockBehaviour.Properties props) { super(props); }
+
+    @Override
+    protected net.minecraft.world.InteractionResult useWithoutItem(
+            net.minecraft.world.level.block.state.BlockState state, net.minecraft.world.level.Level level,
+            net.minecraft.core.BlockPos pos, net.minecraft.world.entity.player.Player player,
+            net.minecraft.world.phys.BlockHitResult hit) {
+        if (level.isClientSide) {
+            return net.minecraft.world.InteractionResult.SUCCESS;
+        }
+        var access = net.minecraft.world.ContainerLevelAccess.create(level, pos);
+        player.openMenu(new net.minecraft.world.SimpleMenuProvider(
+                (id, inv, p) -> new net.minecraft.world.inventory.CraftingMenu(id, inv, access) {
+                    @Override
+                    public boolean stillValid(net.minecraft.world.entity.player.Player p) {
+                        return p.distanceToSqr(pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5) < 64.0;
+                    }
+                },
+                this.getName()));
+        return net.minecraft.world.InteractionResult.CONSUME;
+    }
+}
+
+public static final class CoreItem extends Item {
         public CoreItem(Properties props) { super(props); }
     }
 }
