@@ -23,7 +23,7 @@ import net.minecraft.world.level.levelgen.Heightmap;
  * 负世界维度相关工具：维度键、传送、冷却。
  */
 public final class NegativeDimensions {
-    /** 负世界的维度键，与 data/wfutobang/dimension/negative_world.json 对应。 */
+    /** 负世界的维度键，与 data/wfutobang/dimension/evitagen.json 对应。 */
     public static final ResourceKey<Level> NEGATIVE_LEVEL = ResourceKey.create(
             Registries.DIMENSION,
             ResourceLocation.fromNamespaceAndPath(com.mc.wfutobang.Wfutobang.MODID, "evitagen"));
