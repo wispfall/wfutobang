@@ -26,7 +26,7 @@ public final class NegativeDimensions {
     /** 负世界的维度键，与 data/wfutobang/dimension/negative_world.json 对应。 */
     public static final ResourceKey<Level> NEGATIVE_LEVEL = ResourceKey.create(
             Registries.DIMENSION,
-            ResourceLocation.fromNamespaceAndPath(com.mc.wfutobang.Wfutobang.MODID, "negative_world"));
+            ResourceLocation.fromNamespaceAndPath(com.mc.wfutobang.Wfutobang.MODID, "evitagen"));
     /** 同一玩家两次传送的最短间隔（tick）。 */
     private static final long COOLDOWN_TICKS = 60L;
     private static final Map<UUID, Long> LAST_TELEPORT = new HashMap<>();

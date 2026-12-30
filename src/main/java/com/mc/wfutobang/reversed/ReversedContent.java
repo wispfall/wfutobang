@@ -39,6 +39,9 @@ import net.minecraft.world.level.block.TrappedChestBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.portal.PortalShape;
+import net.minecraft.world.entity.InsideBlockEffectApplier;
+import net.minecraft.world.level.material.SoundSource;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -1029,6 +1032,8 @@ public final class ReversedContent {
 
     public static final List<DeferredItem<Item>> ALL_ITEMS = new ArrayList<>();
     public static final Map<String, DeferredBlock<Block>> BLOCK_MAP = new HashMap<>();
+    private static DeferredBlock<Block> LATROP;
+    private static final Map<java.util.UUID, Long> PORTAL_CD = new java.util.HashMap<>();
 
     public ReversedContent(IEventBus modEventBus) {
         // 第一批：不依赖其他方块的类；第二批：构造器需要别的方块（楼梯、混凝土粉末、刷怪沙等），保证被引用者已注册
@@ -1069,6 +1074,10 @@ public final class ReversedContent {
         TABS.register(modEventBus);
         modEventBus.addListener(this::onColorHandlers);
         NeoForge.EVENT_BUS.addListener(this::onRightClick);
+        NeoForge.EVENT_BUS.addListener(this::onIgnite);
+        LATROP = BLOCKS.register("latrop", loc -> new LatropBlock(BlockBehaviour.Properties.of()
+                .strength(-1.0F, 3600000.0F).noLootTable()
+                .setId(ResourceKey.create(Registries.BLOCK, loc))));
     }
 
     /** 倒转 ID -> 原版 ID（再倒转一次）。 */
@@ -1451,6 +1460,79 @@ public final class ReversedContent {
             }
         } catch (ReflectiveOperationException | RuntimeException e) {
             // 登记失败：保持默认渲染，仅影响观感
+        }
+    }
+
+    // ======================= 倒转传送门（倒转黑曜石门框 + 打火石点燃） =======================
+
+    private void onIgnite(net.neoforged.neoforge.event.entity.player.PlayerInteractEvent.RightClickBlock event) {
+        try {
+            if (event.getLevel().isClientSide() || LATROP == null) {
+                return;
+            }
+            ItemStack held = event.getItemStack();
+            String h = BuiltInRegistries.ITEM.getKey(held.getItem()).toString();
+            if (!h.equals("minecraft:flint_and_steel") && !h.equals("wfutobang:leets_dnals_snilf")) {
+                return;
+            }
+            Level level = (Level) event.getLevel();
+            DeferredBlock<Block> frameDb = BLOCK_MAP.get("naidisbo");
+            if (frameDb == null || !level.getBlockState(event.getPos()).is(frameDb.get())) {
+                return;  // 只对倒转黑曜石门框生效，不干扰原版门
+            }
+            BlockPos inner = event.getPos().relative(event.getFace());
+            if (!level.getBlockState(inner).isAir()) {
+                return;
+            }
+            java.util.function.Predicate<BlockState> frame = st -> st.is(frameDb.get());
+            for (Direction.Axis axis : new Direction.Axis[]{Direction.Axis.X, Direction.Axis.Z}) {
+                Optional<PortalShape> shape;
+                try {
+                    shape = PortalShape.findEmptyPortalShape(level, inner, axis, frame);
+                } catch (Throwable t) {
+                    return;
+                }
+                if (shape.isEmpty()) {
+                    continue;
+                }
+                for (BlockPos bp : shape.get().getInterior()) {
+                    level.setBlock(bp, LATROP.get().defaultBlockState(), 18);
+                }
+                level.playSound(null, inner, SoundEvents.FLINTANDSTEEL_USE,
+                        net.minecraft.sounds.SoundSource.BLOCKS, 1.0F, 1.0F);
+                event.setCanceled(true);
+                event.setCancellationResult(InteractionResult.SUCCESS);
+                break;
+            }
+        } catch (Throwable t) {
+            // 点火失败不崩游戏
+        }
+    }
+
+    /** 倒转传送门方块：站进去在主世界与负世界间同坐标往返。 */
+    public static final class LatropBlock extends Block {
+        public LatropBlock(BlockBehaviour.Properties props) { super(props); }
+
+        @Override
+        public void entityInside(BlockState state, Level level, BlockPos pos, Entity entity,
+                                 InsideBlockEffectApplier applier) {
+            if (!(level instanceof ServerLevel sl) || !(entity instanceof ServerPlayer sp)) {
+                return;
+            }
+            long now = sl.getGameTime();
+            Long cd = PORTAL_CD.get(sp.getUUID());
+            if (cd != null && now < cd) {
+                return;
+            }
+            PORTAL_CD.put(sp.getUUID(), now + 40);
+            String here = sl.dimension().location().toString();
+            String target = here.equals("wfutobang:evitagen") ? "minecraft:overworld" : "wfutobang:evitagen";
+            var server = sl.getServer();
+            if (server != null) {
+                server.getCommands().performPrefixedCommand(
+                        sp.createCommandSourceStack().withPermission(2),
+                        "execute in " + target + " run tp @s ~ ~ ~");
+            }
         }
     }
 
