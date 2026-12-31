@@ -1545,11 +1545,23 @@ private static int expandAir(Level level, BlockPos p, Direction d,
 }
 
 public static final class LatropBlock extends Block {
-        public LatropBlock(BlockBehaviour.Properties props) { super(props); }
+        public LatropBlock(BlockBehaviour.Properties props) {
+        super(props);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(this::onPlayerTick);
+    }
 
-        @Override
-        public void entityInside(BlockState state, Level level, BlockPos pos, Entity entity,
-                                 InsideBlockEffectApplier applier) {
+    /** 玩家 tick：身体处在 Latrop 方块内时触发传送（替代 1.21.10 变更签名的 entityInside）。 */
+    private void onPlayerTick(net.neoforged.neoforge.event.tick.PlayerTickEvent.Post e) {
+        if (e.getEntity().level().isClientSide()) return;
+        if (!(e.getEntity() instanceof net.minecraft.server.level.ServerPlayer sp)) return;
+        net.minecraft.server.level.ServerLevel sl = sp.serverLevel();
+        BlockPos bp = sp.blockPosition();
+        BlockState st = sl.getBlockState(bp);
+        if (!st.is(this)) return;
+        handlePortalStanding(st, sl, bp, sp);
+    }
+
+                private void handlePortalStanding(BlockState state, Level level, BlockPos pos, Entity entity) {
             if (!(level instanceof ServerLevel sl) || !(entity instanceof ServerPlayer sp)) {
                 return;
             }
