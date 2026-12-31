@@ -42,7 +42,6 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.InsideBlockEffectApplier;
 import net.minecraft.world.level.portal.PortalShape;
-import net.minecraft.world.ContainerLevelAccess;
 import net.minecraft.world.entity.InsideBlockEffectApplier;
 import net.minecraft.world.level.portal.PortalShape;
 import net.minecraft.world.ContainerLevelAccess;
@@ -1498,7 +1497,7 @@ public final class ReversedContent {
             for (Direction.Axis axis : new Direction.Axis[]{Direction.Axis.X, Direction.Axis.Z}) {
                 Optional<PortalShape> shape;
                 try {
-                    shape = PortalShape.findEmptyPortalShape(level, inner, axis, frame);
+                    shape = PortalShape.findEmptyPortalShape(level, inner, axis);
                 } catch (Throwable t) {
                     return;
                 }
