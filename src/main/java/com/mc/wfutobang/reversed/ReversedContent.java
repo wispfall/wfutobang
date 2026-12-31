@@ -1500,8 +1500,6 @@ public final class ReversedContent {
                         net.minecraft.sounds.SoundSource.BLOCKS, 1.0F, 1.0F);
                 event.setCanceled(true);
                 event.setCancellationResult(InteractionResult.SUCCESS);
-                break;
-            }
         } catch (Throwable t) {
             // 点火失败不崩游戏
         }
