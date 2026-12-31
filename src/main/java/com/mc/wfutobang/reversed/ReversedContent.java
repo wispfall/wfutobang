@@ -40,11 +40,6 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.world.entity.InsideBlockEffectApplier;
-import net.minecraft.world.level.portal.PortalShape;
-import net.minecraft.world.entity.InsideBlockEffectApplier;
-import net.minecraft.world.level.portal.PortalShape;
-import net.minecraft.world.ContainerLevelAccess;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -1494,19 +1489,13 @@ public final class ReversedContent {
                 return;
             }
             java.util.function.Predicate<BlockState> frame = st -> st.is(frameDb.get());
-            for (Direction.Axis axis : new Direction.Axis[]{Direction.Axis.X, Direction.Axis.Z}) {
-                Optional<PortalShape> shape;
-                try {
-                    shape = PortalShape.findEmptyPortalShape(level, inner, axis);
-                } catch (Throwable t) {
-                    return;
+                java.util.List<BlockPos> interior = null;
+                for (Direction.Axis axis : new Direction.Axis[]{Direction.Axis.X, Direction.Axis.Z}) {
+                    interior = findPortalInterior(level, inner, axis, frame);
+                    if (interior != null) break;
                 }
-                if (shape.isEmpty()) {
-                    continue;
-                }
-                for (BlockPos bp : shape.get().getInterior()) {
-                    level.setBlock(bp, LATROP.get().defaultBlockState(), 18);
-                }
+                if (interior == null) return;
+                for (BlockPos bp : interior) level.setBlock(bp, LATROP.get().defaultBlockState(), 18);
                 level.playSound(null, inner, SoundEvents.FLINTANDSTEEL_USE,
                         net.minecraft.sounds.SoundSource.BLOCKS, 1.0F, 1.0F);
                 event.setCanceled(true);
@@ -1519,7 +1508,45 @@ public final class ReversedContent {
     }
 
     /** 倒转传送门方块：站进去在主世界与负世界间同坐标往返。 */
-    public static final class LatropBlock extends Block {
+    
+/** 沿轴扫描由 frame 方块围成的空气矩形，返回内部方块列表；不合法返回 null。 */
+private static java.util.List<BlockPos> findPortalInterior(
+        Level level, BlockPos inner, Direction.Axis axis,
+        java.util.function.Predicate<BlockState> frame) {
+    Direction dir = Direction.get(Direction.AxisDirection.POSITIVE, axis);
+    int wP = expandAir(level, inner, dir, frame);
+    int wN = expandAir(level, inner, dir.getOpposite(), frame);
+    int hU = expandAir(level, inner, Direction.UP, frame);
+    int hD = expandAir(level, inner, Direction.DOWN, frame);
+    if (wP < 0 || wN < 0 || hU < 0 || hD < 0 || wP + wN < 1 || hU + hD < 2) return null;
+    java.util.function.BiFunction<Integer, Integer, BlockPos> at = (i, j) ->
+            inner.relative(dir, i).above(j);
+    for (int i = -wN; i <= wP; i++) {
+        if (!frame.test(level.getBlockState(at.apply(i, hU + 1)))) return null;
+        if (!frame.test(level.getBlockState(at.apply(i, -hD - 1)))) return null;
+    }
+    for (int j = -hD; j <= hU; j++) {
+        if (!frame.test(level.getBlockState(at.apply(wP + 1, j)))) return null;
+        if (!frame.test(level.getBlockState(at.apply(-wN - 1, j)))) return null;
+    }
+    java.util.List<BlockPos> out = new java.util.ArrayList<>();
+    for (int i = -wN; i <= wP; i++)
+        for (int j = -hD; j <= hU; j++)
+            out.add(at.apply(i, j));
+    return out;
+}
+
+private static int expandAir(Level level, BlockPos p, Direction d,
+        java.util.function.Predicate<BlockState> frame) {
+    for (int n = 0; n < 24; n++) {
+        BlockState s = level.getBlockState(p.relative(d, n + 1));
+        if (frame.test(s)) return n;
+        if (!s.isAir()) return -1;
+    }
+    return -1;
+}
+
+public static final class LatropBlock extends Block {
         public LatropBlock(BlockBehaviour.Properties props) { super(props); }
 
         @Override
@@ -1584,14 +1611,30 @@ public static final class ReversedCraftingTableBlock extends net.minecraft.world
         if (level.isClientSide()) {
             return net.minecraft.world.InteractionResult.SUCCESS;
         }
-        var access = net.minecraft.world.level.ContainerLevelAccess.create(level, pos);
+        Class<?> cla = null;
+        for (Constructor<?> c : net.minecraft.world.inventory.CraftingMenu.class.getConstructors())
+            for (Class<?> pt : c.getParameterTypes())
+                if (pt.isInterface() && pt.getSimpleName().equals("ContainerLevelAccess")) cla = pt;
+        if (cla == null) return net.minecraft.world.InteractionResult.FAIL;
+        Object access = java.lang.reflect.Proxy.newProxyInstance(cla.getClassLoader(), new Class<?>[]{cla},
+            (proxy, m, a) -> {
+                String n = m.getName();
+                if ("evaluate".equals(n)) return Boolean.TRUE;
+                if (n.startsWith("getX")) return pos.getX();
+                if (n.startsWith("getY")) return pos.getY();
+                if (n.startsWith("getZ")) return pos.getZ();
+                if (n.toLowerCase().contains("level")) return level;
+                return null;
+            });
+        final Class<?> fCla = cla;
         player.openMenu(new net.minecraft.world.SimpleMenuProvider(
-                (id, inv, p) -> new net.minecraft.world.inventory.CraftingMenu(id, inv, access) {
-                    @Override
-                    public boolean stillValid(net.minecraft.world.entity.player.Player p) {
-                        return p.distanceToSqr(pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5) < 64.0;
-                    }
-                },
+            (id, inv, p) -> {
+                try {
+                    return net.minecraft.world.inventory.CraftingMenu.class
+                            .getConstructor(int.class, net.minecraft.world.entity.player.Inventory.class, fCla)
+                            .newInstance(id, inv, access);
+                } catch (Exception e) { return null; }
+            },
                 this.getName()));
         return net.minecraft.world.InteractionResult.CONSUME;
     }
