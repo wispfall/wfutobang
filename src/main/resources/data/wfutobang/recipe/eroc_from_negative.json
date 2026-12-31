@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "#C#",
+    " # "
+  ],
+  "key": {
+    "#": { "item": "wfutobang:negative_block" },
+    "C": { "item": "wfutobang:negative_core_item" }
+  },
+  "result": { "id": "wfutobang:eroc", "count": 1 }
+}
