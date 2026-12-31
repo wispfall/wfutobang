@@ -1554,7 +1554,7 @@ public static final class LatropBlock extends Block {
     private void onPlayerTick(net.neoforged.neoforge.event.tick.PlayerTickEvent.Post e) {
         if (e.getEntity().level().isClientSide()) return;
         if (!(e.getEntity() instanceof net.minecraft.server.level.ServerPlayer sp)) return;
-        net.minecraft.server.level.ServerLevel sl = sp.serverLevel();
+        net.minecraft.server.level.ServerLevel sl = sp.level();
         BlockPos bp = sp.blockPosition();
         BlockState st = sl.getBlockState(bp);
         if (!st.is(this)) return;
