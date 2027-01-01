@@ -1629,7 +1629,17 @@ public static final class ReversedCraftingTableBlock extends net.minecraft.world
         Object access = java.lang.reflect.Proxy.newProxyInstance(cla.getClassLoader(), new Class<?>[]{cla},
             (proxy, m, a) -> {
                 String n = m.getName();
-                if ("evaluate".equals(n)) return Boolean.TRUE;
+                if ("evaluate".equals(n) || "execute".equals(n)) {
+                    Object fn = (a != null && a.length > 0) ? a[0] : null;
+                    if (fn instanceof java.util.function.BiFunction<?, ?, ?> bfn) {
+                        @SuppressWarnings("unchecked")
+                        java.util.function.BiFunction<net.minecraft.world.level.Level, net.minecraft.core.BlockPos, Object> f =
+                                (java.util.function.BiFunction<net.minecraft.world.level.Level, net.minecraft.core.BlockPos, Object>) bfn;
+                        try { Object r = f.apply(level, pos); if ("execute".equals(n)) return r; }
+                        catch (Throwable t) { }
+                    }
+                    return "evaluate".equals(n) ? Boolean.TRUE : null;
+                }
                 if (n.startsWith("getX")) return pos.getX();
                 if (n.startsWith("getY")) return pos.getY();
                 if (n.startsWith("getZ")) return pos.getZ();
